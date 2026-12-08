@@ -79,28 +79,29 @@ Was in jedem Organ geschieht:
 
 Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, dann ein Brei, am Ende sind es kleinste Bausteine.
 
-**Warum die Organe so gebaut sind.** Jedes Organ hat den Bau, den seine Aufgabe braucht:
+#### Die Organe: Bau und Aufgabe
 
-- Die **Zähne** haben verschiedene Formen. Die flachen **Schneidezähne** vorn beißen ab, die spitzen **Eckzähne**
-  halten und reißen, und die breiten **Backenzähne** hinten mahlen. Auch bei Tieren passt die Zahnform zur
-  Nahrung: Fleischfresser haben große spitze Eckzähne, Grasfresser breite Backenzähne zum Mahlen. Darum wird das Essen schon im Mund zu kleinen
-  Stücken. Kleine Stücke kann der Körper später leichter zerlegen. Außen sind die Zähne von hartem Zahnschmelz
-  überzogen. Darum halten sie das Kauen aus.
-- Die **Speiseröhre** ist ein Schlauch mit Muskeln in der Wand. Die Muskeln ziehen sich wellenartig zusammen.
-  Darum wird der Bissen auch im Liegen in den Magen geschoben.
-- Der **Magen** ist ein dehnbarer Sack mit einer starken Muskelwand. Darum nimmt er viel Essen auf und knetet
-  es durch. Der Magensaft ist sauer. Er tötet Keime ab und fängt an, Eiweiß zu zerlegen. Eine Schicht Schleim an der Magenwand schützt den Magen
-  selbst vor der Säure.
-- Der **Dünndarm** ist ein sehr langer Schlauch, innen gefaltet und mit winzigen Zotten besetzt. Das ist wie ein
-  Handtuch mit vielen Schlingen: Es hat viel mehr Fläche als ein glattes Tuch. Je länger der Darm und je mehr Falten und Zotten, desto mehr Fläche. Darum können viele Bausteine aus dem
-  Brei gleichzeitig durch die dünne Darmwand ins Blut gehen. Dicht unter der Wand liegen feine Blutgefäße, die sie
-  abtransportieren. Der Vergleich passt nur zum Teil: Ein Handtuch saugt auf, der Darm nimmt gezielt Bausteine in
-  das Blut auf.
-- **Leber** und **Bauchspeicheldrüse** liegen neben dem Dünndarm. Sie geben ihm durch kleine Gänge Säfte. Darum
-  wirken diese Säfte genau dort, wo der Brei in Bausteine zerlegt wird. Die Nahrung selbst geht nicht durch sie
-  hindurch. Mit „Bausteinen“ sind die winzig kleinen Teile der Nährstoffe gemeint, die der Körper aufnehmen kann.
-- Der **Dickdarm** ist kürzer, aber dicker als der Dünndarm. Er entzieht dem Rest das Wasser. Darum wird der Rest
-  fest. Der Enddarm sammelt ihn, bis er ausgeschieden wird.
+Jedes Organ hat den Bau, den seine Aufgabe braucht. Zu jedem steht hier: Bau → Aufgabe, weil …
+
+- **Zähne:** Schneidezähne vorn flach, Eckzähne spitz, Backenzähne breit, außen harter Zahnschmelz → zerkleinern
+  das Essen, weil jede Form zu einer Aufgabe passt: abbeißen, festhalten und reißen, mahlen. Der Schmelz hält das
+  Kauen aus. Auch bei Tieren passt die Zahnform zur Nahrung: Fleischfresser haben große spitze Eckzähne,
+  Grasfresser breite Backenzähne zum Mahlen. Kleine Stücke kann der Körper später leichter zerlegen.
+- **Speiseröhre:** Schlauch mit Muskeln in der Wand → schiebt den Bissen in den Magen, weil sich die Muskeln
+  wellenartig zusammenziehen. Das klappt auch im Liegen.
+- **Magen:** dehnbarer Sack mit starker Muskelwand, saurem Magensaft und einer Schleimschicht → nimmt viel Essen
+  auf, knetet es durch, tötet Keime ab und fängt an, Eiweiß zu zerlegen, weil Wand und Saft dafür gebaut sind. Der
+  Schleim schützt die Magenwand selbst vor der Säure.
+- **Dünndarm:** sehr langer Schlauch, innen gefaltet und mit winzigen Zotten, dünne Wand mit feinen Blutgefäßen
+  darunter → nimmt Bausteine ins Blut auf, weil Länge, Falten und Zotten viel Fläche ergeben. Das ist wie ein
+  Handtuch mit vielen Schlingen: mehr Fläche als ein glattes Tuch. Der Vergleich passt nur zum Teil: Ein Handtuch
+  saugt auf, der Darm nimmt gezielt Bausteine ins Blut auf. Mit „Bausteinen“ sind die winzig kleinen Teile der
+  Nährstoffe gemeint, die der Körper aufnehmen kann.
+- **Leber und Bauchspeicheldrüse:** liegen neben dem Dünndarm und geben ihm durch kleine Gänge Säfte → helfen beim
+  Zerlegen des Breis, weil die Säfte genau dort wirken, wo der Brei ist. Die Nahrung selbst geht nicht durch sie
+  hindurch.
+- **Dickdarm:** kürzer, aber dicker als der Dünndarm → entzieht dem Rest das Wasser, weil der Rest dabei fest wird.
+  Der Enddarm sammelt ihn, bis er ausgeschieden wird.
 
 - **Organ**: Ein Organ ist ein Körperteil mit einer festen Aufgabe, zum Beispiel der Magen. Organe, die zusammenarbeiten, bilden ein Organsystem, hier das Verdauungssystem.
 
@@ -188,7 +189,7 @@ Nr. | Aufgabe | Lösung | F1 | F2
   - ✓ Im Magen wird vor allem geknetet und gemischt. Erst im Dünndarm gehen Bausteine ins Blut. – Richtig. Der Magen mischt und knetet, und der Magensaft fängt an, Eiweiß zu zerlegen. Die Aufnahme ins Blut passiert erst im Dünndarm.
   - ✗ Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter. – Im Dickdarm wird dem Rest vor allem Wasser entzogen. Die Bausteine werden schon im Dünndarm aufgenommen.
 - Lösung: Im Magen wird vor allem geknetet und gemischt. Erst im Dünndarm gehen Bausteine ins Blut.
-- Erklärung: Der Magen knetet und mischt, der Dünndarm nimmt auf.
+- Erklärung: Der Magen knetet und mischt. Aufgenommen wird erst im Dünndarm, weil dort viel Fläche und eine dünne Wand die Bausteine ins Blut lassen.
 - Link: [../?via=tutor#magen-fall](../?via=tutor#magen-fall)
 
 ### Aufgabe duenndarm-kurz

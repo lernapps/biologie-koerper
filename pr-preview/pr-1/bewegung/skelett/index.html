@@ -45,7 +45,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧bewegung/skelett/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"biologie-koerper","page":{"id":"skelett","title":"Das Skelett","exercises":[{"id":"teile-benennen","section":"uebung","numbered":false},{"id":"kopf-sturz","section":"uebung","numbered":false},{"id":"was-schuetzt-was","section":"uebung","numbered":false},{"id":"bau-grund","section":"uebung","numbered":false},{"id":"knochen-dick","section":"uebung","numbered":false},{"id":"bruch-heilt","section":"uebung","numbered":false},{"id":"knochen-baby","section":"uebung","numbered":false}],"sections":["ziel","einstieg","erklaerung","uebung","ausblick"]},"tutor":"bewegung/skelett/tutor/","markdown":"bewegung/skelett/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧bewegung/skelett/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"biologie-koerper","page":{"id":"skelett","title":"Das Skelett","exercises":[{"id":"teile-benennen","section":"uebung","numbered":false},{"id":"kopf-sturz","section":"uebung","numbered":false},{"id":"was-schuetzt-was","section":"uebung","numbered":false},{"id":"bau-grund","section":"uebung","numbered":false},{"id":"knochen-dick","section":"uebung","numbered":false},{"id":"bruch-heilt","section":"uebung","numbered":false},{"id":"knochen-baby","section":"uebung","numbered":false}],"sections":["ziel","einstieg","erklaerung","erklaerung/knochenbau","erklaerung/teile-bau","uebung","ausblick"]},"tutor":"bewegung/skelett/tutor/","markdown":"bewegung/skelett/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 <details class="explainer-intro-box" open><summary>Worum geht es?</summary><div class="explainer-intro"><p>Wie bewegt sich dein Körper? Was steckt in deinem Essen? Und wohin geht es, wenn du es gegessen hast? Diese App
@@ -53,7 +53,7 @@ begleitet die Klasse 6b beim Sporttag: Jona, Selin, Mia und ihre Lehrerin Frau B
 Muskeln, die Nährstoffe und die Verdauungsorgane. Ein Körperumriss zeigt dir, wo im Körper die Knochen, die Muskeln und die
 Verdauungsorgane liegen. Für die Klassen 5 und 6.</p></div></details>
 
-<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#ziel">Was du hier lernst</a></li><li><a href="#einstieg">Erst ansehen, dann ertasten</a></li><li><a href="#erklaerung">Die wichtigsten Teile</a></li><li><a href="#uebung">Aufgaben</a></li><li><a href="#ausblick">Jonas Antwort und der nächste Schritt</a></li></ol></nav>
+<nav class="explainer-toc" aria-label="Auf dieser Seite"><p class="explainer-toc-title">Auf dieser Seite</p><ol><li><a href="#ziel">Was du hier lernst</a></li><li><a href="#einstieg">Erst ansehen, dann ertasten</a></li><li><a href="#erklaerung">Die wichtigsten Teile</a><ol><li><a href="#erklaerung/knochenbau">Wie ein Knochen gebaut ist</a></li><li><a href="#erklaerung/teile-bau">Die Teile: Bau und Aufgabe</a></li></ol></li><li><a href="#uebung">Aufgaben</a></li><li><a href="#ausblick">Jonas Antwort und der nächste Schritt</a></li></ol></nav>
 <section class="explainer-section">
 <h2 id="ziel">Was du hier lernst</h2>
 <div class="explainer-block" data-block="ziel/1" data-block-id="d7fa7e89" data-block-type="figure" data-block-order="1">
@@ -101,51 +101,53 @@ Hinten am Kopf liegt der <strong>Schädel</strong>, und in der Mitte des Rücken
 <div class="explainer-block" data-block="erklaerung/1" data-block-id="56601a44" data-block-type="labelled-figure" data-block-order="8">
 <figure class="block-figure block-labelled" data-model="../../models/skelett.glb" data-model-bytes="1101256" data-library-bytes="155641"><div class="block-labelled-image"><img src="../../images/modell-skelett.png" alt="Das Skelett eines Menschen von vorn, ein 3D-Modell. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel." loading="lazy" decoding="async"><span class="block-marker" style="left: 50.1%; top: 5.9%" data-node="Schaedel" aria-hidden="true">1</span><span class="block-marker" style="left: 56.4%; top: 19.8%" data-node="Schluesselbein" aria-hidden="true">2</span><span class="block-marker" style="left: 53%; top: 26.1%" data-node="Brustkorb" aria-hidden="true">3</span><span class="block-marker" style="left: 33.9%; top: 27.8%" data-node="Oberarmknochen" aria-hidden="true">4</span><span class="block-marker" style="left: 49.9%; top: 37.2%" data-node="Wirbelsaeule" aria-hidden="true">5</span><span class="block-marker" style="left: 53.4%; top: 42.3%" data-node="Becken" aria-hidden="true">6</span><span class="block-marker" style="left: 58.3%; top: 53.1%" data-node="Oberschenkelknochen" aria-hidden="true">7</span><span class="block-marker" style="left: 55.4%; top: 79.8%" data-node="Schienbein" aria-hidden="true">8</span><span class="block-credit" tabindex="0" role="img" data-info="Quelle: BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/ (CC BY 4.0); Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis). Lizenz: CC-BY-SA-4.0." aria-label="Quelle: BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/ (CC BY 4.0); Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis). Lizenz: CC-BY-SA-4.0.">© CC-BY-SA-4.0</span><button type="button" class="block-model-load" hidden>3D-Modell laden</button></div><ol class="block-legend block-legend-named"><li data-node="Schaedel"><b>1</b> Schädel</li><li data-node="Schluesselbein"><b>2</b> Schlüsselbein</li><li data-node="Brustkorb"><b>3</b> Brustkorb</li><li data-node="Oberarmknochen"><b>4</b> Oberarmknochen</li><li data-node="Wirbelsaeule"><b>5</b> Wirbelsäule</li><li data-node="Becken"><b>6</b> Becken</li><li data-node="Oberschenkelknochen"><b>7</b> Oberschenkelknochen</li><li data-node="Schienbein"><b>8</b> Schienbein</li></ol><figcaption><p>Die Teile des Skeletts, von oben nach unten. Du hast alle Knochen doppelt, links und rechts. Der Brustkorb besteht aus den Rippen und dem Brustbein. Jeder Knochen ist links und rechts da, die Zahl steht nur an einem. Drück auf den Knopf im Bild, dann lädt ein 3D-Modell. Zieh mit dem Finger oder der Maus, um es zu drehen. Tipp auf das Auge in der Liste, dann verschwindet ein Teil.</p></figcaption></figure>
 </div>
-<div class="explainer-block" data-block="erklaerung/2" data-block-id="9a5fe365" data-block-type="figure" data-block-order="9">
-<figure class="block-figure"><div class="block-image-credit block-image-fill"><img src="../../images/skelett-vorne.svg" alt="Zeichnung des Skeletts eines Menschen von vorn, ohne Beschriftung." loading="lazy" decoding="async"><span class="block-credit" tabindex="0" role="img" data-info="Quelle: Human skeleton front en.svg von LadyofHats (Mariana Ruiz Villarreal), Wikimedia Commons (File:Human_skeleton_front_en.svg); Beschriftung und Hintergrund entfernt, Zahlen gerundet, auf breitere Fläche gesetzt. Lizenz: gemeinfrei." aria-label="Quelle: Human skeleton front en.svg von LadyofHats (Mariana Ruiz Villarreal), Wikimedia Commons (File:Human_skeleton_front_en.svg); Beschriftung und Hintergrund entfernt, Zahlen gerundet, auf breitere Fläche gesetzt. Lizenz: gemeinfrei.">© gemeinfrei</span></div><figcaption><p>Dasselbe Skelett als Zeichnung.</p></figcaption></figure>
-</div>
-<div class="explainer-block" data-block="erklaerung/3" data-block-id="9c4ec04c" data-block-type="definition" data-block-order="10">
+<div class="explainer-block" data-block="erklaerung/2" data-block-id="9c4ec04c" data-block-type="definition" data-block-order="9">
 <dl class="explainer-definition"><dt><dfn id="begriff-skelett"><a href="../../glossar/#skelett">Skelett</a></dfn></dt><dd><p>Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben über 300 Knochen und Knorpelstücke, von denen viele später zusammenwachsen.</p></dd></dl>
 </div>
-<div class="explainer-block" data-block="erklaerung/4" data-block-id="1ec591de" data-block-type="text" data-block-order="11">
-<div class="block-text"><p><strong>Wie ein Knochen gebaut ist.</strong> Ein Knochen ist außen hart und fest. Innen ist er nicht ganz voll: Dort liegt ein
-Gerüst aus feinen Stäbchen mit vielen kleinen Hohlräumen, und in der Mitte vieler Knochen sitzt das weiche
-Knochenmark. Das hat einen Grund: Die harte Hülle macht den Knochen stabil, und die Hohlräume machen ihn leicht.
-Wäre er innen ganz voll, wäre dein Skelett so schwer, dass Rennen und Springen viel mühsamer wären. Ähnlich ist ein
-Fahrradrahmen aus Rohren gebaut: stabil und doch leicht. Der Vergleich passt nur zum Teil: Ein Knochen ist lebendig
-und wächst, ein Rohr nicht. Hart wird der Knochen durch Calcium, einen Mineralstoff aus dem Essen (mehr dazu auf der Seite Nährstoffe). Im Knochenmark entsteht außerdem Blut.</p></div>
+<section class="explainer-section">
+<h3 id="erklaerung/knochenbau">Wie ein Knochen gebaut ist</h3>
+<div class="explainer-block" data-block="erklaerung/knochenbau/1" data-block-id="c3c62e1a" data-block-type="text" data-block-order="10">
+<div class="block-text"><p><strong>Knochen: außen hart, innen ein Gerüst mit Hohlräumen → fest und doch leicht, weil …</strong> Die harte Hülle macht den
+Knochen stabil, und die Hohlräume im Gerüst aus feinen Stäbchen machen ihn leicht. In der Mitte vieler Knochen
+sitzt das weiche Knochenmark, in dem Blut entsteht. Wäre ein Knochen innen ganz voll, wäre dein Skelett so schwer,
+dass Rennen und Springen mühsam wären. Ähnlich ist ein Fahrradrahmen aus Rohren gebaut: stabil und doch leicht.
+Der Vergleich passt nur zum Teil: Ein Knochen ist lebendig und wächst, ein Rohr nicht. Hart wird der Knochen durch
+Calcium, einen Mineralstoff aus dem Essen (mehr dazu auf der Seite Nährstoffe).</p></div>
 </div>
-<div class="explainer-block" data-block="erklaerung/5" data-block-id="96560e9d" data-block-type="text" data-block-order="12">
-<div class="block-text"><p><strong>Warum die Teile so gebaut sind.</strong> Jeder Teil des Skeletts hat die Form, die zu seiner Aufgabe passt:</p>
+</section>
+<section class="explainer-section">
+<h3 id="erklaerung/teile-bau">Die Teile: Bau und Aufgabe</h3>
+<div class="explainer-block" data-block="erklaerung/teile-bau/1" data-block-id="81fd7077" data-block-type="text" data-block-order="11">
+<div class="block-text"><p>Jeder Teil hat die Form, die zu seiner Aufgabe passt. Zu jedem Teil steht hier: Bau → Aufgabe, weil …</p>
 <ul>
-<li>Der <strong>Schädel</strong> ist eine runde, feste Kapsel aus Knochenplatten, die miteinander verwachsen sind. Die runde Form
-lässt einen Schlag abgleiten und verteilt ihn. Darum schützt der Schädel das weiche Gehirn wie ein Helm.</li>
-<li>Die <strong>Wirbelsäule</strong> ist kein einzelner langer Knochen, sondern eine Reihe vieler kleiner Wirbel. Zwischen ihnen
-liegen federnde Scheiben, die Bandscheiben. Darum kannst du dich bücken und drehen, und die Wirbelsäule federt
-Stöße beim Springen ab. Ein einziger langer Knochen wäre steif. In einem Kanal durch die Wirbel liegt außerdem
-geschützt das Rückenmark, ein dicker Strang von Nerven.</li>
-<li>Die <strong>Rippen</strong> bilden mit dem Brustbein einen Käfig um Herz und Lunge. Zwischen den Rippen sind Lücken, und die
-Rippen sind vorn mit biegsamem Knorpel am Brustbein befestigt. Darum schützt der Brustkorb und gibt beim
-Einatmen doch nach: Er weitet sich, und die Lunge hat Platz. Eine feste Platte würde schützen, aber das Atmen
-verhindern.</li>
-<li>Das <strong>Becken</strong> ist eine breite Schale aus Knochen. Sie trägt den Oberkörper, und die Beine sind in den Hüftgelenken daran befestigt.
-Darum kann der Oberkörper auf den Beinen ruhen. In der Schale liegen geschützt Organe aus dem Bauchraum.</li>
-<li>Die <strong>Beinknochen</strong> sind lang und besonders dick, denn sie tragen das ganze Körpergewicht. Der
-Oberschenkelknochen ist der längste und stärkste Knochen im Körper. Je mehr ein Knochen tragen muss, desto
-dicker und stärker ist er gebaut. Darum sind die Knochen der Arme und Finger dünner.</li>
-<li>Das <strong>Schlüsselbein</strong> ist ein schlanker Knochen wie eine Strebe zwischen Brustbein und Schulter. Es hält die Schulter
-im Abstand zum Brustkorb. Darum kann der Arm frei schwingen. Das <strong>Schienbein</strong> ist der dicke Knochen vorn im
-Unterschenkel und trägt dort das Gewicht. Der <strong>Oberarmknochen</strong> ist ein langer Röhrenknochen und der Hebel
-für Bewegungen des Arms.</li>
+<li><strong>Schädel:</strong> runde, feste Kapsel aus verwachsenen Knochenplatten → schützt das Gehirn, weil ein Schlag an der
+runden Form abgleitet und sich verteilt, wie bei einem Helm.</li>
+<li><strong>Wirbelsäule:</strong> Reihe vieler kleiner Wirbel mit federnden Bandscheiben dazwischen → hält aufrecht, lässt dich
+bücken und drehen und federt Stöße ab, weil sie aus vielen Teilen besteht. Ein einziger langer Knochen wäre
+steif. In einem Kanal durch die Wirbel liegt geschützt das Rückenmark, ein dicker Strang von Nerven.</li>
+<li><strong>Rippen und Brustbein:</strong> Käfig mit Lücken, vorn mit biegsamem Knorpel am Brustbein → schützt Herz und Lunge und
+gibt beim Einatmen doch nach, weil die Lücken und der Knorpel den Brustkorb weiten lassen. Eine feste Platte
+würde das Atmen verhindern.</li>
+<li><strong>Becken:</strong> breite Schale aus Knochen → trägt den Oberkörper und schützt Organe aus dem Bauchraum, weil die
+Schale sie trägt und umschließt. Die Beine sind in den Hüftgelenken daran befestigt.</li>
+<li><strong>Beinknochen:</strong> lang und besonders dick → tragen das ganze Körpergewicht, weil ein Knochen so stark gebaut
+ist, wie er tragen muss. Der Oberschenkelknochen ist der längste und stärkste Knochen. Arm- und Fingerknochen
+sind dünner.</li>
+<li><strong>Schlüsselbein:</strong> schlanker Knochen wie eine Strebe zwischen Brustbein und Schulter → hält die Schulter im
+Abstand zum Brustkorb, weil der Arm dann frei schwingen kann.</li>
+<li><strong>Schienbein:</strong> dicker Knochen vorn im Unterschenkel → trägt dort das Gewicht, weil der Unterschenkel unter dem
+Knie das Körpergewicht abstützt.</li>
+<li><strong>Oberarmknochen:</strong> langer Röhrenknochen → Hebel für die Bewegungen des Arms, weil die Muskeln an ihm ziehen.</li>
 </ul></div>
 </div>
-<div class="explainer-block" data-block="erklaerung/6" data-block-id="a2d377cc" data-block-type="table" data-block-order="13">
+</section>
+<div class="explainer-block" data-block="erklaerung/3" data-block-id="a2d377cc" data-block-type="table" data-block-order="12">
 <div class="block-table" role="region" aria-label="Drei Aufgaben des Skeletts" tabindex="0"><table><caption>Drei Aufgaben des Skeletts</caption><thead><tr><th scope="col">Aufgabe</th><th scope="col">Beispiel</th></tr></thead><tbody><tr><th scope="row">Stütze</th><td>Die Wirbelsäule und die Beinknochen halten den Körper aufrecht.</td></tr><tr><th scope="row">Schutz</th><td>Der Schädel umgibt das Gehirn, der Brustkorb umgibt Herz und Lunge.</td></tr><tr><th scope="row">Bewegung</th><td>Muskeln ziehen an den Knochen. So bewegen sich Arme und Beine.</td></tr></tbody></table></div>
 </div>
-<div class="explainer-block" data-block="erklaerung/7" data-block-id="a077c6b4" data-block-type="note" data-block-order="14">
+<div class="explainer-block" data-block="erklaerung/4" data-block-id="a077c6b4" data-block-type="note" data-block-order="13">
 <div class="explainer-box explainer-note">
 <h3 class="explainer-box-title">Merke</h3>
-<div class="explainer-block" data-block="erklaerung/7/1" data-block-id="fecd63c7" data-block-type="text" data-block-order="15">
+<div class="explainer-block" data-block="erklaerung/4/1" data-block-id="fecd63c7" data-block-type="text" data-block-order="14">
 <div class="block-text"><p>Knochen sind lebendig. Sie wachsen mit dir und werden im Körper ständig umgebaut.</p></div>
 </div>
 </div>
@@ -153,7 +155,7 @@ für Bewegungen des Arms.</li>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Aufgaben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="4e78f83b" data-block-type="matching" data-block-order="16">
+<div class="explainer-block" data-block="uebung/1" data-block-id="4e78f83b" data-block-type="matching" data-block-order="15">
 <div class="explainer-exercise explainer-question" id="teile-benennen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-teile-benennen" data-id="teile-benennen" data-type="matching">
@@ -185,7 +187,7 @@ für Bewegungen des Arms.</li>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"teile-benennen","text":"Ordne jedem Knochenteil im Bild seinen Namen zu.","explanation":"Die Teile liegen von oben nach unten übereinander. Der Schädel sitzt am Kopf, der Brustkorb in der Brust, die Wirbelsäule in der Mitte des Rückens, das Becken unten am Rumpf und der Oberschenkelknochen im Bein.","links":[],"material":[{"type":"labelled-figure","image":"images/skelett-vorne.svg","alt":"Das Skelett eines Menschen von vorn. 1 Schädel, 3 Brustkorb, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen.","caption":"Das Skelett mit fünf nummerierten Teilen.","legend":false,"labels":[{"marker":"1","x":47.3,"y":6.7,"text":"Schädel"},{"marker":"3","x":52.9,"y":26.7,"text":"Brustkorb"},{"marker":"5","x":47.3,"y":37.2,"text":"Wirbelsäule"},{"marker":"6","x":52.9,"y":41.3,"text":"Becken"},{"marker":"7","x":54.7,"y":53.3,"text":"Oberschenkelknochen"}],"source":"Human skeleton front en.svg von LadyofHats (Mariana Ruiz Villarreal), Wikimedia Commons (File:Human_skeleton_front_en.svg); Beschriftung und Hintergrund entfernt, Zahlen gerundet, auf breitere Fläche gesetzt","licence":"gemeinfrei"}],"type":"matching","pairs":[{"left":"1","right":"Schädel"},{"left":"3","right":"Brustkorb"},{"left":"5","right":"Wirbelsäule"},{"left":"6","right":"Becken"},{"left":"7","right":"Oberschenkelknochen"}],"distractors":["Oberarmknochen"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="add54a4f" data-block-type="single-choice" data-block-order="17">
+<div class="explainer-block" data-block="uebung/2" data-block-id="add54a4f" data-block-type="single-choice" data-block-order="16">
 <div class="explainer-exercise explainer-question" id="kopf-sturz">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-kopf-sturz" data-id="kopf-sturz" data-type="single-choice">
@@ -219,7 +221,7 @@ für Bewegungen des Arms.</li>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"kopf-sturz","text":"Selin stolpert beim Rennen und schlägt mit dem Kopf auf den Boden. Sie hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?","explanation":"Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.","links":[],"type":"single-choice","options":[{"text":"Die Haut am Kopf ist so dick, dass sie den Stoß fast ganz abfängt.","correct":false,"info":"Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab."},{"text":"Der Schädel ist ein fester Knochen und umgibt das Gehirn wie ein Helm.","correct":true,"info":"Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter."},{"text":"Das Gehirn ist so gut gepolstert, dass es nie verletzt werden kann.","correct":false,"info":"Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="a184f95d" data-block-type="matching" data-block-order="18">
+<div class="explainer-block" data-block="uebung/3" data-block-id="de69dba0" data-block-type="matching" data-block-order="17">
 <div class="explainer-exercise explainer-question" id="was-schuetzt-was">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-was-schuetzt-was" data-id="was-schuetzt-was" data-type="matching">
@@ -236,19 +238,19 @@ für Bewegungen des Arms.</li>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <p><strong>Richtige Antwort:</strong> Selin bekommt beim Ballspiel einen Ball gegen die Brust. – der Brustkorb; Mia trägt einen schweren Rucksack auf dem Rücken. – die Wirbelsäule; Jona springt vom Kasten und landet auf den Füßen. – die Beinknochen</p>
-<p class="question-explanation">Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.</p>
+<p class="question-explanation">Der Brustkorb schützt Herz und Lunge, weil die Rippen wie ein Käfig um sie liegen. Die Wirbelsäule trägt Last und hält den Körper aufrecht, und die dicken Beinknochen tragen beim Landen das Körpergewicht.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <p><strong>Richtige Antwort:</strong> Selin bekommt beim Ballspiel einen Ball gegen die Brust. – der Brustkorb; Mia trägt einen schweren Rucksack auf dem Rücken. – die Wirbelsäule; Jona springt vom Kasten und landet auf den Füßen. – die Beinknochen</p>
-<p class="question-explanation">Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.</p>
+<p class="question-explanation">Der Brustkorb schützt Herz und Lunge, weil die Rippen wie ein Käfig um sie liegen. Die Wirbelsäule trägt Last und hält den Körper aufrecht, und die dicken Beinknochen tragen beim Landen das Körpergewicht.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-schuetzt-was","text":"Wer schützt oder stützt in diesen Fällen? Ordne jedem Fall den Teil des Skeletts zu.","explanation":"Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.","links":[],"type":"matching","pairs":[{"left":"Selin bekommt beim Ballspiel einen Ball gegen die Brust.","right":"der Brustkorb"},{"left":"Mia trägt einen schweren Rucksack auf dem Rücken.","right":"die Wirbelsäule"},{"left":"Jona springt vom Kasten und landet auf den Füßen.","right":"die Beinknochen"}],"distractors":["der Oberarmknochen"]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-schuetzt-was","text":"Wer schützt oder stützt in diesen Fällen? Ordne jedem Fall den Teil des Skeletts zu.","explanation":"Der Brustkorb schützt Herz und Lunge, weil die Rippen wie ein Käfig um sie liegen. Die Wirbelsäule trägt Last und hält den Körper aufrecht, und die dicken Beinknochen tragen beim Landen das Körpergewicht.","links":[],"type":"matching","pairs":[{"left":"Selin bekommt beim Ballspiel einen Ball gegen die Brust.","right":"der Brustkorb"},{"left":"Mia trägt einen schweren Rucksack auf dem Rücken.","right":"die Wirbelsäule"},{"left":"Jona springt vom Kasten und landet auf den Füßen.","right":"die Beinknochen"}],"distractors":["der Oberarmknochen"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="3c40ce93" data-block-type="matching" data-block-order="19">
+<div class="explainer-block" data-block="uebung/4" data-block-id="3c40ce93" data-block-type="matching" data-block-order="18">
 <div class="explainer-exercise explainer-question" id="bau-grund">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-bau-grund" data-id="bau-grund" data-type="matching">
@@ -277,7 +279,7 @@ für Bewegungen des Arms.</li>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"bau-grund","text":"Warum sind Teile des Skeletts so gebaut? Ordne jedem Bau seinen Grund zu.","explanation":"Die Form jedes Teils passt zu seiner Aufgabe. Viele kleine Teile machen beweglich, Lücken und Knorpel lassen das Atmen zu, und eine Schale trägt und umschließt.","links":[],"type":"matching","pairs":[{"left":"Der Brustkorb hat Lücken zwischen den Rippen und biegsamen Knorpel.","right":"Er schützt Herz und Lunge und gibt beim Einatmen nach."},{"left":"Die Wirbelsäule besteht aus vielen einzelnen Wirbeln.","right":"Man kann sich bücken und drehen, und sie federt Stöße ab."},{"left":"Das Becken ist eine breite Schale aus Knochen.","right":"Es trägt den Oberkörper und schützt Organe im Bauch."}],"distractors":["Er ist innen ganz voll und deshalb besonders schwer."]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/5" data-block-id="61b90077" data-block-type="single-choice" data-block-order="20">
+<div class="explainer-block" data-block="uebung/5" data-block-id="61b90077" data-block-type="single-choice" data-block-order="19">
 <div class="explainer-exercise explainer-question" id="knochen-dick">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-knochen-dick" data-id="knochen-dick" data-type="single-choice">
@@ -311,7 +313,7 @@ für Bewegungen des Arms.</li>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"knochen-dick","text":"Ein Elefant wiegt viel mehr als ein Hund. Was ist bei den Beinknochen des Elefanten anders, und warum?","explanation":"Wer viel tragen muss, ist dick und stark gebaut. Das gilt auch für Brückenpfeiler.","links":[],"type":"single-choice","options":[{"text":"Sie sind länger, weil der Elefant größer ist, und sonst genauso gebaut wie beim Hund.","correct":false,"info":"Die Länge allein reicht nicht. Bei einem schweren Tier müssen die Beinknochen auch dicker und stärker sein."},{"text":"Sie sind aus einem härteren Stoff, den Hunde nicht haben.","correct":false,"info":"Alle Wirbeltiere haben Knochen aus dem gleichen Stoff. Sie unterscheiden sich in Form und Dicke."},{"text":"Sie sind viel dicker, weil sie ein viel größeres Gewicht tragen müssen.","correct":true,"info":"Richtig. Ein Knochen ist so stark gebaut, wie er tragen muss."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/6" data-block-id="d0f19bae" data-block-type="single-choice" data-block-order="21">
+<div class="explainer-block" data-block="uebung/6" data-block-id="d0f19bae" data-block-type="single-choice" data-block-order="20">
 <div class="explainer-exercise explainer-question" id="bruch-heilt">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-bruch-heilt" data-id="bruch-heilt" data-type="single-choice">
@@ -345,7 +347,7 @@ für Bewegungen des Arms.</li>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"bruch-heilt","text":"Ein Kind aus der Nachbarklasse hat sich den Arm gebrochen. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?","explanation":"Dass ein Bruch heilt, zeigt, dass Knochen leben und sich umbauen.","links":[],"type":"single-choice","options":[{"text":"Der Gips hat die beiden Knochenteile wieder zusammengeklebt.","correct":false,"info":"Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst."},{"text":"Ein Knochen ist tot und wird im Gips nur wieder fest gedrückt.","correct":false,"info":"Knochen sind nicht tot. Sie bestehen aus lebendem Gewebe, das wachsen und heilen kann."},{"text":"Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist.","correct":true,"info":"Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/7" data-block-id="3919681c" data-block-type="single-choice" data-block-order="22">
+<div class="explainer-block" data-block="uebung/7" data-block-id="3919681c" data-block-type="single-choice" data-block-order="21">
 <div class="explainer-exercise explainer-question" id="knochen-baby">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-knochen-baby" data-id="knochen-baby" data-type="single-choice">
@@ -382,7 +384,7 @@ für Bewegungen des Arms.</li>
 </section>
 <section class="explainer-section">
 <h2 id="ausblick">Jonas Antwort und der nächste Schritt</h2>
-<div class="explainer-block" data-block="ausblick/1" data-block-id="b8b85e0f" data-block-type="text" data-block-order="23">
+<div class="explainer-block" data-block="ausblick/1" data-block-id="b8b85e0f" data-block-type="text" data-block-order="22">
 <div class="block-text"><p>Jonas Frage war: „Was trägt mich, wenn ich renne?“ Jetzt weißt du es: Die Wirbelsäule und die Beinknochen
 halten ihn aufrecht, und sein Schädel und Brustkorb schützen Gehirn, Herz und Lunge. Aber ein Knochen allein
 biegt sich nicht. Wie kann Jona das Knie beugen? Dafür gibt es Gelenke. Sie sind das Thema der nächsten
@@ -430,7 +432,7 @@ Seite.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"biologie-koerper","app":"Mein Körper: Bewegung, Ernährung und Verdauung","root":"../../","repository":"lernapps/biologie-koerper","revision":"b40ad67","page":{"title":"Das Skelett","order":0}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"biologie-koerper","app":"Mein Körper: Bewegung, Ernährung und Verdauung","root":"../../","repository":"lernapps/biologie-koerper","revision":"1e8393f","page":{"title":"Das Skelett","order":0}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

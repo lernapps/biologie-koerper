@@ -118,7 +118,7 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
   - ✓ Ihre Muskeln haben beim Laufen viel Energie verbraucht. – Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
   - ✗ Sport macht immer müde, mit dem Essen hat das nichts zu tun. – Die Müdigkeit hat einen Grund. Die Muskeln haben Energie verbraucht, die aus dem Essen wieder aufgefüllt wird.
 - Lösung: Ihre Muskeln haben beim Laufen viel Energie verbraucht.
-- Erklärung: Bewegung verbraucht Energie, die der Körper aus Nährstoffen gewinnt.
+- Erklärung: Bewegung verbraucht Energie, weil die Muskeln dabei arbeiten. Die Energie gewinnt der Körper aus Nährstoffen.
 - Link: [../?via=tutor#mia-muede](../?via=tutor#mia-muede)
 
 ### Aufgabe zittern-kalt
@@ -142,7 +142,7 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
   - ✗ Im Schlaf braucht man weniger Energie, also gar keine. – Weniger heißt nicht keine. Die Organe und die Körperwärme brauchen immer Energie.
   - ✓ Auch im Schlaf arbeiten die Organe weiter, das braucht Energie. – Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
 - Lösung: Auch im Schlaf arbeiten die Organe weiter, das braucht Energie.
-- Erklärung: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt.
+- Erklärung: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt, weil das Herz und die anderen Organe immer arbeiten.
 - Link: [../?via=tutor#schlaf-energie](../?via=tutor#schlaf-energie)
 
 ### Aufgabe zwei-kinder
@@ -154,12 +154,12 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
   - ✗ Beide brauchen gleich viel, denn der Bedarf hängt nur vom Alter ab. – Das Alter spielt eine Rolle. Aber auch Bewegung und Wachstum ändern den Bedarf.
   - ✗ Das Kind, das sitzt, weil Denken die meiste Energie braucht. – Auch Denken braucht Energie, aber viel weniger als lange Bewegung.
 - Lösung: Das Fußballkind, denn Bewegung und Wachstum brauchen Energie.
-- Erklärung: Wer sich viel bewegt und wächst, braucht mehr Energie.
+- Erklärung: Wer sich viel bewegt und wächst, braucht mehr Energie, weil Muskelarbeit und das Aufbauen neuer Körperteile Energie kosten.
 - Link: [../?via=tutor#zwei-kinder](../?via=tutor#zwei-kinder)
 
 ### Aufgabe riegel-vergleich
 
-- Aufgabe: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Wie viele kJ hat Riegel B mehr als Riegel A? Rechne mit 1 kcal = 4,2 kJ. Bis zu 10 kJ daneben zählt noch als richtig.
+- Aufgabe: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Wie viele kJ hat Riegel B mehr als Riegel A? Rechne mit 1 kcal = 4,2 kJ. Schreibe nur die Zahl, ohne Einheit. Bis zu 10 kJ daneben zählt noch als richtig.
 - Antwortformat: eine Zahl eintippen (kJ)
 - Lösung: 50 kJ (erlaubte Abweichung: 10 kJ)
 - Erklärung: 250 kcal sind etwa 1050 kJ. Das sind etwa 50 kJ mehr als bei Riegel A.
@@ -171,7 +171,7 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 
 ### Aufgabe kcal-in-kj
 
-- Aufgabe: „Auf Mias Müsliriegel steht: {kcal} kcal. Wie viele Kilojoule (kJ) sind das ungefähr? Rechne mit 1 kcal ≈ 4,2 kJ.“
+- Aufgabe: „Auf Mias Müsliriegel steht: {kcal} kcal. Wie viele Kilojoule (kJ) sind das ungefähr? Rechne mit 1 kcal ≈ 4,2 kJ. Schreibe nur die Zahl, ohne Einheit.“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Nimm die Zahl der Kilokalorien mal 4,2.“
 - Lösungsweg:

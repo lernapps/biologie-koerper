@@ -77,38 +77,39 @@ Hinten am Kopf liegt der **Schädel**, und in der Mitte des Rückens spürst du 
 
 Bild: Das Skelett eines Menschen von vorn, ein 3D-Modell. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel. Bildunterschrift: Die Teile des Skeletts, von oben nach unten. Du hast alle Knochen doppelt, links und rechts. Der Brustkorb besteht aus den Rippen und dem Brustbein. Jeder Knochen ist links und rechts da, die Zahl steht nur an einem. Drück auf den Knopf im Bild, dann lädt ein 3D-Modell. Zieh mit dem Finger oder der Maus, um es zu drehen. Tipp auf das Auge in der Liste, dann verschwindet ein Teil. Beschriftungen: 1 Schädel, 2 Schlüsselbein, 3 Brustkorb, 4 Oberarmknochen, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen, 8 Schienbein
 
-Bild: Zeichnung des Skeletts eines Menschen von vorn, ohne Beschriftung. Bildunterschrift: Dasselbe Skelett als Zeichnung.
-
 - **Skelett**: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben über 300 Knochen und Knorpelstücke, von denen viele später zusammenwachsen.
 
-**Wie ein Knochen gebaut ist.** Ein Knochen ist außen hart und fest. Innen ist er nicht ganz voll: Dort liegt ein
-Gerüst aus feinen Stäbchen mit vielen kleinen Hohlräumen, und in der Mitte vieler Knochen sitzt das weiche
-Knochenmark. Das hat einen Grund: Die harte Hülle macht den Knochen stabil, und die Hohlräume machen ihn leicht.
-Wäre er innen ganz voll, wäre dein Skelett so schwer, dass Rennen und Springen viel mühsamer wären. Ähnlich ist ein
-Fahrradrahmen aus Rohren gebaut: stabil und doch leicht. Der Vergleich passt nur zum Teil: Ein Knochen ist lebendig
-und wächst, ein Rohr nicht. Hart wird der Knochen durch Calcium, einen Mineralstoff aus dem Essen (mehr dazu auf der Seite Nährstoffe). Im Knochenmark entsteht außerdem Blut.
+#### Wie ein Knochen gebaut ist
 
-**Warum die Teile so gebaut sind.** Jeder Teil des Skeletts hat die Form, die zu seiner Aufgabe passt:
+**Knochen: außen hart, innen ein Gerüst mit Hohlräumen → fest und doch leicht, weil …** Die harte Hülle macht den
+Knochen stabil, und die Hohlräume im Gerüst aus feinen Stäbchen machen ihn leicht. In der Mitte vieler Knochen
+sitzt das weiche Knochenmark, in dem Blut entsteht. Wäre ein Knochen innen ganz voll, wäre dein Skelett so schwer,
+dass Rennen und Springen mühsam wären. Ähnlich ist ein Fahrradrahmen aus Rohren gebaut: stabil und doch leicht.
+Der Vergleich passt nur zum Teil: Ein Knochen ist lebendig und wächst, ein Rohr nicht. Hart wird der Knochen durch
+Calcium, einen Mineralstoff aus dem Essen (mehr dazu auf der Seite Nährstoffe).
 
-- Der **Schädel** ist eine runde, feste Kapsel aus Knochenplatten, die miteinander verwachsen sind. Die runde Form
-  lässt einen Schlag abgleiten und verteilt ihn. Darum schützt der Schädel das weiche Gehirn wie ein Helm.
-- Die **Wirbelsäule** ist kein einzelner langer Knochen, sondern eine Reihe vieler kleiner Wirbel. Zwischen ihnen
-  liegen federnde Scheiben, die Bandscheiben. Darum kannst du dich bücken und drehen, und die Wirbelsäule federt
-  Stöße beim Springen ab. Ein einziger langer Knochen wäre steif. In einem Kanal durch die Wirbel liegt außerdem
-  geschützt das Rückenmark, ein dicker Strang von Nerven.
-- Die **Rippen** bilden mit dem Brustbein einen Käfig um Herz und Lunge. Zwischen den Rippen sind Lücken, und die
-  Rippen sind vorn mit biegsamem Knorpel am Brustbein befestigt. Darum schützt der Brustkorb und gibt beim
-  Einatmen doch nach: Er weitet sich, und die Lunge hat Platz. Eine feste Platte würde schützen, aber das Atmen
-  verhindern.
-- Das **Becken** ist eine breite Schale aus Knochen. Sie trägt den Oberkörper, und die Beine sind in den Hüftgelenken daran befestigt.
-  Darum kann der Oberkörper auf den Beinen ruhen. In der Schale liegen geschützt Organe aus dem Bauchraum.
-- Die **Beinknochen** sind lang und besonders dick, denn sie tragen das ganze Körpergewicht. Der
-  Oberschenkelknochen ist der längste und stärkste Knochen im Körper. Je mehr ein Knochen tragen muss, desto
-  dicker und stärker ist er gebaut. Darum sind die Knochen der Arme und Finger dünner.
-- Das **Schlüsselbein** ist ein schlanker Knochen wie eine Strebe zwischen Brustbein und Schulter. Es hält die Schulter
-  im Abstand zum Brustkorb. Darum kann der Arm frei schwingen. Das **Schienbein** ist der dicke Knochen vorn im
-  Unterschenkel und trägt dort das Gewicht. Der **Oberarmknochen** ist ein langer Röhrenknochen und der Hebel
-  für Bewegungen des Arms.
+#### Die Teile: Bau und Aufgabe
+
+Jeder Teil hat die Form, die zu seiner Aufgabe passt. Zu jedem Teil steht hier: Bau → Aufgabe, weil …
+
+- **Schädel:** runde, feste Kapsel aus verwachsenen Knochenplatten → schützt das Gehirn, weil ein Schlag an der
+  runden Form abgleitet und sich verteilt, wie bei einem Helm.
+- **Wirbelsäule:** Reihe vieler kleiner Wirbel mit federnden Bandscheiben dazwischen → hält aufrecht, lässt dich
+  bücken und drehen und federt Stöße ab, weil sie aus vielen Teilen besteht. Ein einziger langer Knochen wäre
+  steif. In einem Kanal durch die Wirbel liegt geschützt das Rückenmark, ein dicker Strang von Nerven.
+- **Rippen und Brustbein:** Käfig mit Lücken, vorn mit biegsamem Knorpel am Brustbein → schützt Herz und Lunge und
+  gibt beim Einatmen doch nach, weil die Lücken und der Knorpel den Brustkorb weiten lassen. Eine feste Platte
+  würde das Atmen verhindern.
+- **Becken:** breite Schale aus Knochen → trägt den Oberkörper und schützt Organe aus dem Bauchraum, weil die
+  Schale sie trägt und umschließt. Die Beine sind in den Hüftgelenken daran befestigt.
+- **Beinknochen:** lang und besonders dick → tragen das ganze Körpergewicht, weil ein Knochen so stark gebaut
+  ist, wie er tragen muss. Der Oberschenkelknochen ist der längste und stärkste Knochen. Arm- und Fingerknochen
+  sind dünner.
+- **Schlüsselbein:** schlanker Knochen wie eine Strebe zwischen Brustbein und Schulter → hält die Schulter im
+  Abstand zum Brustkorb, weil der Arm dann frei schwingen kann.
+- **Schienbein:** dicker Knochen vorn im Unterschenkel → trägt dort das Gewicht, weil der Unterschenkel unter dem
+  Knie das Körpergewicht abstützt.
+- **Oberarmknochen:** langer Röhrenknochen → Hebel für die Bewegungen des Arms, weil die Muskeln an ihm ziehen.
 
 Drei Aufgaben des Skeletts:
 - Aufgabe | Beispiel
@@ -168,7 +169,7 @@ Seite.
 - Aufgabe: Wer schützt oder stützt in diesen Fällen? Ordne jedem Fall den Teil des Skeletts zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Selin bekommt beim Ballspiel einen Ball gegen die Brust. – der Brustkorb; Mia trägt einen schweren Rucksack auf dem Rücken. – die Wirbelsäule; Jona springt vom Kasten und landet auf den Füßen. – die Beinknochen
-- Erklärung: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.
+- Erklärung: Der Brustkorb schützt Herz und Lunge, weil die Rippen wie ein Käfig um sie liegen. Die Wirbelsäule trägt Last und hält den Körper aufrecht, und die dicken Beinknochen tragen beim Landen das Körpergewicht.
 - Link: [../?via=tutor#was-schuetzt-was](../?via=tutor#was-schuetzt-was)
 
 ### Aufgabe bau-grund

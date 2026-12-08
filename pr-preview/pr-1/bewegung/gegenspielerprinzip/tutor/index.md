@@ -152,7 +152,7 @@ Nr. | Aufgabe | Lösung | F1 | F2
   - ✓ Der Beuger zieht, der Strecker lässt locker und wird gedehnt. – Richtig. Zum Beugen zieht der Beuger. Der Strecker gibt nach, sonst bliebe der Arm steif.
   - ✗ Beide Muskeln ziehen gleich stark gegeneinander. – Dann würden sie gegeneinander ziehen und der Arm bliebe steif. Zum Bewegen lässt der Gegenspieler locker.
 - Lösung: Der Beuger zieht, der Strecker lässt locker und wird gedehnt.
-- Erklärung: Bei jeder Bewegung zieht ein Muskel, und sein Gegenspieler lässt locker.
+- Erklärung: Bei jeder Bewegung zieht ein Muskel, und sein Gegenspieler lässt locker. Das ist nötig, weil ein Muskel nur ziehen und nicht schieben kann.
 - Link: [../?via=tutor#klettern](../?via=tutor#klettern)
 
 ### Aufgabe beuger-drueckt

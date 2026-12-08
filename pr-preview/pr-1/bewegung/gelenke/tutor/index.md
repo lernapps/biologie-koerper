@@ -68,27 +68,32 @@ Bild: Zwei Knochenstücke sind an einem Bolzen verbunden. Ein gebogener Doppelpf
 
 Bild: Schnitt durch ein Kugelgelenk. 1 Gelenkkopf, ein runder Knochenkopf links. 2 Gelenkpfanne, der Knochen rechts mit der Mulde. 3 Gelenkknorpel, die blaue Schicht auf beiden Knochen. 4 Gelenkschmiere, der gelbe Spalt dazwischen. 5 Gelenkkapsel, die rosa Hülle um das ganze Gelenk. 6 Band, der dicke braune Bogen außen, der Knochen mit Knochen verbindet. Bildunterschrift: Ein Gelenk im Schnitt: Der Kopf liegt in der Pfanne, dazwischen liegen Knorpel und Schmiere, außen die Kapsel und die Bänder. Beschriftungen: 1 Gelenkkopf, 2 Gelenkpfanne, 3 Gelenkknorpel, 4 Gelenkschmiere, 5 Gelenkkapsel, 6 Band
 
-**Warum ein Gelenk so gebaut ist.** Zwei Knochen, die fest verwachsen sind, bewegen sich nicht. Zwei Knochen, die nur
-lose nebeneinander liegen, halten nicht zusammen. Ein Gelenk kann beides: Die Knochen bleiben verbunden und
-lassen sich doch bewegen. Dafür hat jeder Teil seine Form:
+#### Die Teile des Gelenks: Bau und Aufgabe
 
-- Die Knochenenden passen ineinander: Der **Gelenkkopf** liegt in der **Gelenkpfanne**. Darum rutscht der Knochen
-  beim Bewegen nicht weg.
-- Der **Gelenkknorpel** ist eine glatte, federnde Schicht auf beiden Knochenenden, glatt wie Eis. Darum gleiten
-  die Knochen leicht aneinander vorbei und stoßen nicht hart zusammen.
-- Im Spalt liegt die **Gelenkschmiere**, eine Flüssigkeit, die wirkt wie Öl. Darum reibt es noch weniger.
-- Die **Gelenkkapsel** umschließt das Gelenk wie ein Sack. Darum bleibt die Schmiere im Gelenk und die Knochen
-  bleiben zusammen.
-- **Bänder** sind feste Stränge außen an der Kapsel. Sie verbinden Knochen mit Knochen. Darum kann das Gelenk nicht
-  zu weit nachgeben. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen.
+Zwei Knochen, die fest verwachsen sind, bewegen sich nicht. Zwei Knochen, die nur lose nebeneinander liegen,
+halten nicht zusammen. Ein Gelenk kann beides. Zu jedem Teil steht hier: Bau → Aufgabe, weil …
 
-Der Vergleich mit Eis passt nur zum Teil: Eis ist hart, Knorpel ist glatt und gibt etwas nach.
+- **Gelenkkopf und Gelenkpfanne:** Der Kopf liegt in einer Mulde → der Knochen wird geführt, weil er in der Pfanne
+  nicht wegrutscht.
+- **Gelenkknorpel:** glatte, federnde Schicht auf beiden Knochenenden, glatt wie Eis → die Knochen gleiten leicht
+  aneinander vorbei und stoßen nicht hart zusammen, weil der Knorpel glatt ist und nachgibt. Der Vergleich mit Eis
+  passt nur zum Teil: Eis ist hart, Knorpel gibt etwas nach.
+- **Gelenkschmiere:** Flüssigkeit im Spalt, die wirkt wie Öl → noch weniger Reibung, weil die Flüssigkeit die
+  Flächen glitschig macht.
+- **Gelenkkapsel:** Hülle wie ein Sack um das Gelenk → hält Knochen und Schmiere zusammen, weil sie das Gelenk
+  umschließt.
+- **Bänder:** feste Stränge außen an der Kapsel → verbinden Knochen mit Knochen, weil sie nicht nachgeben. Das
+  Gelenk kann darum nicht zu weit nachgeben. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen.
 
-**Warum es verschiedene Gelenke gibt.** Die Form der Knochenenden bestimmt, wie sich ein Gelenk bewegt. Im
-**Kugelgelenk** liegt eine Kugel in einer Pfanne, wie ein Ball in einer Mulde. Darum lässt sich der Knochen in
-alle Richtungen bewegen und drehen. Das brauchst du in der Schulter und der Hüfte. Im **Scharniergelenk** laufen
-die Knochenenden wie bei einer Tür in einer Führung. Darum klappt es nur in einer Ebene auf und zu. Das reicht im
-Knie und im Ellbogen, und es hält dort gut zusammen.
+#### Kugelgelenk und Scharniergelenk
+
+Die Form der Knochenenden bestimmt, wie sich ein Gelenk bewegt: Bau → Aufgabe, weil …
+
+- **Kugelgelenk:** Kugel in einer Pfanne, wie ein Ball in einer Mulde → bewegt sich in alle Richtungen und dreht
+  sich, weil sich die Kugel in der Mulde nach allen Seiten drehen kann. Das brauchst du in Schulter und Hüfte.
+- **Scharniergelenk:** Die Knochenenden laufen wie bei einer Tür in einer Führung → klappt nur in einer Ebene auf
+  und zu, weil die Führung nichts anderes zulässt. Das reicht im Knie und im Ellbogen, und es hält dort gut
+  zusammen.
 
 Zwei Gelenke kannst du auch in 3D ansehen. Drück auf den Knopf im Bild, dann lädt das Modell. Zieh mit dem Finger oder der Maus, um die Knochen zu drehen. Tipp auf das Auge in der Liste, dann verschwindet ein Knochen.
 Das **Schultergelenk** ist ein Kugelgelenk. Der Kopf des Oberarmknochens liegt in einer flachen Pfanne am Schulterblatt.
@@ -97,7 +102,7 @@ Bild: Die Knochen der rechten Schulter von vorn. 1 Schlüsselbein, der Knochen o
 
 Das **Ellbogengelenk** ist ein Scharniergelenk. Das untere Ende des Oberarmknochens bildet mit der Elle ein
 Scharnier. Darum kannst du den Ellbogen nur beugen und strecken. Die Speiche liegt neben der Elle und kann sich um
-sie drehen. Darum kannst du die Handfläche nach oben und nach unten drehen.
+sie drehen. Darum kannst du die Handfläche nach oben und nach unten drehen. Das Beugen kommt also vom Scharnier, das Drehen von der Speiche.
 
 Bild: Die Knochen des rechten Ellbogens von vorn. 1 Oberarmknochen, der dicke Knochen oben. 2 Elle, der Unterarmknochen rechts. 3 Speiche, der Unterarmknochen links. Bildunterschrift: Das Ellbogengelenk, ein Scharniergelenk. Die Knochen sind oben und unten gekürzt. Beschriftungen: 1 Oberarmknochen, 2 Elle, 3 Speiche
 
@@ -175,7 +180,7 @@ drankommen.
   - ✓ Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk. – Richtig. Der runde Kopf der Schulter dreht sich in der Pfanne in alle Richtungen. Das Scharnier im Ellbogen lässt nur auf und zu zu.
   - ✗ Der Ellbogen ist weniger fest mit dem Körper verbunden als die Schulter. – Beide Gelenke sind fest und gut verbunden. Der Unterschied liegt in der Form des Gelenks.
 - Lösung: Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk.
-- Erklärung: Die Form des Gelenks bestimmt, wie es sich bewegt.
+- Erklärung: Die Form des Gelenks bestimmt, wie es sich bewegt. Ein runder Kopf in einer Pfanne kann in alle Richtungen schwenken, ein Scharnier nur auf und zu.
 - Link: [../?via=tutor#schulter-ellbogen](../?via=tutor#schulter-ellbogen)
 
 ### Aufgabe lampe-gelenk
@@ -187,7 +192,7 @@ drankommen.
   - ✓ das Hüftgelenk, denn dort kann sich das Bein in alle Richtungen bewegen – Richtig. Die Hüfte ist ein Kugelgelenk. Ein runder Kopf in einer Pfanne lässt Bewegung in alle Richtungen zu.
   - ✗ das Gelenk in der Mitte des Fingers, weil es sich bewegt – Die Gelenke zwischen den Fingergliedern sind Scharniergelenke. Sie klappen nur auf und zu.
 - Lösung: das Hüftgelenk, denn dort kann sich das Bein in alle Richtungen bewegen
-- Erklärung: Wer ein Gelenk sieht, das in alle Richtungen beweglich ist, kann auf einen runden Kopf in einer Pfanne schließen.
+- Erklärung: Ein Gelenk, das in alle Richtungen beweglich ist, hat einen runden Kopf in einer Pfanne, denn nur so kann der Knochen in jede Richtung schwenken.
 - Link: [../?via=tutor#lampe-gelenk](../?via=tutor#lampe-gelenk)
 
 ### Aufgabe scharniergelenke
@@ -200,7 +205,7 @@ drankommen.
   - ✗ die Hüfte – Die Hüfte ist ein Kugelgelenk. Du kannst das Bein nach vorn, zur Seite und kreisend bewegen.
   - ✗ die Schulter – Die Schulter ist ein Kugelgelenk. Du kannst den Arm in jede Richtung bewegen.
 - Lösung: der Ellbogen; das Knie
-- Erklärung: Ellbogen und Knie klappen nur auf und zu. Schulter und Hüfte bewegen sich in alle Richtungen.
+- Erklärung: Ellbogen und Knie sind Scharniergelenke, darum klappen sie nur auf und zu. Schulter und Hüfte sind Kugelgelenke, darum bewegen sie sich in alle Richtungen.
 - Link: [../?via=tutor#scharniergelenke](../?via=tutor#scharniergelenke)
 
 ### Aufgabe gelenk-trocken
@@ -212,5 +217,5 @@ drankommen.
   - ✗ Nichts, denn Knochen sind hart genug und nutzen sich nicht ab. – Auch harte Knochen nutzen sich ab, wenn sie aufeinander reiben. Der Knorpel schützt sie davor.
   - ✓ Die Knochen würden aufeinander reiben, das täte weh. – Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
 - Lösung: Die Knochen würden aufeinander reiben, das täte weh.
-- Erklärung: Knorpel und Schmiere machen die Bewegung leicht und schützen die Knochen.
+- Erklärung: Knorpel und Schmiere machen die Bewegung leicht und schützen die Knochen, weil sonst die harten Knochenenden aufeinander reiben würden.
 - Link: [../?via=tutor#gelenk-trocken](../?via=tutor#gelenk-trocken)

@@ -144,7 +144,7 @@ beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit
 
 ### Aufgabe fett-kj
 
-- Aufgabe: „Jonas Pausenbrot hat {fett} g Fett. Ein Gramm Fett liefert etwa 37 kJ. Wie viel Energie in kJ liefert das Fett im Brot?“
+- Aufgabe: „Jonas Pausenbrot hat {fett} g Fett. Ein Gramm Fett liefert etwa 37 kJ. Wie viel Energie in kJ liefert das Fett im Brot? Schreibe nur die Zahl, ohne Einheit.“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Rechne die Gramm Fett mal 37 kJ je Gramm.“
 - Lösungsweg:
@@ -184,7 +184,7 @@ Nr. | fett | Lösung | F1 | F2
   - ✓ Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Jona braucht etwas zu essen.
   - ✗ Die Tablette war zu klein, mit mehr Vitaminen wäre Jona fit. – Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
 - Lösung: Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen.
-- Erklärung: Energie liefern nur Kohlenhydrate, Fette und Eiweiße.
+- Erklärung: Energie liefern nur Kohlenhydrate, Fette und Eiweiße. Vitamine regeln und schützen im Körper, aber sie enthalten keine Energie, die der Körper nutzen kann.
 - Link: [../?via=tutor#vitamine-tablette](../?via=tutor#vitamine-tablette)
 
 ### Aufgabe ballaststoffe-urteil
