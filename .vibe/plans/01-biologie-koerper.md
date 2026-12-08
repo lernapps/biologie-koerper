@@ -249,9 +249,9 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 - [x] Seite essen-und-verdauung/verdauungsorgane: Komponente TeilchenReise mit Test, organe.yaml, Körperumriss Ebene Verdauung (Fable), Darmzotten-Schema, ordering+ vermerken, Fehlvorstellungen, Rückblick auf Kapitel 2.
 - [x] Seite energie-und-ernaehrung/energiebedarf: energiebedarf.yaml (DGE-Richtwerte), Teilchen-Maß, generated kJ und kcal mit Fehlern, Übungen.
 - [x] Seite energie-und-ernaehrung/ausgewogene-ernaehrung: Komponente Tagesteller mit Test, Teller- und Kioskzeichnungen (Fable), open-task Pausenkiosk, scope in app.yaml und auf jeder Seite, Rückblick auf Kapitel 3.
-- [ ] Selbsteinschätzungen je Kapitel, Glossar aller Fachwörter auf jeder Seite, Medienübersicht mit allen Bildnachweisen, Startseite (intro), Tutor-Regeln, Lizenzen prüfen (LICENSE, LICENSE-CONTENT.md, README, Urheber Oliver Jägle überall).
-- [ ] Eigenschaftsprüfung per Skript: alle Antworten jeder Übung durchprobieren, falsche aus der richtigen ableiten; typische Fehler paarweise unterscheidbar.
-- [ ] Alle Seiten bei 360 und 1280 px mit Playwright ansehen; Bilder, Körperumriss und Komponenten prüfen.
+- [x] Selbsteinschätzungen je Kapitel, Glossar aller Fachwörter auf jeder Seite, Medienübersicht mit allen Bildnachweisen, Startseite (intro), Tutor-Regeln, Lizenzen prüfen (LICENSE, LICENSE-CONTENT.md, README, Urheber Oliver Jägle überall).
+- [x] Eigenschaftsprüfung per Skript: alle Antworten jeder Übung durchprobieren, falsche aus der richtigen ableiten; typische Fehler paarweise unterscheidbar.
+- [x] Alle Seiten bei 360 und 1280 px mit Playwright ansehen; Bilder, Körperumriss und Komponenten prüfen.
 - [ ] Zwei Prüfer starten: Lernende (11 Jahre) und Fachprüfer Biologie, über Musterseite und ganze App; Funde und Änderungen im PR festhalten.
 <!-- tasks: pages (11 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
