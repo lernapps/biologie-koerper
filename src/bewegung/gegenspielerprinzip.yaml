@@ -106,7 +106,7 @@ blocks:
           extensor: Strecker
           joint: Ellbogengelenk
           slider: "Wie stark zieht der {muscle}?"
-          state: "Der Arm ist gerade {angle} Grad gebeugt (0 Grad ist ganz gerade, 140 Grad ganz gebeugt)."
+          state: "Der Ellbogen ist jetzt {angle} Grad gebeugt. 0 Grad ist ganz gerade, 140 Grad ganz gebeugt, und bei 70 Grad hängt der Arm locker."
           tasks:
             - text: "Selin holt mit dem Arm aus, um den Ball zu werfen. Bringe den Unterarm nach oben, so weit es geht."
               goal: gebeugt
@@ -142,12 +142,12 @@ blocks:
         id: klettern
         text: Jona klettert an der Stange und zieht sich hoch. Dabei werden seine Ellbogen immer stärker gebeugt. Welcher Muskel zieht, und was macht sein Gegenspieler?
         options:
-          - text: Der Beuger zieht, der Strecker lässt locker und wird gedehnt.
-            correct: true
-            info: Richtig. Zum Beugen zieht der Beuger. Der Strecker gibt nach, sonst bliebe der Arm steif.
           - text: Der Strecker zieht, der Beuger lässt locker.
             correct: false
             info: Der Strecker streckt den Arm. Zum Beugen muss der Beuger ziehen.
+          - text: Der Beuger zieht, der Strecker lässt locker und wird gedehnt.
+            correct: true
+            info: Richtig. Zum Beugen zieht der Beuger. Der Strecker gibt nach, sonst bliebe der Arm steif.
           - text: Beide ziehen gleich stark.
             correct: false
             info: Dann würden sie gegeneinander ziehen und der Arm bliebe steif. Zum Bewegen lässt der Gegenspieler locker.
@@ -156,15 +156,15 @@ blocks:
         id: beuger-drueckt
         text: Mia sagt, nach dem Beugen drücke der Beuger den Arm wieder gerade. Was ist an ihrer Aussage falsch?
         options:
-          - text: Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker.
-            correct: true
-            info: Richtig. Muskeln ziehen sich zusammen, drücken können sie nicht. Darum braucht jede Richtung ihren eigenen Muskel.
           - text: Der Arm streckt sich ganz von allein, dafür braucht man keinen Muskel.
             correct: false
-            info: Wenn der Arm hängt, hilft die Schwerkraft. Gegen einen Widerstand, zum Beispiel beim Werfen, muss der Strecker ziehen.
+            info: Wenn der Arm hängt, zieht er von allein nach unten. Gegen einen Widerstand, zum Beispiel beim Werfen, muss der Strecker ziehen.
           - text: Der Beuger ist dafür zu schwach.
             correct: false
             info: Es liegt nicht an der Kraft. Ein Muskel kann nie drücken, auch ein starker nicht.
+          - text: Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker.
+            correct: true
+            info: Richtig. Muskeln ziehen sich zusammen, drücken können sie nicht. Darum braucht jede Richtung ihren eigenen Muskel.
         explanation: Muskeln können nur ziehen. Für das Gegenteil braucht der Körper den Gegenspieler.
       - type: matching
         id: teile-zuordnen
@@ -196,4 +196,4 @@ blocks:
         text: |
           Selins Wurf besteht aus Zug und Gegenzug: Beim Ausholen zieht der Beuger, beim Werfen der Strecker. Du kennst jetzt
           die drei Teile, die Bewegung möglich machen: **Knochen**, die den Körper tragen, **Gelenke**, in denen er sich
-          bewegt, und **Muskeln** als Gegenspieler, die über Sehnen an den Knochen ziehen. Als Nächstes geht es um das, was die Muskeln antreibt: das Essen.
+          bewegt, und **Muskeln** als Gegenspieler, die über Sehnen an den Knochen ziehen. Muskeln brauchen Energie, um zu ziehen. Auf der nächsten Seite geht es um das Essen, aus dem sie diese Energie bekommen.

@@ -101,7 +101,7 @@ blocks:
           - type: labelled-figure
             image: images/gelenk-bau.svg
             alt: "Schnitt durch ein Kugelgelenk. 1 Gelenkkopf, 2 Gelenkpfanne, 3 Gelenkknorpel, 4 Gelenkschmiere, 5 Gelenkkapsel."
-            caption: Ein Gelenk im Schnitt mit fünf nummerierten Teilen. Die Nummern sind dieselben wie oben.
+            caption: Ein Gelenk im Schnitt mit fünf nummerierten Teilen.
             legend: false
             labels:
               - { marker: "1", x: 41.7, y: 43, text: Gelenkkopf }
@@ -130,15 +130,15 @@ blocks:
         id: schulter-ellbogen
         text: Jona kann den Arm in der Schulter in jede Richtung bewegen, im Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
         options:
-          - text: Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk.
-            correct: true
-            info: Richtig. Der runde Kopf der Schulter dreht sich in der Pfanne in alle Richtungen. Das Scharnier im Ellbogen lässt nur auf und zu zu.
           - text: Im Ellbogen fehlt die Gelenkschmiere.
             correct: false
             info: Jedes bewegliche Gelenk hat Gelenkschmiere. Sie sagt nichts darüber, in welche Richtungen sich das Gelenk bewegt.
+          - text: Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk.
+            correct: true
+            info: Richtig. Der runde Kopf der Schulter dreht sich in der Pfanne in alle Richtungen. Das Scharnier im Ellbogen lässt nur auf und zu zu.
           - text: Der Ellbogen ist kein Gelenk, sondern ein Knochen.
             correct: false
-            info: Im Ellbogen treffen drei Knochen zusammen. Dort sitzt ein Gelenk.
+            info: Im Ellbogen treffen Knochen zusammen. Dort sitzt ein Gelenk.
         explanation: Die Form des Gelenks bestimmt, wie es sich bewegt.
       - type: multiple-choice
         id: scharniergelenke
@@ -161,15 +161,15 @@ blocks:
         id: gelenk-trocken
         text: Mia stellt sich vor, in ihrem Knie gäbe es keine Gelenkschmiere und keinen Knorpel. Was würde passieren?
         options:
-          - text: Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab.
-            correct: true
-            info: Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
           - text: Das Knie ließe sich noch leichter bewegen.
             correct: false
             info: Ohne Schmiere und Knorpel wäre die Reibung groß. Das Knie ließe sich schwerer bewegen.
           - text: Nichts, Knochen sind hart genug, um aufeinander zu reiben.
             correct: false
             info: Auch harte Knochen nutzen sich ab, wenn sie aufeinander reiben. Der Knorpel schützt sie davor.
+          - text: Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab.
+            correct: true
+            info: Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
         explanation: Knorpel und Schmiere machen die Bewegung leicht und schützen die Knochen.
   - type: section
     id: ausblick

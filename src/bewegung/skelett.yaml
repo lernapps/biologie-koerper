@@ -99,16 +99,6 @@ blocks:
           - type: text
             text: Knochen sind lebendig. Sie wachsen mit dir und werden im Körper ständig umgebaut.
   - type: section
-    id: geschichte
-    title: Ein Blick in die Geschichte
-    blocks:
-      - type: figure
-        image: images/vesalius-skelett.jpg
-        alt: Ein alter Holzschnitt. Ein Skelett steht von vorn und stützt einen Arm auf einen Spaten, dahinter ist eine Berglandschaft.
-        caption: Der Arzt Andreas Vesalius zeichnete 1543 ein Skelett. Künstler stellten Skelette damals in Posen wie Lebende dar, darum stützt es sich auf einen Spaten. Die Schrift ist lateinisch, so schrieben Gelehrte damals. Suche die Teile aus der Liste oben im Bild.
-        source: Andreas Vesalius, De humani corporis fabrica, 1543, Seite 163 (Wikimedia Commons, File:Vesalius_Fabrica_p163.jpg), verkleinert
-        licence: gemeinfrei
-  - type: section
     id: uebung
     title: Aufgaben
     blocks:
@@ -119,7 +109,7 @@ blocks:
           - type: labelled-figure
             image: images/skelett-vorne.svg
             alt: "Das Skelett eines Menschen von vorn. 1 Schädel, 3 Brustkorb, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen."
-            caption: Das Skelett mit fünf nummerierten Teilen. Die Nummern sind dieselben wie oben.
+            caption: Das Skelett mit fünf nummerierten Teilen.
             legend: false
             labels:
               - { marker: "1", x: 47.3, y: 6.7, text: Schädel }
@@ -134,14 +124,14 @@ blocks:
         explanation: Die Teile liegen von oben nach unten übereinander. Der Schädel sitzt am Kopf, der Brustkorb in der Brust, die Wirbelsäule in der Mitte des Rückens, das Becken unten am Rumpf und der Oberschenkelknochen im Bein.
       - type: single-choice
         id: kopf-sturz
-        text: Jona stürzt beim Rennen und schlägt mit dem Kopf auf den Boden. Er hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
+        text: Selin stolpert beim Rennen und schlägt mit dem Kopf auf den Boden. Sie hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
         options:
-          - text: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
-            correct: true
-            info: Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
           - text: Die Haut am Kopf ist so dick, dass sie jeden Stoß abfängt.
             correct: false
             info: Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab.
+          - text: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
+            correct: true
+            info: Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
           - text: Das Gehirn kann bei einem Sturz gar nicht verletzt werden.
             correct: false
             info: Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden.
@@ -154,27 +144,27 @@ blocks:
             right: der Brustkorb
           - left: Mia trägt einen schweren Rucksack auf dem Rücken.
             right: die Wirbelsäule
-          - left: Jona stößt sich beim Hochsprung am Kopf.
-            right: der Schädel
+          - left: Jona springt vom Kasten und landet auf den Füßen.
+            right: die Beinknochen
         distractors: [der Oberarmknochen]
-        explanation: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und der Schädel schützt das Gehirn.
+        explanation: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.
       - type: single-choice
         id: bruch-heilt
-        text: Jona bricht sich beim Sturz den Arm. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
+        text: Ein Kind aus der Nachbarklasse hat sich den Arm gebrochen. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
         options:
-          - text: Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist.
-            correct: true
-            info: Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen.
           - text: Der Gips hat die beiden Teile zusammengeklebt.
             correct: false
             info: Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst.
           - text: Ein Knochen ist tot und wird im Gips nur wieder fest gedrückt.
             correct: false
             info: Knochen sind nicht tot. Sie bestehen aus lebendem Gewebe, das wachsen und heilen kann.
+          - text: Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist.
+            correct: true
+            info: Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen.
         explanation: Dass ein Bruch heilt, zeigt, dass Knochen leben und sich umbauen.
       - type: single-choice
         id: knochen-baby
-        text: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, Jona nur etwa 206 Knochen. Wie kommt das?
+        text: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, ein Erwachsener nur etwa 206 Knochen. Wie kommt das?
         options:
           - text: Viele Knochen wachsen mit der Zeit zusammen.
             correct: true

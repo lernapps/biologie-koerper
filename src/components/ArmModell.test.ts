@@ -57,7 +57,7 @@ test("each typical mistake gets its own message", () => {
 test("describe states the task and its solution", () => {
   const text = describe(generate(1, props), props, "de");
   expect(text.task).toContain("Beuge den Arm.");
-  expect(text.solution).toContain("Beuger zieht ganz fest");
+  expect(text.solution).toContain("Beuger zieht");
   expect(show({ beuger: 100, strecker: 0 })).toBe("Beuger 100 %, Strecker 0 %");
   expect(about.mistakes.length).toBe(2);
 });

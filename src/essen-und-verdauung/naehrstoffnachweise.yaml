@@ -44,10 +44,15 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Stärke mit Iodlösung:** Das darf nur die Lehrkraft vorbereiten, du trägst eine Schutzbrille. Iodlösung ist
-              braun und färbt Haut und Kleidung. Gelangt etwas auf die Haut, spüle es sofort mit klarem Wasser ab, und gelangt etwas in
-              die Augen, spüle lange mit Wasser und sage der Lehrkraft sofort Bescheid. Probiere nichts davon, wasche danach
-              die Hände, und entsorgt wird nach Anweisung der Lehrkraft. Tropfe wenige Tropfen auf eine Probe: Mit Stärke wird sie blauviolett.
+              **Stärke mit Iodlösung:** Das darf nur die Lehrkraft vorbereiten, und du trägst eine Schutzbrille.
+
+              - Iodlösung ist braun und färbt Haut und Kleidung.
+              - Gelangt etwas auf die Haut, spüle es sofort mit klarem Wasser ab.
+              - Gelangt etwas in die Augen, spüle lange mit Wasser und sage der Lehrkraft sofort Bescheid.
+              - Probiere nichts davon und wasche danach die Hände.
+              - Entsorgt wird nach Anweisung der Lehrkraft.
+
+              Tropfe wenige Tropfen auf eine Probe: Mit Stärke wird sie blauviolett.
       - type: note
         title: Zum Mitmachen, in der Klasse oder zu Hause
         blocks:
@@ -158,12 +163,12 @@ blocks:
         id: kontrolle-wasser
         text: Mia testet Brot mit Iodlösung und macht zusätzlich einen Test mit Wasser. Warum?
         options:
-          - text: Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann.
-            correct: true
-            info: Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
           - text: Das Wasser verdünnt die Iodlösung, sonst wirkt sie nicht.
             correct: false
             info: Die Kontrolle ist ein eigener Test zum Vergleichen. Sie wird nicht in den anderen Test gegossen.
+          - text: Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann.
+            correct: true
+            info: Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
           - text: Im Brot steckt viel Wasser, das muss mitgetestet werden.
             correct: false
             info: Dass im Brot Wasser steckt, ist für den Stärkenachweis nicht wichtig. Das reine Wasser dient nur zum Vergleichen.
@@ -172,15 +177,15 @@ blocks:
         id: ergebnis-deuten
         text: Mia tropft Iodlösung auf eine Kartoffelscheibe, auf Apfelsaft und auf Wasser. Nur die Kartoffel wird blauviolett. Was weiß Mia jetzt?
         options:
-          - text: In der Kartoffel ist Stärke, im Apfelsaft und im Wasser nicht.
-            correct: true
-            info: Richtig. Blauviolett zeigt Stärke. Gelbbraun heißt, dass keine Stärke da ist.
           - text: Apfelsaft und Wasser enthalten überhaupt keine Nährstoffe.
             correct: false
             info: Der Test zeigt nur Stärke. Apfelsaft enthält zum Beispiel Zucker, den Iodlösung nicht anzeigt.
           - text: Iod färbt alles Feste blau, Flüssigkeiten nie.
             correct: false
             info: Es kommt nicht darauf an, ob etwas fest oder flüssig ist. Iod wird nur mit Stärke blauviolett.
+          - text: In der Kartoffel ist Stärke, im Apfelsaft und im Wasser nicht.
+            correct: true
+            info: Richtig. Blauviolett zeigt Stärke. Gelbbraun heißt, dass keine Stärke da ist.
         explanation: Jeder Nachweis zeigt nur seinen eigenen Nährstoff.
       - type: single-choice
         id: fehlschluss
@@ -203,5 +208,5 @@ blocks:
       - type: text
         text: |
           Mias Ergebnis: Das Brot wird blauviolett, das Wasser bleibt gelbbraun. Ihr Schluss: Im Brot ist Stärke. Und was passiert mit
-          dieser Stärke, wenn Jona sein Brot isst? Darauf antwortet die nächste Seite: Das Nährstoff-Teilchen macht sich auf
-          den Weg durch den Körper.
+          dieser Stärke, wenn Jona sein Brot isst? Darauf antwortet die nächste Seite: Auf der nächsten Seite wandert ein
+          Stück von Jonas Brot, das Nährstoff-Teilchen, durch den Körper.

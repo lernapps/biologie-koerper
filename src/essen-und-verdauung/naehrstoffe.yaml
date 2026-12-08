@@ -19,7 +19,7 @@ blocks:
       - type: figure
         image: images/klasse-6b-pausenbrot.svg
         alt: "Auf dem Schulhof vor einer Bank: Jona im grünen Shirt hält ein Pausenbrot, aus dem ein kleines goldbraunes Teilchen mit Gesicht schaut. Daneben Selin im orangen und Mia im gelben Shirt."
-        caption: Jona hat sein Pausenbrot ausgepackt. Aus dem Brot schaut das Nährstoff-Teilchen, das uns in diesem Kapitel begleitet.
+        caption: Jona hat sein Pausenbrot ausgepackt, auf dem Schulhof. Aus dem Brot schaut das Nährstoff-Teilchen, das uns in diesem Kapitel begleitet.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
       - type: text
@@ -100,7 +100,7 @@ blocks:
         explanation: Kohlenhydrate, Fette und Eiweiße liefern Energie oder Baustoffe. Vitamine und Mineralstoffe braucht der Körper nur in kleinen Mengen, und Ballaststoffe helfen dem Darm.
       - type: matching
         id: packungen-deuten
-        text: Mia vergleicht drei Packungen. Welche gehört zu welchem Lebensmittel? Lies die Werte je 100 g.
+        text: Selin vergleicht drei Packungen. Welche gehört zu welchem Lebensmittel? Lies die Werte je 100 g.
         material:
           - type: table
             caption: Die Werte der drei Packungen, je 100 g (gerundet, als Beispiel)
@@ -136,14 +136,14 @@ blocks:
           - "$\\text{{{fett}} g} \\cdot 37\\,\\frac{\\text{kJ}}{\\text{g}} = {{answer}}\\text{ kJ}$, also {{answer}} kJ."
       - type: single-choice
         id: vitamine-tablette
-        text: Mia nimmt eine Vitamintablette und ist danach trotzdem müde und hungrig. Selin sagt, Vitamine müssten ihr doch Kraft geben. Was stimmt?
+        text: Jona nimmt eine Vitamintablette und ist danach trotzdem müde und hungrig. Selin sagt, Vitamine müssten ihm doch Kraft geben. Was stimmt?
         options:
-          - text: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
-            correct: true
-            info: Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
           - text: Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft.
             correct: false
             info: Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
+          - text: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
+            correct: true
+            info: Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
           - text: Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit.
             correct: false
             info: Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
@@ -152,15 +152,15 @@ blocks:
         id: ballaststoffe-urteil
         text: Selin sagt, Ballaststoffe seien überflüssig, weil der Körper aus ihnen keine Energie gewinnt. Was stimmt?
         options:
-          - text: Sie sind wichtig, weil sie die Verdauung in Gang halten.
-            correct: true
-            info: Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung, auch ohne Energie zu liefern.
           - text: Sie sind nur Füllstoffe ohne jede Wirkung.
             correct: false
             info: Sie wirken im Darm. Vollkornbrot und Haferflocken enthalten viele davon und helfen der Verdauung.
           - text: Sie sind schädlich und man sollte sie meiden.
             correct: false
             info: Ballaststoffe sind nicht schädlich. Sie gehören zu einer ausgewogenen Ernährung.
+          - text: Sie sind wichtig, weil sie die Verdauung in Gang halten.
+            correct: true
+            info: Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung, auch ohne Energie zu liefern.
         explanation: "Dass sie kaum Energie liefern, ändert nichts an ihrer Aufgabe: Sie halten die Verdauung in Gang."
   - type: section
     id: ausblick
@@ -168,5 +168,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          In Jonas Brot stecken vor allem Kohlenhydrate, dazu etwas Eiweiß, Fett und Ballaststoffe. Aber wie kannst du das
+          In Jonas Brot stecken vor allem Kohlenhydrate (Stärke), dazu etwas Eiweiß und Ballaststoffe. Aber wie kannst du das
           beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit Nachweisen.

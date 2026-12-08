@@ -17,7 +17,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Jona hat sein Brot gegessen. Das Nährstoff-Teilchen macht sich auf den Weg durch seinen Körper. Nach dieser Seite
+          Jona hat sein Brot gegessen. Das Nährstoff-Teilchen aus seinem Pausenbrot, das du von der Seite „Nährstoffe“ kennst, macht sich auf den Weg durch seinen Körper. Nach dieser Seite
           kannst du den Weg der Nahrung durch die **Verdauungsorgane** beschreiben und sagen, was in jedem Organ passiert.
       - type: vue-component
         component: Koerperumriss
@@ -178,29 +178,29 @@ blocks:
         id: magen-fall
         text: Selin sagt, die Nährstoffe aus dem Brot gingen schon im Magen ins Blut. Was stimmt?
         options:
-          - text: Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut.
-            correct: true
-            info: Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
           - text: Im Magen verschwindet das Essen, weil der Körper es sofort braucht.
             correct: false
             info: Essen verschwindet nicht. Es wird Schritt für Schritt zerlegt und geht erst im Dünndarm ins Blut.
+          - text: Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut.
+            correct: true
+            info: Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
           - text: Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter.
             correct: false
             info: Im Dickdarm wird dem Rest vor allem Wasser entzogen. Die Bausteine werden schon im Dünndarm aufgenommen.
         explanation: Der Magen knetet, der Dünndarm nimmt auf.
       - type: single-choice
         id: duenndarm-kurz
-        text: Angenommen, Jonas Dünndarm wäre nur halb so lang. Was wäre die Folge?
+        text: Angenommen, der Dünndarm eines Menschen wäre nur halb so lang. Was wäre die Folge?
         options:
-          - text: Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist.
-            correct: true
-            info: Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
           - text: Nichts, der Magen nimmt die restlichen Nährstoffe auf.
             correct: false
             info: Der Magen nimmt kaum Nährstoffe auf. Er knetet nur den Brei.
           - text: Das Essen würde schneller verdaut, und es ginge trotzdem alles ins Blut.
             correct: false
             info: Schneller heißt nicht besser. Mit weniger Darmwand bleibt weniger Zeit und Platz zum Aufnehmen.
+          - text: Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist.
+            correct: true
+            info: Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
         explanation: Die lange Darmwand des Dünndarms gibt viel Platz, damit viele Bausteine ins Blut gehen können.
   - type: section
     id: rueckblick
@@ -209,5 +209,5 @@ blocks:
       - type: text
         text: |
           Jonas Brot ist unterwegs: Zerkaut im Mund, durch die Speiseröhre, zu Brei im Magen, zerlegt im Dünndarm und eingedickt
-          im Dickdarm. Du weißt jetzt, was im Essen steckt, wie du es nachweist und wohin es geht. Auf den nächsten Seiten
-          fragen wir: Wie viel von diesem Essen braucht der Körper?
+          im Dickdarm. Du weißt jetzt, was im Essen steckt, wie du es nachweist und wohin es geht. Auf der nächsten Seite
+          fragen wir: Wofür braucht der Körper die Bausteine aus dem Essen?

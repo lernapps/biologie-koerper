@@ -17,10 +17,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dem Sporttag-Lauf sagt Selin: „Ich habe riesigen Hunger!“ Nach dieser Seite kannst du an Beispielen erklären,
+          Die Bausteine aus Jonas Brot sind im Körper angekommen. Wofür braucht er sie? Nach dem Lauf am Sporttag sagt Selin: „Ich habe riesigen Hunger!“ Nach dieser Seite kannst du an Beispielen erklären,
           wofür der Körper **Energie** braucht und warum der Bedarf bei Anstrengung steigt.
       - type: table
-        caption: Zwei Tage von Selin (erfunden)
+        caption: Zwei Tage von Selin
         header: [Tag, Was Selin macht, Energiebedarf]
         rowHeaders: true
         rows:
@@ -71,12 +71,12 @@ blocks:
         id: mia-muede
         text: Mia ist nach dem Sporttag müde und hungrig. Welche Erklärung passt?
         options:
-          - text: Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht.
-            correct: true
-            info: Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
           - text: Sie hat zu wenig Vitamine, darum fehlt ihr die Energie.
             correct: false
             info: Vitamine liefern keine Energie. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen.
+          - text: Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht.
+            correct: true
+            info: Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
           - text: Sport macht immer müde, mit dem Essen hat das nichts zu tun.
             correct: false
             info: Die Müdigkeit hat einen Grund. Die Muskeln haben Energie verbraucht, die aus dem Essen wieder aufgefüllt wird.
@@ -85,15 +85,15 @@ blocks:
         id: schlaf-energie
         text: Selin schläft. Jona sagt, im Schlaf brauche der Körper keine Energie. Was kannst du antworten?
         options:
-          - text: Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie.
-            correct: true
-            info: Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
           - text: Im Schlaf wird nur Energie gespeichert und nie verbraucht.
             correct: false
             info: Auch im Schlaf wird Energie verbraucht, nur weniger als bei Bewegung.
           - text: Im Schlaf braucht man weniger Energie, also gar keine.
             correct: false
             info: Weniger heißt nicht keine. Die Organe und die Körperwärme brauchen immer Energie.
+          - text: Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie.
+            correct: true
+            info: Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
         explanation: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt.
       - type: single-choice
         id: zwei-kinder

@@ -100,8 +100,8 @@ export function describe(task: Task, props: Props, _lang: string): { task: strin
     task: `${text} Du stellst ein, wie stark der Beuger und der Strecker ziehen.`,
     solution:
       task.goal === "gebeugt"
-        ? `Der Beuger zieht ganz fest (${s.beuger} %), der Strecker lässt locker (${s.strecker} %).`
-        : `Der Strecker zieht ganz fest (${s.strecker} %), der Beuger lässt locker (${s.beuger} %).`,
+        ? `Der Beuger zieht, der Strecker lässt locker, zum Beispiel Beuger ${s.beuger} % und Strecker ${s.strecker} %.`
+        : `Der Strecker zieht, der Beuger lässt locker, zum Beispiel Strecker ${s.strecker} % und Beuger ${s.beuger} %.`,
   };
 }
 

@@ -24,7 +24,7 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Frau Berg fragt die Klasse: „Was sollen wir am Sporttag anbieten, damit alle Kraft haben?“ Nach dieser Seite kannst du
+          Selin hat nach dem Lauf Hunger. Darum fragt Frau Berg die Klasse: „Was sollen wir am Sporttag anbieten, damit alle Kraft haben?“ Nach dieser Seite kannst du
           eine **ausgewogene** Mahlzeit zusammenstellen und begründen, warum sie gesund ist.
   - type: section
     id: einstieg
@@ -124,12 +124,12 @@ blocks:
         id: nur-nudeln
         text: Auf einem Teller liegen nur Nudeln mit Soße. Ist dieser Teller ausgewogen?
         options:
-          - text: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe.
-            correct: true
-            info: Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
           - text: Ja. Nudeln liefern Energie, das reicht.
             correct: false
             info: Energie ist nur ein Teil. Der Körper braucht auch Eiweiß, Vitamine und Mineralstoffe aus anderen Gruppen.
+          - text: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe.
+            correct: true
+            info: Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
           - text: Nein, weil Nudeln ein schlechtes Lebensmittel sind und man sie nie essen sollte.
             correct: false
             info: Kein Lebensmittel ist für sich allein schlecht. Es fehlt die Mischung mit anderen Gruppen.
@@ -155,15 +155,15 @@ blocks:
         id: warum-ausgewogen
         text: "Selin hat Nudeln, Salat und Linsen auf dem Teller. Ihre Begründung: „Der Teller ist ausgewogen.“ Welcher Grund passt?"
         options:
-          - text: Er hat Getreide, Gemüse und Eiweiß und ist damit abwechslungsreich.
-            correct: true
-            info: Richtig. Von drei verschiedenen Lebensmittelgruppen ist etwas dabei.
           - text: Er ist ausgewogen, weil er viel Energie hat.
             correct: false
             info: Viel Energie allein macht noch keinen ausgewogenen Teller. Es kommt auf die Mischung der Gruppen an.
           - text: Er ist ausgewogen, weil er gut schmeckt.
             correct: false
             info: Geschmack ist eine Wertung. Für „ausgewogen“ zählt, was auf dem Teller liegt, also ein Fakt.
+          - text: Er hat Getreide, Gemüse und Eiweiß und ist damit abwechslungsreich.
+            correct: true
+            info: Richtig. Von drei verschiedenen Lebensmittelgruppen ist etwas dabei.
         explanation: Ein ausgewogener Teller hat von mehreren Gruppen etwas. Das lässt sich prüfen, ist also ein Fakt.
       - type: open-task
         id: kiosk-urteil
@@ -193,6 +193,6 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Pausenkiosk steht, und die Klasse 6b hat ihre Gründe. Du weißt jetzt, wofür der Körper Energie braucht, was in
-          einem ausgewogenen Teller steckt und wie du ein Urteil mit Fakten begründest. Von den Knochen über das Essen bis zum
+          Der Pausenkiosk steht, und die Klasse 6b hat ihre Gründe. Du weißt jetzt, was in einem ausgewogenen Teller steckt und
+          wie du ein Urteil mit Fakten begründest. Von den Knochen über das Essen bis zum
           Teller: So hängt dein Körper mit dem zusammen, was du isst.
