@@ -86,7 +86,7 @@ Knochen sind lebendig. Sie wachsen mit dir und werden im Körper ständig umgeba
 
 ### Ein Blick in die Geschichte
 
-Bild: Ein alter Holzschnitt. Ein Skelett steht von vorn und stützt einen Arm auf einen Spaten, dahinter ist eine Berglandschaft. Bildunterschrift: Der Arzt Andreas Vesalius zeichnete 1543 ein Skelett. Die Schrift ist lateinisch, so schrieben Gelehrte damals. Suche die Teile aus der Liste oben im Bild.
+Bild: Ein alter Holzschnitt. Ein Skelett steht von vorn und stützt einen Arm auf einen Spaten, dahinter ist eine Berglandschaft. Bildunterschrift: Der Arzt Andreas Vesalius zeichnete 1543 ein Skelett. Künstler stellten Skelette damals in Posen wie Lebende dar, darum stützt es sich auf einen Spaten. Die Schrift ist lateinisch, so schrieben Gelehrte damals. Suche die Teile aus der Liste oben im Bild.
 
 ### Aufgaben
 
