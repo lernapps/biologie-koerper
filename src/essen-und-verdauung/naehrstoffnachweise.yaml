@@ -88,10 +88,10 @@ blocks:
           deuten.
       - type: definition
         term: Vermutung
-        explanation: Eine Vermutung ist das, was du glaubst, bevor du es prüfst. Der Versuch zeigt, ob sie stimmt.
+        explanation: Eine Annahme vor dem Test, die der Versuch bestätigt oder widerlegt.
       - type: definition
         term: Variable
-        explanation: Die Variable ist das, was du von Test zu Test änderst. Alles andere bleibt gleich.
+        explanation: Das, was du von Test zu Test änderst, zum Beispiel das Lebensmittel.
       - type: definition
         term: Kontrolle
         explanation: Die Kontrolle ist ein zweiter Test zum Vergleichen, bei dem du schon weißt, was herauskommt. Mit Wasser siehst du, wie ein Test ohne den Nährstoff aussieht.

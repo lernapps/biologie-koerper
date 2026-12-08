@@ -143,7 +143,7 @@ blocks:
         given:
           fett: { oneOf: [5, 8, 10, 12] }
         task:
-          text: "Jonas Pausenbrot hat {{fett}} g Fett. Ein Gramm Fett liefert etwa 37 kJ. Wie viel Energie in kJ liefert das Fett im Brot?"
+          text: "Jonas Pausenbrot hat {{fett}} g Fett. Ein Gramm Fett liefert etwa 37 kJ. Wie viel Energie in kJ liefert das Fett im Brot? Schreibe nur die Zahl, ohne Einheit."
         answer: { value: "fett * 37", compare: { number: { format: integer } } }
         mistakes:
           - value: "fett * 17"
@@ -180,7 +180,7 @@ blocks:
           - text: Die Tablette war zu klein, mit mehr Vitaminen wäre Jona fit.
             correct: false
             info: Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
-        explanation: Energie liefern nur Kohlenhydrate, Fette und Eiweiße.
+        explanation: Energie liefern nur Kohlenhydrate, Fette und Eiweiße. Vitamine regeln und schützen im Körper, aber sie enthalten keine Energie, die der Körper nutzen kann.
       - type: single-choice
         id: ballaststoffe-urteil
         text: Selin sagt, Ballaststoffe seien überflüssig, weil der Körper aus ihnen keine Energie gewinnt. Was stimmt?

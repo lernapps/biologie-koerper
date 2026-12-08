@@ -88,7 +88,7 @@ blocks:
           - text: Sport macht immer müde, mit dem Essen hat das nichts zu tun.
             correct: false
             info: Die Müdigkeit hat einen Grund. Die Muskeln haben Energie verbraucht, die aus dem Essen wieder aufgefüllt wird.
-        explanation: Bewegung verbraucht Energie, die der Körper aus Nährstoffen gewinnt.
+        explanation: Bewegung verbraucht Energie, weil die Muskeln dabei arbeiten. Die Energie gewinnt der Körper aus Nährstoffen.
       - type: single-choice
         id: zittern-kalt
         text: Jona hüpft an der kalten Bushaltestelle auf der Stelle. Nach einer Minute ist ihm wärmer. Warum?
@@ -116,7 +116,7 @@ blocks:
           - text: Auch im Schlaf arbeiten die Organe weiter, das braucht Energie.
             correct: true
             info: Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
-        explanation: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt.
+        explanation: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt, weil das Herz und die anderen Organe immer arbeiten.
       - type: single-choice
         id: zwei-kinder
         text: Ein Kind sitzt den ganzen Tag. Ein anderes spielt viel Fußball und wächst gerade schnell. Wer braucht wahrscheinlich mehr Energie, und warum?
@@ -130,10 +130,10 @@ blocks:
           - text: Das Kind, das sitzt, weil Denken die meiste Energie braucht.
             correct: false
             info: Auch Denken braucht Energie, aber viel weniger als lange Bewegung.
-        explanation: Wer sich viel bewegt und wächst, braucht mehr Energie.
+        explanation: Wer sich viel bewegt und wächst, braucht mehr Energie, weil Muskelarbeit und das Aufbauen neuer Körperteile Energie kosten.
       - type: number
         id: riegel-vergleich
-        text: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Wie viele kJ hat Riegel B mehr als Riegel A? Rechne mit 1 kcal = 4,2 kJ. Bis zu 10 kJ daneben zählt noch als richtig.
+        text: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Wie viele kJ hat Riegel B mehr als Riegel A? Rechne mit 1 kcal = 4,2 kJ. Schreibe nur die Zahl, ohne Einheit. Bis zu 10 kJ daneben zählt noch als richtig.
         answer: 50
         tolerance: 10
         unit: kJ
@@ -149,7 +149,7 @@ blocks:
         given:
           kcal: { oneOf: [100, 150, 200, 250, 300, 400] }
         task:
-          text: "Auf Mias Müsliriegel steht: {{kcal}} kcal. Wie viele Kilojoule (kJ) sind das ungefähr? Rechne mit 1 kcal ≈ 4,2 kJ."
+          text: "Auf Mias Müsliriegel steht: {{kcal}} kcal. Wie viele Kilojoule (kJ) sind das ungefähr? Rechne mit 1 kcal ≈ 4,2 kJ. Schreibe nur die Zahl, ohne Einheit."
         answer: { value: "kcal * 42 / 10", compare: { number: { format: integer } } }
         mistakes:
           - value: "kcal"

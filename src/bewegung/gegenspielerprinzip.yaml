@@ -114,7 +114,7 @@ blocks:
           extensor: Strecker
           joint: Ellbogengelenk
           slider: "Wie stark zieht der {muscle}?"
-          state: "Der Ellbogen ist jetzt {angle} Grad gebeugt. 0 Grad ist ganz gerade, 140 Grad ganz gebeugt, und bei 70 Grad hängt der Arm locker."
+          state: "Der Ellbogen ist jetzt {angle} Grad gebeugt. 0 Grad ist ganz gerade, 140 Grad ganz gebeugt, Ein Arm, der ganz locker hängt, ist fast gerade. Bei 70 Grad halten die Muskeln den Unterarm in der Luft, vor allem der Beuger."
           tasks:
             - text: "Selin holt mit dem Arm aus, um den Ball zu werfen. Bringe den Unterarm nach oben, so weit es geht."
               goal: gebeugt
@@ -159,7 +159,7 @@ blocks:
           - text: Beide Muskeln ziehen gleich stark gegeneinander.
             correct: false
             info: Dann würden sie gegeneinander ziehen und der Arm bliebe steif. Zum Bewegen lässt der Gegenspieler locker.
-        explanation: Bei jeder Bewegung zieht ein Muskel, und sein Gegenspieler lässt locker.
+        explanation: Bei jeder Bewegung zieht ein Muskel, und sein Gegenspieler lässt locker. Das ist nötig, weil ein Muskel nur ziehen und nicht schieben kann.
       - type: single-choice
         id: beuger-drueckt
         text: Mia sagt, nach dem Beugen drücke der Beuger den Arm wieder gerade. Was ist an ihrer Aussage falsch?
