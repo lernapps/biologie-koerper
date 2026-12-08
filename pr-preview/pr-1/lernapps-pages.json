@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "strand": "biologie/mensch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "bewegung/skelett/",
+      "title": "Das Skelett",
+      "competencies": [
+        "skelett"
+      ]
+    }
+  ]
+}
