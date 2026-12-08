@@ -76,15 +76,16 @@ blocks:
         legend: true
         model: models/schulter.glb
         labels:
-          - { marker: "1", x: 67, y: 11, text: Schlüsselbein, node: Schluesselbein }
-          - { marker: "2", x: 56, y: 32, text: Schulterblatt, node: Schulterblatt }
-          - { marker: "3", x: 26, y: 18, text: Oberarmknochen mit Gelenkkopf, node: Oberarmknochen }
+          - { marker: "1", x: 67, y: 10.6, text: Schlüsselbein, node: Schluesselbein }
+          - { marker: "2", x: 56.2, y: 32.6, text: Schulterblatt, node: Schulterblatt }
+          - { marker: "3", x: 28.4, y: 18.1, text: Oberarmknochen, node: Oberarmknochen }
         source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
-        licence: CC-BY-4.0
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Das **Ellbogengelenk** ist ein Scharniergelenk. Das untere Ende des Oberarmknochens bildet mit Elle und Speiche ein
-          Scharnier. Darum kannst du den Unterarm nur beugen und strecken.
+          Das **Ellbogengelenk** ist ein Scharniergelenk. Das untere Ende des Oberarmknochens bildet mit der Elle ein
+          Scharnier. Darum kannst du den Ellbogen nur beugen und strecken. Die Speiche liegt neben der Elle und kann sich um
+          sie drehen. Darum kannst du die Handfläche nach oben und nach unten drehen.
       - type: labelled-figure
         image: images/modell-ellbogen.png
         alt: "Die Knochen des rechten Ellbogens von vorn. 1 Oberarmknochen, der dicke Knochen oben. 2 Elle, der Unterarmknochen rechts. 3 Speiche, der Unterarmknochen links."
@@ -92,11 +93,11 @@ blocks:
         legend: true
         model: models/ellbogen.glb
         labels:
-          - { marker: "1", x: 53, y: 31, text: Oberarmknochen, node: Oberarmknochen }
-          - { marker: "2", x: 51, y: 71, text: Elle, node: Elle }
-          - { marker: "3", x: 41, y: 74, text: Speiche, node: Speiche }
+          - { marker: "1", x: 53.3, y: 31.3, text: Oberarmknochen, node: Oberarmknochen }
+          - { marker: "2", x: 50.2, y: 72.3, text: Elle, node: Elle }
+          - { marker: "3", x: 40.3, y: 70.9, text: Speiche, node: Speiche }
         source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
-        licence: CC-BY-4.0
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Gelenk
         explanation: Ein Gelenk verbindet zwei Knochen so, dass sie sich bewegen lassen.
@@ -156,7 +157,7 @@ blocks:
         explanation: Knorpel und Schmiere sorgen für wenig Reibung, die Kapsel hält das Gelenk zusammen, und die Pfanne gibt dem Kopf Halt.
       - type: single-choice
         id: schulter-ellbogen
-        text: Jona kann den Arm in der Schulter in jede Richtung bewegen, im Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
+        text: Jona kann den Arm in der Schulter in jede Richtung bewegen, den Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
         options:
           - text: Im Ellbogen fehlt die Gelenkschmiere.
             correct: false
