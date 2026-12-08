@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -58,6 +58,8 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 **Quellen (geöffnet, Details und Links in `.vibe/research/fakten.md`):** Klexikon (Skelett, Gelenk, Muskel, Verdauung), Barmer, gesundheit.gv.at, apotheken.de, DGE (FAQ Energie, Richtwerte, Ernährungskreis, Regeln), FKE optimiX (Ernährungs Umschau 3/2008 und 9/2025), Schweizer Nährwertdatenbank V 7.1, WHO 2015 (freie Zucker), KMK-Bildungsstandards Biologie 2024 (MSA, Klasse 10), NRW-Kernlehrplan Realschule Biologie 2011 (Kernbegriffe 5/6). Bilder: `.vibe/research/bilderliste.md`.
 
+**Nachsuche Bilder (Antwort auf Orchestrator):** Gefunden (je Dateiseite noch prüfen, Marken und Personen im Bild ungeprüft): Iod-Stärke-Test an Äpfeln (CC BY-SA 4.0, Mezhenskyj), Kartoffel (CC0), Nudeln (CC BY-SA 4.0), Ei (CC0/gemeinfrei), Brezel (CC0), Hülsenfrüchte (CC0), Gemüse und Salat, Traubenzucker (gemeinfrei, 1000 px), gekochte Rindermarkknochen (CC BY-SA 3.0, Rainer Zenz; kein sauberes Präparat), Sehnen-Mikrofoto (CC BY-SA 4.0). Lücken: Fettfleckprobe, Glucose-Streifen für Lebensmittel, Reis, Butter, Öl, Käse, Banane, Vollkornbrot, Schokoriegel, Pausenbrot, Saftschorle, Kuhmilch, sauberer Tierknochen-Schnitt: dort Fable-Zeichnung oder Simulation mit Farbfeldern. Volltext `.vibe/research/bilderliste.md`.
+
 **Ungeprüft / Lücken:** Zahlen zu Schädel, Brustkorb, Rippen, Becken; Energie einzelner Aktivitäten; Fettfleckprobe und Glucose-Test (keine Schulanleitung gefunden); Eiweißnachweis (nicht im Lehrplan 5/6, ausgelassen); Sicherheit Iodlösung (nur Suchtreffer: Schutzbrille, Handschuhe, Haut mit Wasser abspülen, Lehrkraft); Länderlehrpläne außer NRW; Fehlvorstellungen sind Lehrererfahrung (nur sekundär belegt); Bundeslebensmittelschlüssel/USDA nicht geöffnet.
 
 ## Explore
@@ -99,9 +101,10 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Kein menschlicher Femur; Tierknochen oder Zeichnung. Für Lebensmittel zuerst Fotos suchen (Commons-Kategorien, Klexikon), sonst Fable-Zeichnung oder Simulation mit Farbfeldern. Iod-Stärkenachweis nur mit Lehrkraft und Schutzbrille (RiSU, GESTIS); Fettfleckprobe und Glucose-Teststreifen auch zu Hause. Eiweißnachweis weglassen. Körperumriss: neutrale Silhouette von vorn, ohne Geschlechtsorgane, Arme leicht abgespreizt, Strichzeichnung mit weicher Füllung, Organsysteme als ein- und ausblendbare Ebenen in eigener Farbe (nicht nur Farbe); zeichnen nach dem Plan-Checkpoint mit Vorrang; melden: Dateiname, viewBox, Farben, Ebenen. NIH-3D-Skelett später. Ernährungspyramide und DGE-Kreis weglassen.
 
 ### Answers
 
@@ -127,15 +130,15 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -149,6 +152,60 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+**Geschichte (bis Klasse 6: gezeichnete Kinder und ein Ort):** Der Sporttag der Klasse 6b (Jona, Selin, Mia, Frau Berg; Aussehen legt die Fable-Zeichnung einmal fest und steht im Inhaltsleitfaden „Figures“). Kapitel 1: Wie bewegen wir uns beim Sporttag? Kapitel 2: Jona isst sein Pausenbrot; das Nährstoff-Teilchen reist. Kapitel 3: Der Pausenkiosk beim Sporttag (Fall). Personen sind erfunden; keine Fotos von Menschen. (guess: Namen der Klasse 6b aus dem Auftrag.)
+
+**Kapitel und Seiten** (Ordner = Kapitel-id, Datei = Seite; eine Kompetenz pro Seite; keine Wiederholungsseite, kein `ahead`, weil die Karte keine Voraussetzung außerhalb des Explainers nennt):
+1. `bewegung` (Knochen, Gelenke und Muskeln): `skelett` → `gelenke` → `gegenspielerprinzip`
+2. `essen-und-verdauung` (Was im Essen steckt und wohin es geht): `naehrstoffe` → `naehrstoffnachweise` → `verdauungsorgane`
+3. `energie-und-ernaehrung` (Energiebedarf und ausgewogene Ernährung): `energiebedarf` → `ausgewogene-ernaehrung`
+Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am Ende einen Rückblick (Belohnung: Was kannst du jetzt?).
+
+**Wiederkehrende Bilder:** (a) **Körperumriss** (neutrale Silhouette von vorn, Strichzeichnung mit weicher Füllung, Organsysteme als Ebenen in eigener Farbe, ein- und ausblendbar, Ebenen auch über Muster oder Beschriftung unterscheidbar; Kapitel 1 Skelett und Muskeln, Kapitel 2 Verdauungsorgane; geteilt mit #411 bis #414; Fable-Agent, Vorrang nach dem Plan-Checkpoint). (b) **Nährstoff-Teilchen aus dem Pausenbrot** ab Kapitel 2 (kleine Figur; in jedem Organ kleiner zerlegt; am Dünndarm wartet das Blut; kehrt in Kapitel 3 als Maß für den Bedarf zurück).
+
+**Muster (Name · Kompetenz-Art · Form · Daten):**
+- *Teile benennen*: `labelled-figure` (Legende bei der Erklärung) + `matching` mit `pairsFrom: material` (`legend: false`) in der Übung.
+- *Teil ↔ Aufgabe*: `matching` mit `distractors`; die typische Verwechslung steht je Paar in `info`.
+- *Fehlvorstellung prüfen*: `true-false`, Grund in `explanation`; die Aussagen sind die typischen Irrtümer.
+- *Reihenfolge*: `ordering` (Weg der Nahrung, Schritte der Beugung); „ordering+“ (Bilder, Ziehen und Tastatur, gleichwertige Schritte) bei `verdauungsorgane` und `gegenspielerprinzip`, bis der Ausbau veröffentlicht ist.
+- *Sortieren*: `multiple-choice` / `matching` (Lebensmittel ↔ Hauptnährstoff).
+- *Rechnen*: `number` und `generated` (kJ ↔ kcal; Energie je Gramm × Menge); Fehler: Faktor vertauscht, kcal für kJ.
+- *Experiment planen*: Vermutung · Variable · Kontrolle · Ergebnis in `ordering`, `single-choice` und Komponente `NachweisLabor`.
+- *Urteilen am Fall*: `open-task` (Pausenkiosk) mit Punkten „Fakt oder Wertung“ und „dafür/dagegen“. Dafür braucht die App `scope` in `src/app.yaml` und auf jeder Seite.
+- Daten: `src/data/lebensmittel.yaml` (Name, Gruppe, Hauptnährstoff, Energie je 100 g; Quelle Schweizer Nährwertdatenbank V 7.1), `nachweise.yaml` (Nachweis, Reagenz, Ergebnis), `organe.yaml` (Organ, Aufgabe, Zustand des Teilchens), `energiebedarf.yaml` (DGE-Richtwerte).
+
+**Komponenten (nur wo kein Block passt, `prefer-built-in-block`; je höchstens 20 kB gzip; Herkunft im Dateikopf; jede mit statischer Form (nojs oder describe), Test, generate/check/reason):**
+1. `Koerperumriss` (Anzeige): Umriss mit Ebenen ein- und ausblenden (Skelett, Muskeln, Verdauung). Lernhandlung: Lernende blenden Ebenen ein und sehen, wo ein Organsystem im Körper liegt; Texte als Props. Warum: kein Block blendet Ebenen ein. (guess: SVG-Pfade inline, wenn Komponenten keine Bilddateien laden dürfen.)
+2. `ArmModell` (Übung): Beuger und Strecker spannen und lösen; der Arm bewegt sich. Aufgabe prüft die Eigenschaft „Gegenspieler arbeiten entgegengesetzt“. Warum: Funktionsmodell, keine Blockform.
+3. `NachweisLabor` (Übung): Lebensmittel wählen, Reagenz anwenden (Iod, Fettfleck, Glucose-Streifen), Farbfelder. Aufgabe prüft einen Versuchsplan mit Kontrolle. Warum: Ergebnis hängt von der Wahl ab.
+4. `TeilchenReise` (Anzeige und Übung): das Teilchen wandert durch Mund, Speiseröhre, Magen, Dünndarm, Dickdarm im Körperumriss und wird je Organ kleiner. Warum: Zustand über Zeit.
+5. `Tagesteller` (Übung): Lebensmittel auf den Teller legen, Balken zeigen Energie und Gruppen. Aufgabe prüft eine Anforderung (alle Gruppen, Energie im Bereich). Warum: Summen und Anteile.
+
+**Aufgaben je Seite** (mindestens vier, nicht nur Ratefragen; jede falsche Antwort mit eigenem `info`):
+- skelett: Teile benennen; Teil ↔ Schutzaufgabe; multiple-choice Aufgaben des Skeletts; true-false „Knochen sind tot und starr“; number Zahl der Knochen (etwa 206, Spanne).
+- gelenke: Gelenkbau benennen (Gelenkkopf, Gelenkpfanne, Knorpel, Gelenkschmiere, Gelenkkapsel); Alltagsding ↔ Gelenktyp (Scharnier, Kugel); single-choice „Knie“; true-false „Das Knie ist ein Kugelgelenk“.
+- gegenspielerprinzip: ArmModell; single-choice „Wer streckt den Arm?“; true-false „Muskeln können drücken“; matching Muskel/Sehne/Gelenk ↔ Aufgabe; ordering der Schritte beim Beugen (ordering+).
+- naehrstoffe: Lebensmittel ↔ Hauptnährstoff; Nährstoff ↔ Aufgabe; true-false „Vitamine liefern Energie“; multiple-choice Ballaststoffe; number Energie je Gramm.
+- naehrstoffnachweise: Plan ordnen (Vermutung → Variable → Kontrolle → Ergebnis); NachweisLabor; single-choice Kontrolle; matching Nachweis ↔ Merkmal; true-false „Iod färbt alles blau“.
+- verdauungsorgane: ordering Weg (ordering+); Organ ↔ was geschieht; TeilchenReise; true-false „Nahrung verschwindet im Magen“ und „Nährstoffe gehen im Magen ins Blut“; single-choice Dünndarm und Dickdarm.
+- energiebedarf: ordering Aktivitäten nach Bedarf; `generated` kJ ↔ kcal; multiple-choice wofür Energie; true-false „Wer nichts tut, braucht keine Energie“.
+- ausgewogene-ernaehrung: Tagesteller; matching Lebensmittelgruppe ↔ Aufgabe; Urteil `open-task` zum Pausenkiosk.
+
+**Versuche zum Mitmachen** (Anleitung auf der Seite, die Prüfung macht trotzdem eine Übung): Knochen und Gelenke ertasten; Arm-Modell aus Pappe und Gummibändern; Fettfleckprobe und Glucose-Teststreifen (auch zu Hause); Iod-Kaliumiodid-Stärkenachweis nur mit Lehrkraft und Schutzbrille (RiSU, GESTIS; Entsorgung nach Anweisung). Kein Versuch mit Tieren oder Tierteilen zu Hause.
+
+**Seiten-Engagement (Eröffnung · Wechsel · Belohnung · Geschichte):**
+- skelett: Ertasten · Ansehen, Tun, Lesen im Wechsel · Umriss mit Skelett gefüllt · Sporttag: Wer trägt wen?
+- gelenke: Bewegungen ausprobieren · Alltagsding vergleichen · Gelenk-Steckbrief · Jona dreht den Arm im Kreis.
+- gegenspielerprinzip: Arm-Modell zuerst · Modell, Text, Übung · eigenes Modell erklären · Selin wirft den Ball.
+- naehrstoffe: Pausenbrot zerlegen: Was steckt drin? · Sortieren, Tabelle · Teilchen erscheint · Jonas Pausenbrot.
+- naehrstoffnachweise: Vermutung aufstellen · Labor, Plan, Kontrolle · Ergebnistabelle · Mia testet das Pausenbrot.
+- verdauungsorgane: Teilchen losschicken · Reise, Ordnen, Fehlvorstellungen · Umriss mit Verdauung · am Dünndarm wartet das Blut.
+- energiebedarf: Teilchen zählen (Ruhe, Sport, Wachstum) · Rechnen, Vergleichen · Faustregel · der Sporttag braucht mehr.
+- ausgewogene-ernaehrung: Tagesteller bauen · Teller, Gruppen, Urteil · eigenes Urteil begründet · Pausenkiosk.
+
+**Bilder je Seite (Plan; vor dem Einbau jede Commons-Dateiseite öffnen, Lizenz prüfen, Dateien messen):** skelett: Vesalius p163 (gemeinfrei), Froschskelett (CC0), Tierknochen im Schnitt (Nachsuche), Knochenschliff 40x (CC BY-SA 4.0, RWhitwam), Skelett im Körperumriss (Fable). gelenke: Gray341 und Gray350 (gemeinfrei), Scharnier (CC0), Kugelkopf (CC BY 4.0), Bauzeichnung mit Knorpel und Gelenkschmiere (Fable). gegenspielerprinzip: Skelettmuskel Mikrofoto (CC BY-SA 4.0, RWhitwam), Arm-Modell-Zeichnung (Fable). naehrstoffe und nachweise: Lebensmittelfotos (Nachsuche, sonst Fable). verdauungsorgane: Zeichnung im Körperumriss (Fable), Darmzotten-Schema (gemeinfrei), Ileum-Mikrofoto (CC BY-SA 4.0). ausgewogene-ernaehrung: Teller- und Kioskzeichnungen (Fable), Wasserglas (CC BY-SA 4.0). Kein DGE-Ernährungskreis, keine Ernährungspyramide aus Fremdquellen. Nachweis jeder Datei in `src/images/` mit Quelle, Urheber, Lizenz, Link, Bearbeitung.
+
+**Wie ein späterer Agent ein Kapitel anfügt:** neuer Ordner in `src/`, Eintrag in `chapters`, je Seite `competencies`, Übungsmuster wie oben, Bilder mit Nachweis, Daten in `src/data/`. (Kommt beim Code-Task in den Inhaltsleitfaden.)
 
 ## Code
 
@@ -173,11 +230,24 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Körperumriss: Fable-Agent zeichnet die Silhouette mit Ebenen Skelett, Muskeln, Verdauung (SVG, viewBox, Farben, Muster zusätzlich zur Farbe) nach src/images/; Nachweis; Meldung an den Orchestrator mit Dateiname, viewBox, Farben, Ebenen.
+- [ ] Musterseite bewegung/skelett komplett: Komponente Koerperumriss mit Test, Seite mit Ertast-Versuch, labelled-figure, Bildern mit Nachweis (Vesalius, Tierskelett), vier Übungen mit eigenem info je Fehler; app.yaml, chapter.yaml, LICENSE, LICENSE-CONTENT.md, README. Danach lernapps check und Lernenden-Prüfung.
+<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite bewegung/gelenke: Bauzeichnung (Fable) mit Gelenkschmiere und Knorpel, Alltagsvergleich mit Fotos (Scharnier, Kugelkopf) mit Nachweis, vier Übungen.
+- [ ] Seite bewegung/gegenspielerprinzip: Komponente ArmModell mit Logik und Test, Anleitung Pappe-Modell, Skelettmuskel-Mikrofoto, ordering+ vermerken, Rückblick auf Kapitel 1.
+- [ ] Seite essen-und-verdauung/naehrstoffe: Nährstoffe, Daten lebensmittel.yaml (Schweizer Nährwertdatenbank), Lebensmittelbilder, Nährstoff-Teilchen aus dem Pausenbrot (Fable) und Figuren Jona, Selin, Mia, Frau Berg, Übungen.
+- [ ] Seite essen-und-verdauung/naehrstoffnachweise: Komponente NachweisLabor mit Test, nachweise.yaml, Vermutung, Variable, Kontrolle, Ergebnis, Sicherheitshinweis Iod mit Lehrkraft, Anleitung Fettfleck und Glucose.
+- [ ] Seite essen-und-verdauung/verdauungsorgane: Komponente TeilchenReise mit Test, organe.yaml, Körperumriss Ebene Verdauung (Fable), Darmzotten-Schema, ordering+ vermerken, Fehlvorstellungen, Rückblick auf Kapitel 2.
+- [ ] Seite energie-und-ernaehrung/energiebedarf: energiebedarf.yaml (DGE-Richtwerte), Teilchen-Maß, generated kJ und kcal mit Fehlern, Übungen.
+- [ ] Seite energie-und-ernaehrung/ausgewogene-ernaehrung: Komponente Tagesteller mit Test, Teller- und Kioskzeichnungen (Fable), open-task Pausenkiosk, scope in app.yaml und auf jeder Seite, Rückblick auf Kapitel 3.
+- [ ] Selbsteinschätzungen je Kapitel, Glossar aller Fachwörter auf jeder Seite, Medienübersicht mit allen Bildnachweisen, Startseite (intro), Tutor-Regeln, Lizenzen prüfen (LICENSE, LICENSE-CONTENT.md, README, Urheber Oliver Jägle überall).
+- [ ] Eigenschaftsprüfung per Skript: alle Antworten jeder Übung durchprobieren, falsche aus der richtigen ableiten; typische Fehler paarweise unterscheidbar.
+- [ ] Alle Seiten bei 360 und 1280 px mit Playwright ansehen; Bilder, Körperumriss und Komponenten prüfen.
+- [ ] Zwei Prüfer starten: Lernende (11 Jahre) und Fachprüfer Biologie, über Musterseite und ganze App; Funde und Änderungen im PR festhalten.
+<!-- tasks: pages (11 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

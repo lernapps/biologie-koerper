@@ -81,3 +81,42 @@ Seiten Skelett, Verdauung, Gelenk, Muskel, Ernährung geöffnet. Die Seiten zeig
 - Pressefoto "Bread 1971": Band, Personen.
 - Food-Pyramid USDA etc.: nicht Deutsch, nicht verfolgt. DGE-Ernährungskreis: nicht frei, nicht vorgeschlagen.
 - Keine Funde wegen NC/ND verworfen (Suchen lieferten keine solchen Lizenzen).
+
+## Nachsuche (2. Runde; Quelle weiter: Commons-API-Antworten via WebFetch, kein 429; Bilder nicht angesehen, Marken/Personen ungeprüft)
+Direktlink = https://upload.wikimedia.org/wikipedia/commons/<Pfad>; Pfad siehe jeweils API (Dateiseite: https://commons.wikimedia.org/wiki/File:<Name>).
+
+| Bedarf | Datei | px | Lizenz | Urheber | Hinweis / Alt-Text |
+|---|---|---|---|---|---|
+| 1 Tierknochen (Rind, Markknochen, gekocht) | Markknochen-1.jpg (.../b/b1/Markknochen-1.jpg) | 1267x1132 | CC BY-SA 3.0 | Rainer Zenz (nur "assumed", Autor nicht maschinenlesbar -> Dateiseite prüfen) | Rindermarkknochen als Speise, längs geöffnete Röhre mit Mark. Alt: Aufgesägte Rinderknochen mit Knochenmark. |
+| 1 | Beef bone marrow (28951978874).jpg (.../0/04/...) | 3170x2377 | CC BY 2.0 | T.Tseng | Restaurantgericht, evtl. Personen/Marke im Bild: ungeprüft |
+| 1 | Wursthall marrow.jpg (.../a/a5/Wursthall_marrow.jpg) | 2304x1536 | Public domain | J. Kenji López-Alt | Restaurantgericht |
+| 1 Rest | Kein Röhrenknochen-Querschnitt/Längsschnitt vom Rind oder Schwein als Präparat gefunden. |
+| 2 Kartoffel | A potato next to a knife.jpg (.../1/1d/) | 4056x2704 | CC0 | Gregory Karastergios | Alt: Eine Kartoffel neben einem Messer. |
+| 2 Kartoffel | A Potato.jpg (.../b/b6/A_Potato.jpg) | 3024x4032 | CC BY-SA 4.0 | Gaurav Dhwaj Khadka | Einzelne Kartoffel |
+| 2 Nudeln | (Pasta) by David Adam Kess (pic.2).jpg (.../3/3f/) | 4608x3456 | CC BY-SA 4.0 | David Adam Kess | frische und trockene Nudeln |
+| 2 Nudeln gekocht | COOKED SPAGHETTI.jpg (.../c/c5/) | 4080x3072 | CC BY-SA 4.0 | Bambi Cia | |
+| 2 Ei | Chicken eggs 20101113.jpg (.../6/64/) | 1500x1125 | Public domain | Batholith | |
+| 2 Ei | Eggs Chicken.jpg (.../f/fb/) | 3984x2656 | CC0 | safaritravelplus | |
+| 2 Ei freigestellt | A brown chicken egg on white background.png (.../a/a1/) | 4032x3024 | CC BY-SA 4.0 | Leo219 | |
+| 2 Brezel | Pretzel pole (Unsplash).jpg (.../a/a2/) | 6016x4000 | CC0 | Kristina Balić (daisyk9) | Foto, Motivlage nicht geprüft |
+| 2 Brezel | Pretzels at a pretzel stand, Rue du Maroquin, Strasbourg, 2025.jpg (.../2/2b/) | 5568x3712 | CC0 | DimiTalen | Verkaufsstand, Personen möglich: ungeprüft |
+| 2 Hülsenfrüchte | Red kidney beans 2024-11-27.jpg (.../6/62/) | 6000x4000 | CC0 | Bean appreciator | Alt: Rote Kidneybohnen, trocken. |
+| 2 Hülsenfrüchte | Mixture of beans (...) and pardina lentils 5.jpg (.../0/05/) | 6000x4000 | CC0 | Bean appreciator | Bohnen, Erbsen, Linsen gemischt |
+| 2 Gemüse | Carrots of many colors.jpg (.../3/32/) | 1675x2700 | Public domain | Stephen Ausmus | Karotten |
+| 2 Salat | Composed salad.jpg (.../3/37/) | 3981x2942 | CC BY-SA 3.0 | Cullen328 | Gurke, Tomate, Karotte, Oliven, Avocado auf Spinat |
+| 2 Milch | Kein Foto Glas/Packung Milch ohne Marke/Person gefunden (nur Milchflaschen-Museumsstücke, Hafermilch Oat milk glass and bottles.jpg, CC BY 4.0, Shisma, 3024x4032, ist keine Kuhmilch). Milch mit Brot-Kombi: Peanuts, Egg, and Milk (33000737773).jpg | 3264x2448 | CC BY 2.0 | NIAID | Ei + Milch + Erdnüsse (Allergen-Kontext) |
+| 2 Traubenzucker | Glucose 2.jpg | 1000x750 | Public domain | Paul Nasca | Unter 1200 px; Tabletten, keine Marke geprüft. |
+| 3 Iod-Stärke-Test (Foto) | Iodine-starch test for apples.jpg (.../d/d5/Iodine-starch_test_for_apples.jpg) | 3072x4096 | CC BY-SA 4.0 | Mezhenskyj | Foto eines Iod-Stärke-Tests an Äpfeln (Reifegrad); Lehrbezug: Stärke färbt sich dunkel. Bildinhalt nicht angesehen (Personen ungeprüft). Alt: Aufgeschnittene Apfelhälften mit dunkel gefärbten Stellen nach Iodlösung. |
+| 4 Sehne (Mikro) | Tendon histology.jpg (.../9/95/Tendon_histology.jpg) | 2210x1120 | CC BY-SA 4.0 | Veeresh likhitha | Kollagenfasern, Zellkerne. Von Menschen? ungeprüft. |
+| 4 Sehne (Schema) | Tendon hierarchy and organization.png (.../b/bf/) | 750x254 | CC0 | Blumpkin999 | Aufbau der Sehne, englisch; zu klein. Deutschlose; es gibt .esp (CC BY-SA 4.0). |
+| 4 Zotten | siehe oben Intestinal villus simplified.svg, Histology of Ileum.png (kein neuer Fund) |
+
+Klexikon-Artikel Kartoffel/Brot/Ei/Milch: nicht geöffnet (ungeprüft).
+
+### Lücken Nachsuche
+- Tierknochen als Präparat (Längs-/Querschnitt Rind/Schwein) nicht gefunden; nur gegarte Markknochen (Speise).
+- Nicht gefunden/geprüft: Reis, Butter, Öl, Käse, Banane, Vollkornbrot, Schokoriegel, Pausenbrot/belegtes Brot, Saftschorle, Obst/Gemüse als gemischter Teller, Milch (ohne Marke). Die Suche nach Butter/Öl/Käse lieferte gar keine Treffer (Suchausdruck zu breit).
+- Fettfleckprobe: nichts gefunden. Glucose-Teststreifen für Lebensmittel: nichts gefunden (nur Blutzuckerstreifen mit Marke).
+- Iod-Stärke: nur der Apfel-Test als Foto; kein Kartoffel-/Lugol-Foto.
+- Tendon Nephron-Mikrofotos (Tendon - intermed/high mag.jpg, CC BY-SA 3.0, 4272x2848, Nephron) verworfen: Gewebe aus Fibromatose-Entfernung (Krankheitsprobe).
+- Verworfen: "No restrictions"-Treffer, Milchflaschen-Museumsstücke (nicht Milch), GFDL-Datei (2010-06-19-supermarkt-by-RalfR-29.jpg, GFDL 1.2, nicht erlaubt), Krümel-/Gericht-Fotos mit Personen oder Restaurantkontext.
