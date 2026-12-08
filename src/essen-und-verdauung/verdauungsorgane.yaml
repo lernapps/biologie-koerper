@@ -86,6 +86,26 @@ blocks:
           - [Enddarm, "Der Rest, auch die Ballaststoffe, wird ausgeschieden."]
       - type: text
         text: Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, dann ein Brei, am Ende sind es kleinste Bausteine.
+      - type: text
+        text: |
+          **Warum die Organe so gebaut sind.** Jedes Organ hat den Bau, den seine Aufgabe braucht:
+
+          - Die **Zähne** haben verschiedene Formen. Die flachen **Schneidezähne** vorn beißen ab, die spitzen **Eckzähne**
+            halten und reißen, und die breiten **Backenzähne** hinten mahlen. Darum wird das Essen schon im Mund zu kleinen
+            Stücken. Kleine Stücke kann der Körper später leichter zerlegen. Außen sind die Zähne von hartem Zahnschmelz
+            überzogen. Darum halten sie das Kauen aus.
+          - Die **Speiseröhre** ist ein Schlauch mit Muskeln in der Wand. Die Muskeln ziehen sich wellenartig zusammen.
+            Darum wird der Bissen auch im Liegen in den Magen geschoben.
+          - Der **Magen** ist ein dehnbarer Sack mit einer starken Muskelwand. Darum nimmt er viel Essen auf und knetet
+            es durch. Der Magensaft ist sauer. Er tötet Keime ab. Eine Schicht Schleim an der Magenwand schützt den Magen
+            selbst vor der Säure.
+          - Der **Dünndarm** ist ein sehr langer Schlauch, innen gefaltet und mit winzigen Zotten besetzt. Das ist wie ein
+            Handtuch mit vielen Schlingen: Es hat viel mehr Fläche als ein glattes Tuch. Darum können viele Bausteine aus dem
+            Brei gleichzeitig durch die dünne Darmwand ins Blut gehen. Dicht unter der Wand liegen feine Blutgefäße, die sie
+            abtransportieren. Der Vergleich passt nur zum Teil: Ein Handtuch saugt auf, der Darm nimmt gezielt Bausteine in
+            das Blut auf.
+          - Der **Dickdarm** ist kürzer, aber dicker als der Dünndarm. Er entzieht dem Rest das Wasser. Darum wird der Rest
+            fest.
       - type: definition
         term: Organ
         explanation: Ein Organ ist ein Körperteil mit einer festen Aufgabe, zum Beispiel der Magen. Organe, die zusammenarbeiten, bilden ein Organsystem, hier das Verdauungssystem.
@@ -166,6 +186,20 @@ blocks:
           - Dünndarm
           - Dickdarm
         explanation: Der Weg beginnt im Mund, geht durch die Speiseröhre in den Magen, dann durch den langen Dünndarm und zuletzt durch den Dickdarm.
+      - type: single-choice
+        id: katze-kuh
+        text: Eine Katze hat im Mund spitze Zähne zum Festhalten und Reißen. Eine Kuh hat hinten im Mund breite, flache Zähne. Was ist der Grund für den Unterschied?
+        options:
+          - text: Die Katze reißt Fleisch, die Kuh mahlt Gras. Die Zahnform passt zur Nahrung.
+            correct: true
+            info: Richtig. Die Form eines Zahns passt zu dem, was er tun muss.
+          - text: Die Zähne der Kuh sind kleiner, weil Kühe weniger essen als Katzen.
+            correct: false
+            info: Kühe fressen sehr viel. Die breiten Zähne brauchen sie zum Mahlen von Gras.
+          - text: Alle Zähne haben die gleiche Form, der Unterschied kommt nur von der Größe des Tiers.
+            correct: false
+            info: Zähne haben verschiedene Formen, auch bei dir. Vorn schneiden sie, hinten mahlen sie.
+        explanation: Vom Bau des Zahns kannst du auf seine Aufgabe schließen, auch bei Tieren.
       - type: single-choice
         id: magen-fall
         text: Selin sagt, die Nährstoffe aus dem Brot gingen schon im Magen ins Blut. Was stimmt?

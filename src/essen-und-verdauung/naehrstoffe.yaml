@@ -61,6 +61,19 @@ blocks:
         text: |
           Bei den Kohlenhydraten liefert Zucker schnell Energie. Stärke, die in Brot und Kartoffeln steckt, liefert sie
           länger.
+      - type: text
+        text: |
+          **Warum der Körper sie braucht.** Jeder Nährstoff hat im Körper einen Platz, an dem er gebraucht wird:
+
+          - **Eiweiße** sind die Bausteine für Muskeln, Haut und Haare. Weil ein Muskel zu einem großen Teil aus Eiweiß
+            besteht, braucht dein Körper Eiweiß zum Wachsen und zum Reparieren.
+          - **Fette** enthalten auf kleinem Platz viel Energie, mehr als doppelt so viel wie die gleiche Menge Kohlenhydrate.
+            Darum legt der Körper Vorrat als Fett an.
+          - **Kohlenhydrate** sind der Treibstoff, den Muskeln und Gehirn schnell nutzen können.
+          - **Calcium**, ein Mineralstoff, macht Knochen und Zähne hart. Darum sind Knochen fest. Das kennst du von der Seite
+            über das Skelett.
+          - **Ballaststoffe** stecken in Pflanzen und sind faserig. Der Körper kann sie kaum verwerten, sie bleiben im
+            Darm. Darum füllen sie den Darm und halten die Verdauung in Gang.
       - type: definition
         term: Nährstoffe
         explanation: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
@@ -134,6 +147,20 @@ blocks:
         hint: Rechne die Gramm Fett mal 37 kJ je Gramm.
         steps:
           - "$\\text{{{fett}} g} \\cdot 37\\,\\frac{\\text{kJ}}{\\text{g}} = {{answer}}\\text{ kJ}$, also {{answer}} kJ."
+      - type: single-choice
+        id: rucksack-bergtour
+        text: Frau Berg packt für eine Bergwanderung Proviant ein. Der Rucksack soll möglichst leicht sein und doch viel Energie enthalten. Was passt am besten?
+        options:
+          - text: Nüsse und Schokolade, weil Fett viel Energie auf kleinem Platz enthält
+            correct: true
+            info: Richtig. Fett liefert je Gramm mehr als doppelt so viel Energie wie Kohlenhydrate oder Eiweiß. So bleibt der Rucksack leicht.
+          - text: Gurken und Äpfel, weil Gemüse und Obst viele Vitamine haben
+            correct: false
+            info: Vitamine liefern keine Energie. Gurken und Äpfel bestehen auch zum großen Teil aus Wasser und sind schwer im Verhältnis zur Energie.
+          - text: Möglichst viel Wasser, denn Wasser liefert die meiste Energie
+            correct: false
+            info: Wasser liefert keine Energie, auch wenn der Körper es braucht.
+        explanation: Wer Energie sparsam transportieren will, nimmt Nährstoffe mit viel Energie je Gramm.
       - type: single-choice
         id: vitamine-tablette
         text: Jona nimmt eine Vitamintablette und ist danach trotzdem müde und hungrig. Selin sagt, Vitamine müssten ihm doch Kraft geben. Was stimmt?
