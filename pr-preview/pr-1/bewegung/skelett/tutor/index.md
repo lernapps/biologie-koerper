@@ -89,10 +89,6 @@ Drei Aufgaben des Skeletts:
 
 Knochen sind lebendig. Sie wachsen mit dir und werden im Körper ständig umgebaut.
 
-### Ein Blick in die Geschichte
-
-Bild: Ein alter Holzschnitt. Ein Skelett steht von vorn und stützt einen Arm auf einen Spaten, dahinter ist eine Berglandschaft. Bildunterschrift: Der Arzt Andreas Vesalius zeichnete 1543 ein Skelett. Künstler stellten Skelette damals in Posen wie Lebende dar, darum stützt es sich auf einen Spaten. Die Schrift ist lateinisch, so schrieben Gelehrte damals. Suche die Teile aus der Liste oben im Bild.
-
 ### Aufgaben
 
 - Aufgabe `teile-benennen` (unten)
@@ -122,11 +118,11 @@ Seite.
 
 ### Aufgabe kopf-sturz
 
-- Aufgabe: Jona stürzt beim Rennen und schlägt mit dem Kopf auf den Boden. Er hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
+- Aufgabe: Selin stolpert beim Rennen und schlägt mit dem Kopf auf den Boden. Sie hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt. – Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
   - ✗ Die Haut am Kopf ist so dick, dass sie jeden Stoß abfängt. – Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab.
+  - ✓ Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt. – Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
   - ✗ Das Gehirn kann bei einem Sturz gar nicht verletzt werden. – Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden.
 - Lösung: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
 - Erklärung: Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.
@@ -136,25 +132,25 @@ Seite.
 
 - Aufgabe: Wer schützt oder stützt in diesen Fällen? Ordne jedem Fall den Teil des Skeletts zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Selin bekommt beim Ballspiel einen Ball gegen die Brust. – der Brustkorb; Mia trägt einen schweren Rucksack auf dem Rücken. – die Wirbelsäule; Jona stößt sich beim Hochsprung am Kopf. – der Schädel
-- Erklärung: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und der Schädel schützt das Gehirn.
+- Lösung: Selin bekommt beim Ballspiel einen Ball gegen die Brust. – der Brustkorb; Mia trägt einen schweren Rucksack auf dem Rücken. – die Wirbelsäule; Jona springt vom Kasten und landet auf den Füßen. – die Beinknochen
+- Erklärung: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.
 - Link: [../?via=tutor#was-schuetzt-was](../?via=tutor#was-schuetzt-was)
 
 ### Aufgabe bruch-heilt
 
-- Aufgabe: Jona bricht sich beim Sturz den Arm. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
+- Aufgabe: Ein Kind aus der Nachbarklasse hat sich den Arm gebrochen. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist. – Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen.
   - ✗ Der Gips hat die beiden Teile zusammengeklebt. – Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst.
   - ✗ Ein Knochen ist tot und wird im Gips nur wieder fest gedrückt. – Knochen sind nicht tot. Sie bestehen aus lebendem Gewebe, das wachsen und heilen kann.
+  - ✓ Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist. – Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen.
 - Lösung: Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist.
 - Erklärung: Dass ein Bruch heilt, zeigt, dass Knochen leben und sich umbauen.
 - Link: [../?via=tutor#bruch-heilt](../?via=tutor#bruch-heilt)
 
 ### Aufgabe knochen-baby
 
-- Aufgabe: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, Jona nur etwa 206 Knochen. Wie kommt das?
+- Aufgabe: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, ein Erwachsener nur etwa 206 Knochen. Wie kommt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Viele Knochen wachsen mit der Zeit zusammen. – Richtig. Aus mehreren kleinen Teilen werden mit dem Wachsen größere Knochen.

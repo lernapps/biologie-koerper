@@ -65,10 +65,15 @@ Ein Experiment hat vier Schritte und einen Schluss:
 
 **Merke: Zum Mitmachen mit der Lehrkraft**
 
-**Stärke mit Iodlösung:** Das darf nur die Lehrkraft vorbereiten, du trägst eine Schutzbrille. Iodlösung ist
-braun und färbt Haut und Kleidung. Gelangt etwas auf die Haut, spüle es sofort mit klarem Wasser ab, und gelangt etwas in
-die Augen, spüle lange mit Wasser und sage der Lehrkraft sofort Bescheid. Probiere nichts davon, wasche danach
-die Hände, und entsorgt wird nach Anweisung der Lehrkraft. Tropfe wenige Tropfen auf eine Probe: Mit Stärke wird sie blauviolett.
+**Stärke mit Iodlösung:** Das darf nur die Lehrkraft vorbereiten, und du trägst eine Schutzbrille.
+
+- Iodlösung ist braun und färbt Haut und Kleidung.
+- Gelangt etwas auf die Haut, spüle es sofort mit klarem Wasser ab.
+- Gelangt etwas in die Augen, spüle lange mit Wasser und sage der Lehrkraft sofort Bescheid.
+- Probiere nichts davon und wasche danach die Hände.
+- Entsorgt wird nach Anweisung der Lehrkraft.
+
+Tropfe wenige Tropfen auf eine Probe: Mit Stärke wird sie blauviolett.
 
 **Merke: Zum Mitmachen, in der Klasse oder zu Hause**
 
@@ -108,8 +113,8 @@ Iod färbt nicht alles blau. Es wird nur blauviolett, wenn Stärke da ist.
 ### Mias Ergebnis und der nächste Schritt
 
 Mias Ergebnis: Das Brot wird blauviolett, das Wasser bleibt gelbbraun. Ihr Schluss: Im Brot ist Stärke. Und was passiert mit
-dieser Stärke, wenn Jona sein Brot isst? Darauf antwortet die nächste Seite: Das Nährstoff-Teilchen macht sich auf
-den Weg durch den Körper.
+dieser Stärke, wenn Jona sein Brot isst? Darauf antwortet die nächste Seite: Auf der nächsten Seite wandert ein
+Stück von Jonas Brot, das Nährstoff-Teilchen, durch den Körper.
 
 ### Aufgabe nachweislabor
 
@@ -144,8 +149,8 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Mia testet Brot mit Iodlösung und macht zusätzlich einen Test mit Wasser. Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann. – Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
   - ✗ Das Wasser verdünnt die Iodlösung, sonst wirkt sie nicht. – Die Kontrolle ist ein eigener Test zum Vergleichen. Sie wird nicht in den anderen Test gegossen.
+  - ✓ Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann. – Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
   - ✗ Im Brot steckt viel Wasser, das muss mitgetestet werden. – Dass im Brot Wasser steckt, ist für den Stärkenachweis nicht wichtig. Das reine Wasser dient nur zum Vergleichen.
 - Lösung: Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann.
 - Erklärung: Die Kontrolle zeigt, wie das Ergebnis ohne den Nährstoff aussieht.
@@ -156,9 +161,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Mia tropft Iodlösung auf eine Kartoffelscheibe, auf Apfelsaft und auf Wasser. Nur die Kartoffel wird blauviolett. Was weiß Mia jetzt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In der Kartoffel ist Stärke, im Apfelsaft und im Wasser nicht. – Richtig. Blauviolett zeigt Stärke. Gelbbraun heißt, dass keine Stärke da ist.
   - ✗ Apfelsaft und Wasser enthalten überhaupt keine Nährstoffe. – Der Test zeigt nur Stärke. Apfelsaft enthält zum Beispiel Zucker, den Iodlösung nicht anzeigt.
   - ✗ Iod färbt alles Feste blau, Flüssigkeiten nie. – Es kommt nicht darauf an, ob etwas fest oder flüssig ist. Iod wird nur mit Stärke blauviolett.
+  - ✓ In der Kartoffel ist Stärke, im Apfelsaft und im Wasser nicht. – Richtig. Blauviolett zeigt Stärke. Gelbbraun heißt, dass keine Stärke da ist.
 - Lösung: In der Kartoffel ist Stärke, im Apfelsaft und im Wasser nicht.
 - Erklärung: Jeder Nachweis zeigt nur seinen eigenen Nährstoff.
 - Link: [../?via=tutor#ergebnis-deuten](../?via=tutor#ergebnis-deuten)

@@ -49,7 +49,7 @@ Kohlenhydrate, Fette, Eiweiße, Vitamine, Mineralstoffe und Ballaststoffe unters
 
 ### Was du hier lernst
 
-Bild: Auf dem Schulhof vor einer Bank: Jona im grünen Shirt hält ein Pausenbrot, aus dem ein kleines goldbraunes Teilchen mit Gesicht schaut. Daneben Selin im orangen und Mia im gelben Shirt. Bildunterschrift: Jona hat sein Pausenbrot ausgepackt. Aus dem Brot schaut das Nährstoff-Teilchen, das uns in diesem Kapitel begleitet.
+Bild: Auf dem Schulhof vor einer Bank: Jona im grünen Shirt hält ein Pausenbrot, aus dem ein kleines goldbraunes Teilchen mit Gesicht schaut. Daneben Selin im orangen und Mia im gelben Shirt. Bildunterschrift: Jona hat sein Pausenbrot ausgepackt, auf dem Schulhof. Aus dem Brot schaut das Nährstoff-Teilchen, das uns in diesem Kapitel begleitet.
 
 Selin schaut auf Jonas Brot: „Was steckt da eigentlich drin?“ Nach dieser Seite kannst du die sechs Gruppen von
 **Nährstoffen** auseinanderhalten und sagen, was sie im Körper tun.
@@ -102,7 +102,7 @@ Wie viel Energie ein Gramm liefert:
 
 ### Jonas Brot und der nächste Schritt
 
-In Jonas Brot stecken vor allem Kohlenhydrate, dazu etwas Eiweiß, Fett und Ballaststoffe. Aber wie kannst du das
+In Jonas Brot stecken vor allem Kohlenhydrate (Stärke), dazu etwas Eiweiß und Ballaststoffe. Aber wie kannst du das
 beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit Nachweisen.
 
 ### Aufgabe aufgaben-zuordnen
@@ -115,7 +115,7 @@ beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit
 
 ### Aufgabe packungen-deuten
 
-- Aufgabe: Mia vergleicht drei Packungen. Welche gehört zu welchem Lebensmittel? Lies die Werte je 100 g.
+- Aufgabe: Selin vergleicht drei Packungen. Welche gehört zu welchem Lebensmittel? Lies die Werte je 100 g.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Packung A – Nudeln; Packung B – Olivenöl; Packung C – Magerquark
 - Erklärung: Nudeln bestehen vor allem aus Kohlenhydraten, Öl fast nur aus Fett, und Magerquark hat kaum Fett, aber viel Eiweiß. Marmelade hätte viele Kohlenhydrate, aber kaum Eiweiß.
@@ -144,11 +144,11 @@ Nr. | fett | Lösung | F1 | F2
 
 ### Aufgabe vitamine-tablette
 
-- Aufgabe: Mia nimmt eine Vitamintablette und ist danach trotzdem müde und hungrig. Selin sagt, Vitamine müssten ihr doch Kraft geben. Was stimmt?
+- Aufgabe: Jona nimmt eine Vitamintablette und ist danach trotzdem müde und hungrig. Selin sagt, Vitamine müssten ihm doch Kraft geben. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
   - ✗ Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft. – Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
+  - ✓ Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
   - ✗ Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit. – Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
 - Lösung: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
 - Erklärung: Energie liefern nur Kohlenhydrate, Fette und Eiweiße.
@@ -159,9 +159,9 @@ Nr. | fett | Lösung | F1 | F2
 - Aufgabe: Selin sagt, Ballaststoffe seien überflüssig, weil der Körper aus ihnen keine Energie gewinnt. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie sind wichtig, weil sie die Verdauung in Gang halten. – Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung, auch ohne Energie zu liefern.
   - ✗ Sie sind nur Füllstoffe ohne jede Wirkung. – Sie wirken im Darm. Vollkornbrot und Haferflocken enthalten viele davon und helfen der Verdauung.
   - ✗ Sie sind schädlich und man sollte sie meiden. – Ballaststoffe sind nicht schädlich. Sie gehören zu einer ausgewogenen Ernährung.
+  - ✓ Sie sind wichtig, weil sie die Verdauung in Gang halten. – Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung, auch ohne Energie zu liefern.
 - Lösung: Sie sind wichtig, weil sie die Verdauung in Gang halten.
 - Erklärung: Dass sie kaum Energie liefern, ändert nichts an ihrer Aufgabe: Sie halten die Verdauung in Gang.
 - Link: [../?via=tutor#ballaststoffe-urteil](../?via=tutor#ballaststoffe-urteil)

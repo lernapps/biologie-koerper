@@ -49,7 +49,7 @@ Den Weg der Nahrung durch die Verdauungsorgane beschreiben und erklären, was in
 
 ### Was du hier lernst
 
-Jona hat sein Brot gegessen. Das Nährstoff-Teilchen macht sich auf den Weg durch seinen Körper. Nach dieser Seite
+Jona hat sein Brot gegessen. Das Nährstoff-Teilchen aus seinem Pausenbrot, das du von der Seite „Nährstoffe“ kennst, macht sich auf den Weg durch seinen Körper. Nach dieser Seite
 kannst du den Weg der Nahrung durch die **Verdauungsorgane** beschreiben und sagen, was in jedem Organ passiert.
 
 Interaktiv: Ein Körperumriss von vorn. Mit drei Schaltern blendest du das Skelett, die Muskeln und die Verdauungsorgane ein. Die Verdauungsorgane sind Mund, Speiseröhre, Magen, Leber, Dünndarm und Dickdarm im Rumpf.
@@ -100,8 +100,8 @@ Der Dünndarm ist 3 bis 5 Meter lang, der Dickdarm etwa 1,5 Meter. Der ganze Weg
 ### Das kannst du jetzt
 
 Jonas Brot ist unterwegs: Zerkaut im Mund, durch die Speiseröhre, zu Brei im Magen, zerlegt im Dünndarm und eingedickt
-im Dickdarm. Du weißt jetzt, was im Essen steckt, wie du es nachweist und wohin es geht. Auf den nächsten Seiten
-fragen wir: Wie viel von diesem Essen braucht der Körper?
+im Dickdarm. Du weißt jetzt, was im Essen steckt, wie du es nachweist und wohin es geht. Auf der nächsten Seite
+fragen wir: Wofür braucht der Körper die Bausteine aus dem Essen?
 
 ### Aufgabe organe-benennen
 
@@ -145,8 +145,8 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Selin sagt, die Nährstoffe aus dem Brot gingen schon im Magen ins Blut. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut. – Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
   - ✗ Im Magen verschwindet das Essen, weil der Körper es sofort braucht. – Essen verschwindet nicht. Es wird Schritt für Schritt zerlegt und geht erst im Dünndarm ins Blut.
+  - ✓ Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut. – Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
   - ✗ Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter. – Im Dickdarm wird dem Rest vor allem Wasser entzogen. Die Bausteine werden schon im Dünndarm aufgenommen.
 - Lösung: Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut.
 - Erklärung: Der Magen knetet, der Dünndarm nimmt auf.
@@ -154,12 +154,12 @@ Nr. | Aufgabe | Lösung | F1 | F2
 
 ### Aufgabe duenndarm-kurz
 
-- Aufgabe: Angenommen, Jonas Dünndarm wäre nur halb so lang. Was wäre die Folge?
+- Aufgabe: Angenommen, der Dünndarm eines Menschen wäre nur halb so lang. Was wäre die Folge?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist. – Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
   - ✗ Nichts, der Magen nimmt die restlichen Nährstoffe auf. – Der Magen nimmt kaum Nährstoffe auf. Er knetet nur den Brei.
   - ✗ Das Essen würde schneller verdaut, und es ginge trotzdem alles ins Blut. – Schneller heißt nicht besser. Mit weniger Darmwand bleibt weniger Zeit und Platz zum Aufnehmen.
+  - ✓ Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist. – Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
 - Lösung: Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist.
 - Erklärung: Die lange Darmwand des Dünndarms gibt viel Platz, damit viele Bausteine ins Blut gehen können.
 - Link: [../?via=tutor#duenndarm-kurz](../?via=tutor#duenndarm-kurz)

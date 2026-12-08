@@ -112,7 +112,7 @@ Muskeln können nur ziehen, nie drücken. Darum braucht jede Richtung ihren eige
 
 Selins Wurf besteht aus Zug und Gegenzug: Beim Ausholen zieht der Beuger, beim Werfen der Strecker. Du kennst jetzt
 die drei Teile, die Bewegung möglich machen: **Knochen**, die den Körper tragen, **Gelenke**, in denen er sich
-bewegt, und **Muskeln** als Gegenspieler, die über Sehnen an den Knochen ziehen. Als Nächstes geht es um das, was die Muskeln antreibt: das Essen.
+bewegt, und **Muskeln** als Gegenspieler, die über Sehnen an den Knochen ziehen. Muskeln brauchen Energie, um zu ziehen. Auf der nächsten Seite geht es um das Essen, aus dem sie diese Energie bekommen.
 
 ### Aufgabe armmodell
 
@@ -139,8 +139,8 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Jona klettert an der Stange und zieht sich hoch. Dabei werden seine Ellbogen immer stärker gebeugt. Welcher Muskel zieht, und was macht sein Gegenspieler?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Beuger zieht, der Strecker lässt locker und wird gedehnt. – Richtig. Zum Beugen zieht der Beuger. Der Strecker gibt nach, sonst bliebe der Arm steif.
   - ✗ Der Strecker zieht, der Beuger lässt locker. – Der Strecker streckt den Arm. Zum Beugen muss der Beuger ziehen.
+  - ✓ Der Beuger zieht, der Strecker lässt locker und wird gedehnt. – Richtig. Zum Beugen zieht der Beuger. Der Strecker gibt nach, sonst bliebe der Arm steif.
   - ✗ Beide ziehen gleich stark. – Dann würden sie gegeneinander ziehen und der Arm bliebe steif. Zum Bewegen lässt der Gegenspieler locker.
 - Lösung: Der Beuger zieht, der Strecker lässt locker und wird gedehnt.
 - Erklärung: Bei jeder Bewegung zieht ein Muskel, und sein Gegenspieler lässt locker.
@@ -151,9 +151,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Mia sagt, nach dem Beugen drücke der Beuger den Arm wieder gerade. Was ist an ihrer Aussage falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker. – Richtig. Muskeln ziehen sich zusammen, drücken können sie nicht. Darum braucht jede Richtung ihren eigenen Muskel.
-  - ✗ Der Arm streckt sich ganz von allein, dafür braucht man keinen Muskel. – Wenn der Arm hängt, hilft die Schwerkraft. Gegen einen Widerstand, zum Beispiel beim Werfen, muss der Strecker ziehen.
+  - ✗ Der Arm streckt sich ganz von allein, dafür braucht man keinen Muskel. – Wenn der Arm hängt, zieht er von allein nach unten. Gegen einen Widerstand, zum Beispiel beim Werfen, muss der Strecker ziehen.
   - ✗ Der Beuger ist dafür zu schwach. – Es liegt nicht an der Kraft. Ein Muskel kann nie drücken, auch ein starker nicht.
+  - ✓ Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker. – Richtig. Muskeln ziehen sich zusammen, drücken können sie nicht. Darum braucht jede Richtung ihren eigenen Muskel.
 - Lösung: Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker.
 - Erklärung: Muskeln können nur ziehen. Für das Gegenteil braucht der Körper den Gegenspieler.
 - Link: [../?via=tutor#beuger-drueckt](../?via=tutor#beuger-drueckt)

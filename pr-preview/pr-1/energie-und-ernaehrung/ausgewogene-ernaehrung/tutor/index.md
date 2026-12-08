@@ -51,7 +51,7 @@ Eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie ausgewogen i
 
 Bild: Ein Pausenkiosk mit Holztheke und rot-weißer Markise, im Regal Äpfel, Brezeln und Flaschen. Davor Selin im orangen und Mia im gelben Shirt, daneben Frau Berg mit Trillerpfeife. Bildunterschrift: Beim Sporttag gibt es einen Pausenkiosk. Frau Berg, Selin und Mia überlegen, was dort angeboten werden soll.
 
-Frau Berg fragt die Klasse: „Was sollen wir am Sporttag anbieten, damit alle Kraft haben?“ Nach dieser Seite kannst du
+Selin hat nach dem Lauf Hunger. Darum fragt Frau Berg die Klasse: „Was sollen wir am Sporttag anbieten, damit alle Kraft haben?“ Nach dieser Seite kannst du
 eine **ausgewogene** Mahlzeit zusammenstellen und begründen, warum sie gesund ist.
 
 ### Erst zusammenstellen, dann begründen
@@ -97,8 +97,8 @@ am besten.“ Ein gutes Urteil nennt Gründe, die auf Fakten beruhen, und sagt, 
 
 ### Das kannst du jetzt
 
-Der Pausenkiosk steht, und die Klasse 6b hat ihre Gründe. Du weißt jetzt, wofür der Körper Energie braucht, was in
-einem ausgewogenen Teller steckt und wie du ein Urteil mit Fakten begründest. Von den Knochen über das Essen bis zum
+Der Pausenkiosk steht, und die Klasse 6b hat ihre Gründe. Du weißt jetzt, was in einem ausgewogenen Teller steckt und
+wie du ein Urteil mit Fakten begründest. Von den Knochen über das Essen bis zum
 Teller: So hängt dein Körper mit dem zusammen, was du isst.
 
 ### Aufgabe tagesteller
@@ -126,8 +126,8 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Auf einem Teller liegen nur Nudeln mit Soße. Ist dieser Teller ausgewogen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe. – Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
   - ✗ Ja. Nudeln liefern Energie, das reicht. – Energie ist nur ein Teil. Der Körper braucht auch Eiweiß, Vitamine und Mineralstoffe aus anderen Gruppen.
+  - ✓ Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe. – Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
   - ✗ Nein, weil Nudeln ein schlechtes Lebensmittel sind und man sie nie essen sollte. – Kein Lebensmittel ist für sich allein schlecht. Es fehlt die Mischung mit anderen Gruppen.
 - Lösung: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe.
 - Erklärung: Ausgewogen heißt abwechslungsreich, nicht ein einzelnes Lebensmittel.
@@ -151,9 +151,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Selin hat Nudeln, Salat und Linsen auf dem Teller. Ihre Begründung: „Der Teller ist ausgewogen.“ Welcher Grund passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er hat Getreide, Gemüse und Eiweiß und ist damit abwechslungsreich. – Richtig. Von drei verschiedenen Lebensmittelgruppen ist etwas dabei.
   - ✗ Er ist ausgewogen, weil er viel Energie hat. – Viel Energie allein macht noch keinen ausgewogenen Teller. Es kommt auf die Mischung der Gruppen an.
   - ✗ Er ist ausgewogen, weil er gut schmeckt. – Geschmack ist eine Wertung. Für „ausgewogen“ zählt, was auf dem Teller liegt, also ein Fakt.
+  - ✓ Er hat Getreide, Gemüse und Eiweiß und ist damit abwechslungsreich. – Richtig. Von drei verschiedenen Lebensmittelgruppen ist etwas dabei.
 - Lösung: Er hat Getreide, Gemüse und Eiweiß und ist damit abwechslungsreich.
 - Erklärung: Ein ausgewogener Teller hat von mehreren Gruppen etwas. Das lässt sich prüfen, ist also ein Fakt.
 - Link: [../?via=tutor#warum-ausgewogen](../?via=tutor#warum-ausgewogen)

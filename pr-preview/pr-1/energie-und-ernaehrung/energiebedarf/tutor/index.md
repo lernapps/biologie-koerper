@@ -49,10 +49,10 @@ An Beispielen erklären, wofür der Körper Energie braucht, und warum der Bedar
 
 ### Was du hier lernst
 
-Nach dem Sporttag-Lauf sagt Selin: „Ich habe riesigen Hunger!“ Nach dieser Seite kannst du an Beispielen erklären,
+Die Bausteine aus Jonas Brot sind im Körper angekommen. Wofür braucht er sie? Nach dem Lauf am Sporttag sagt Selin: „Ich habe riesigen Hunger!“ Nach dieser Seite kannst du an Beispielen erklären,
 wofür der Körper **Energie** braucht und warum der Bedarf bei Anstrengung steigt.
 
-Zwei Tage von Selin (erfunden):
+Zwei Tage von Selin:
 - Tag | Was Selin macht | Energiebedarf
 - Ruhiger Schultag | sitzen, schreiben, kurz gehen | weniger
 - Sporttag | laufen, springen, werfen | mehr
@@ -105,8 +105,8 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 - Aufgabe: Mia ist nach dem Sporttag müde und hungrig. Welche Erklärung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht. – Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
   - ✗ Sie hat zu wenig Vitamine, darum fehlt ihr die Energie. – Vitamine liefern keine Energie. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen.
+  - ✓ Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht. – Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
   - ✗ Sport macht immer müde, mit dem Essen hat das nichts zu tun. – Die Müdigkeit hat einen Grund. Die Muskeln haben Energie verbraucht, die aus dem Essen wieder aufgefüllt wird.
 - Lösung: Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht.
 - Erklärung: Bewegung verbraucht Energie, die der Körper aus Nährstoffen gewinnt.
@@ -117,9 +117,9 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 - Aufgabe: Selin schläft. Jona sagt, im Schlaf brauche der Körper keine Energie. Was kannst du antworten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie. – Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
   - ✗ Im Schlaf wird nur Energie gespeichert und nie verbraucht. – Auch im Schlaf wird Energie verbraucht, nur weniger als bei Bewegung.
   - ✗ Im Schlaf braucht man weniger Energie, also gar keine. – Weniger heißt nicht keine. Die Organe und die Körperwärme brauchen immer Energie.
+  - ✓ Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie. – Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
 - Lösung: Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie.
 - Erklärung: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt.
 - Link: [../?via=tutor#schlaf-energie](../?via=tutor#schlaf-energie)

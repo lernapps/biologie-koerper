@@ -126,9 +126,9 @@ drankommen.
 - Aufgabe: Jona kann den Arm in der Schulter in jede Richtung bewegen, im Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk. – Richtig. Der runde Kopf der Schulter dreht sich in der Pfanne in alle Richtungen. Das Scharnier im Ellbogen lässt nur auf und zu zu.
   - ✗ Im Ellbogen fehlt die Gelenkschmiere. – Jedes bewegliche Gelenk hat Gelenkschmiere. Sie sagt nichts darüber, in welche Richtungen sich das Gelenk bewegt.
-  - ✗ Der Ellbogen ist kein Gelenk, sondern ein Knochen. – Im Ellbogen treffen drei Knochen zusammen. Dort sitzt ein Gelenk.
+  - ✓ Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk. – Richtig. Der runde Kopf der Schulter dreht sich in der Pfanne in alle Richtungen. Das Scharnier im Ellbogen lässt nur auf und zu zu.
+  - ✗ Der Ellbogen ist kein Gelenk, sondern ein Knochen. – Im Ellbogen treffen Knochen zusammen. Dort sitzt ein Gelenk.
 - Lösung: Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk.
 - Erklärung: Die Form des Gelenks bestimmt, wie es sich bewegt.
 - Link: [../?via=tutor#schulter-ellbogen](../?via=tutor#schulter-ellbogen)
@@ -151,9 +151,9 @@ drankommen.
 - Aufgabe: Mia stellt sich vor, in ihrem Knie gäbe es keine Gelenkschmiere und keinen Knorpel. Was würde passieren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab. – Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
   - ✗ Das Knie ließe sich noch leichter bewegen. – Ohne Schmiere und Knorpel wäre die Reibung groß. Das Knie ließe sich schwerer bewegen.
   - ✗ Nichts, Knochen sind hart genug, um aufeinander zu reiben. – Auch harte Knochen nutzen sich ab, wenn sie aufeinander reiben. Der Knorpel schützt sie davor.
+  - ✓ Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab. – Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
 - Lösung: Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab.
 - Erklärung: Knorpel und Schmiere machen die Bewegung leicht und schützen die Knochen.
 - Link: [../?via=tutor#gelenk-trocken](../?via=tutor#gelenk-trocken)
