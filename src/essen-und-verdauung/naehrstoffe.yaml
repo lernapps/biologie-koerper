@@ -48,19 +48,19 @@ blocks:
           und Mineralstoffe braucht der Körper nur in kleinen Mengen.
       - type: table
         caption: Die Nährstoffe und was sie tun
-        header: [Nährstoff, Aufgabe, Beispiele]
+        header: [Nährstoff, Aufgabe]
         rowHeaders: true
         rows:
-          - [
-              Kohlenhydrate,
-              "liefern Energie: Zucker schnell, Stärke (in Brot und Kartoffeln) länger",
-              "Brot, Nudeln, Kartoffeln, Reis",
-            ]
-          - [Fette, "speichern viel Energie", "Butter, Öl, Nüsse"]
-          - [Eiweiße, "bauen den Körper auf, zum Beispiel die Muskeln", "Ei, Milch, Hülsenfrüchte"]
-          - [Vitamine, "schützen und regeln, liefern keine Energie", "Paprika, Obst, Gemüse"]
-          - [Mineralstoffe, "bauen mit und regeln, zum Beispiel Calcium für Knochen und Zähne", "Milch, Käse, Gemüse"]
-          - [Ballaststoffe, "sind schwer verdaulich und halten die Verdauung in Gang", "Vollkornbrot, Haferflocken"]
+          - ["Kohlenhydrate (Brot, Nudeln)", "liefern Energie"]
+          - ["Fette (Butter, Öl)", "speichern viel Energie"]
+          - ["Eiweiße (Ei, Quark)", "bauen den Körper auf, zum Beispiel Muskeln"]
+          - ["Vitamine (Obst, Gemüse)", "schützen und regeln, keine Energie"]
+          - ["Mineralstoffe (Milch, Käse)", "bauen mit und regeln, zum Beispiel Calcium für Knochen und Zähne"]
+          - ["Ballaststoffe (Vollkornbrot)", "halten die Verdauung in Gang"]
+      - type: text
+        text: |
+          Bei den Kohlenhydraten liefert Zucker schnell Energie. Stärke, die in Brot und Kartoffeln steckt, liefert sie
+          länger.
       - type: definition
         term: Nährstoffe
         explanation: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
@@ -103,8 +103,8 @@ blocks:
         text: Selin vergleicht drei Packungen. Welche gehört zu welchem Lebensmittel? Lies die Werte je 100 g.
         material:
           - type: table
-            caption: Die Werte der drei Packungen, je 100 g (gerundet, als Beispiel)
-            header: [Packung, Fett, Kohlenhydrate, Eiweiß]
+            caption: Die Werte der drei Packungen, je 100 g (gerundet, als Beispiel). KH steht für Kohlenhydrate.
+            header: [Nr., Fett, KH, Eiweiß]
             rowHeaders: true
             rows:
               - [A, "1 g", "70 g", "12 g"]
@@ -141,7 +141,7 @@ blocks:
           - text: Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft.
             correct: false
             info: Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
-          - text: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
+          - text: Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen.
             correct: true
             info: Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
           - text: Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit.
@@ -152,7 +152,7 @@ blocks:
         id: ballaststoffe-urteil
         text: Selin sagt, Ballaststoffe seien überflüssig, weil der Körper aus ihnen keine Energie gewinnt. Was stimmt?
         options:
-          - text: Sie sind nur Füllstoffe ohne jede Wirkung.
+          - text: Sie sind nur Füllstoffe ohne Wirkung im Darm.
             correct: false
             info: Sie wirken im Darm. Vollkornbrot und Haferflocken enthalten viele davon und helfen der Verdauung.
           - text: Sie sind schädlich und man sollte sie meiden.

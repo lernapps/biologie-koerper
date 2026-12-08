@@ -126,13 +126,13 @@ blocks:
         id: kopf-sturz
         text: Selin stolpert beim Rennen und schlägt mit dem Kopf auf den Boden. Sie hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
         options:
-          - text: Die Haut am Kopf ist so dick, dass sie jeden Stoß abfängt.
+          - text: Die Haut am Kopf ist so dick, dass sie den Stoß fast ganz abfängt.
             correct: false
             info: Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab.
-          - text: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
+          - text: Der Schädel ist ein fester Knochen und umgibt das Gehirn wie ein Helm.
             correct: true
             info: Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
-          - text: Das Gehirn kann bei einem Sturz gar nicht verletzt werden.
+          - text: Das Gehirn ist so gut gepolstert, dass es nie verletzt werden kann.
             correct: false
             info: Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden.
         explanation: Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.
@@ -152,7 +152,7 @@ blocks:
         id: bruch-heilt
         text: Ein Kind aus der Nachbarklasse hat sich den Arm gebrochen. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
         options:
-          - text: Der Gips hat die beiden Teile zusammengeklebt.
+          - text: Der Gips hat die beiden Knochenteile wieder zusammengeklebt.
             correct: false
             info: Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst.
           - text: Ein Knochen ist tot und wird im Gips nur wieder fest gedrückt.
@@ -166,15 +166,15 @@ blocks:
         id: knochen-baby
         text: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, ein Erwachsener nur etwa 206 Knochen. Wie kommt das?
         options:
-          - text: Viele Knochen wachsen mit der Zeit zusammen.
+          - text: Viele kleine Knochenteile wachsen mit der Zeit zusammen.
             correct: true
             info: Richtig. Aus mehreren kleinen Teilen werden mit dem Wachsen größere Knochen.
           - text: Mit der Zeit gehen Knochen verloren, weil man sie abnutzt.
             correct: false
             info: Knochen gehen nicht verloren. Sie wachsen zusammen und werden stabiler.
-          - text: Ein Baby hat größere Knochen als ein Kind.
+          - text: Mit dem Alter lösen sich Knochen auf, weil der Körper sie nicht mehr braucht.
             correct: false
-            info: Babys sind kleiner, ihre Knochen auch. Es sind nur mehr einzelne Teile.
+            info: Knochen lösen sich nicht auf. Aus mehreren kleinen Teilen werden größere Knochen.
         explanation: Die Zahl wird kleiner, weil Knochen zusammenwachsen, nicht weil welche fehlen.
   - type: section
     id: ausblick

@@ -75,16 +75,12 @@ blocks:
         term: Scharniergelenk
         explanation: Ein Scharniergelenk lässt sich nur in einer Ebene bewegen, wie eine Tür auf und zu, zum Beispiel das Knie.
       - type: table
-        caption: Die zwei Gelenkarten dieser Seite
-        header: [Gelenkart, Beispiele, Bewegung]
+        caption: Zwei Gelenkarten
+        header: [Gelenkart, Beispiele und Bewegung]
         rowHeaders: true
         rows:
-          - [Kugelgelenk, "Schulter, Hüfte", "in alle Richtungen und drehen"]
-          - [
-              Scharniergelenk,
-              "Ellbogen, Knie, Gelenke zwischen den Fingergliedern",
-              "vor allem auf und zu: beugen und strecken",
-            ]
+          - ["Kugelgelenk", "Schulter, Hüfte: in alle Richtungen"]
+          - ["Scharniergelenk", "Ellbogen, Knie: auf und zu"]
       - type: note
         title: Merke
         blocks:
@@ -136,9 +132,9 @@ blocks:
           - text: Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk.
             correct: true
             info: Richtig. Der runde Kopf der Schulter dreht sich in der Pfanne in alle Richtungen. Das Scharnier im Ellbogen lässt nur auf und zu zu.
-          - text: Der Ellbogen ist kein Gelenk, sondern ein Knochen.
+          - text: Der Ellbogen ist weniger fest mit dem Körper verbunden als die Schulter.
             correct: false
-            info: Im Ellbogen treffen Knochen zusammen. Dort sitzt ein Gelenk.
+            info: Beide Gelenke sind fest und gut verbunden. Der Unterschied liegt in der Form des Gelenks.
         explanation: Die Form des Gelenks bestimmt, wie es sich bewegt.
       - type: multiple-choice
         id: scharniergelenke
@@ -161,13 +157,13 @@ blocks:
         id: gelenk-trocken
         text: Mia stellt sich vor, in ihrem Knie gäbe es keine Gelenkschmiere und keinen Knorpel. Was würde passieren?
         options:
-          - text: Das Knie ließe sich noch leichter bewegen.
+          - text: Das Knie ließe sich noch leichter bewegen, weil nichts mehr im Weg ist.
             correct: false
             info: Ohne Schmiere und Knorpel wäre die Reibung groß. Das Knie ließe sich schwerer bewegen.
-          - text: Nichts, Knochen sind hart genug, um aufeinander zu reiben.
+          - text: Nichts, denn Knochen sind hart genug und nutzen sich nicht ab.
             correct: false
             info: Auch harte Knochen nutzen sich ab, wenn sie aufeinander reiben. Der Knorpel schützt sie davor.
-          - text: Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab.
+          - text: Die Knochen würden aufeinander reiben, das täte weh.
             correct: true
             info: Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
         explanation: Knorpel und Schmiere machen die Bewegung leicht und schützen die Knochen.

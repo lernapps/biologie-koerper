@@ -21,11 +21,11 @@ blocks:
           wofür der Körper **Energie** braucht und warum der Bedarf bei Anstrengung steigt.
       - type: table
         caption: Zwei Tage von Selin
-        header: [Tag, Was Selin macht, Energiebedarf]
+        header: [Tag, Selin macht, Bedarf]
         rowHeaders: true
         rows:
-          - [Ruhiger Schultag, "sitzen, schreiben, kurz gehen", "weniger"]
-          - [Sporttag, "laufen, springen, werfen", "mehr"]
+          - ["Schultag", "sitzen, schreiben", "weniger"]
+          - ["Sporttag", "laufen, springen", "mehr"]
   - type: section
     id: einstieg
     title: Wohin geht die Energie?
@@ -74,7 +74,7 @@ blocks:
           - text: Sie hat zu wenig Vitamine, darum fehlt ihr die Energie.
             correct: false
             info: Vitamine liefern keine Energie. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen.
-          - text: Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht.
+          - text: Ihre Muskeln haben beim Laufen viel Energie verbraucht.
             correct: true
             info: Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
           - text: Sport macht immer müde, mit dem Essen hat das nichts zu tun.
@@ -91,7 +91,7 @@ blocks:
           - text: Im Schlaf braucht man weniger Energie, also gar keine.
             correct: false
             info: Weniger heißt nicht keine. Die Organe und die Körperwärme brauchen immer Energie.
-          - text: Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie.
+          - text: Auch im Schlaf arbeiten die Organe weiter, das braucht Energie.
             correct: true
             info: Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
         explanation: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt.
@@ -99,7 +99,7 @@ blocks:
         id: zwei-kinder
         text: Ein Kind sitzt den ganzen Tag. Ein anderes spielt viel Fußball und wächst gerade schnell. Wer braucht wahrscheinlich mehr Energie, und warum?
         options:
-          - text: Das Kind mit dem Fußball, weil Bewegung und Wachstum zusätzlich Energie brauchen.
+          - text: Das Fußballkind, denn Bewegung und Wachstum brauchen Energie.
             correct: true
             info: Richtig. Bewegung und Wachsen brauchen beide Energie, zusätzlich zu dem, was der Körper in Ruhe braucht.
           - text: Beide brauchen gleich viel, denn der Bedarf hängt nur vom Alter ab.

@@ -142,13 +142,13 @@ blocks:
         id: klettern
         text: Jona klettert an der Stange und zieht sich hoch. Dabei werden seine Ellbogen immer stärker gebeugt. Welcher Muskel zieht, und was macht sein Gegenspieler?
         options:
-          - text: Der Strecker zieht, der Beuger lässt locker.
+          - text: Der Strecker zieht, und der Beuger lässt dabei locker.
             correct: false
             info: Der Strecker streckt den Arm. Zum Beugen muss der Beuger ziehen.
           - text: Der Beuger zieht, der Strecker lässt locker und wird gedehnt.
             correct: true
             info: Richtig. Zum Beugen zieht der Beuger. Der Strecker gibt nach, sonst bliebe der Arm steif.
-          - text: Beide ziehen gleich stark.
+          - text: Beide Muskeln ziehen gleich stark gegeneinander.
             correct: false
             info: Dann würden sie gegeneinander ziehen und der Arm bliebe steif. Zum Bewegen lässt der Gegenspieler locker.
         explanation: Bei jeder Bewegung zieht ein Muskel, und sein Gegenspieler lässt locker.
@@ -159,7 +159,7 @@ blocks:
           - text: Der Arm streckt sich ganz von allein, dafür braucht man keinen Muskel.
             correct: false
             info: Wenn der Arm hängt, zieht er von allein nach unten. Gegen einen Widerstand, zum Beispiel beim Werfen, muss der Strecker ziehen.
-          - text: Der Beuger ist dafür zu schwach.
+          - text: Der Beuger ist für das Strecken zu schwach.
             correct: false
             info: Es liegt nicht an der Kraft. Ein Muskel kann nie drücken, auch ein starker nicht.
           - text: Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker.

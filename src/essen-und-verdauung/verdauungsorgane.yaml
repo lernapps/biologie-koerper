@@ -68,32 +68,24 @@ blocks:
         licence: gemeinfrei
       - type: table
         caption: Was in jedem Organ geschieht
-        header: [Organ, Was geschieht, Das Teilchen]
+        header: [Organ, Was geschieht]
         rowHeaders: true
         rows:
           - [
               Mund,
-              "Die Zähne zerkleinern das Brot, der Speichel macht es feucht und zerlegt schon etwas Stärke in Zucker.",
-              "ein Bissen",
+              "Die Zähne zerkleinern das Brot. Der Speichel macht es feucht und zerlegt schon etwas Stärke in Zucker.",
             ]
-          - [Speiseröhre, "Muskeln drücken den Bissen nach unten.", "ein Bissen"]
+          - [Speiseröhre, "Muskeln drücken den Bissen nach unten."]
+          - [Magen, "Der Magensaft ist sauer und tötet viele Keime ab. Der Magen knetet den Bissen zu Brei."]
+          - [Dünndarm, "Der Brei wird in kleinste Bausteine zerlegt. Sie gehen durch die Darmwand ins Blut."]
           - [
-              Magen,
-              "Der Magensaft ist sauer und tötet viele Keime ab. Der Magen knetet den Bissen zu Brei.",
-              "ein Brei",
+              Leber,
+              "Sie und die Bauchspeicheldrüse geben Säfte in den Dünndarm, die beim Zerlegen helfen. Die Nahrung geht nicht durch sie hindurch.",
             ]
-          - [
-              Dünndarm,
-              "Der Brei wird in kleinste Bausteine zerlegt. Sie gehen durch die Darmwand ins Blut.",
-              "kleinste Bausteine",
-            ]
-          - [
-              Leber und Bauchspeicheldrüse,
-              "Sie geben Säfte in den Dünndarm, die beim Zerlegen helfen. Die Nahrung geht nicht durch sie hindurch.",
-              "(nicht auf dem Weg)",
-            ]
-          - [Dickdarm, "Dem Rest wird Wasser entzogen.", "ein Rest"]
-          - [Enddarm, "Der Rest, auch die Ballaststoffe, wird ausgeschieden.", "wird ausgeschieden"]
+          - [Dickdarm, "Dem Rest wird Wasser entzogen."]
+          - [Enddarm, "Der Rest, auch die Ballaststoffe, wird ausgeschieden."]
+      - type: text
+        text: Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, dann ein Brei, am Ende sind es kleinste Bausteine.
       - type: definition
         term: Organ
         explanation: Ein Organ ist ein Körperteil mit einer festen Aufgabe, zum Beispiel der Magen. Organe, die zusammenarbeiten, bilden ein Organsystem, hier das Verdauungssystem.
@@ -181,7 +173,7 @@ blocks:
           - text: Im Magen verschwindet das Essen, weil der Körper es sofort braucht.
             correct: false
             info: Essen verschwindet nicht. Es wird Schritt für Schritt zerlegt und geht erst im Dünndarm ins Blut.
-          - text: Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut.
+          - text: Im Magen wird nur geknetet. Erst im Dünndarm gehen Bausteine ins Blut.
             correct: true
             info: Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
           - text: Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter.
@@ -198,7 +190,7 @@ blocks:
           - text: Das Essen würde schneller verdaut, und es ginge trotzdem alles ins Blut.
             correct: false
             info: Schneller heißt nicht besser. Mit weniger Darmwand bleibt weniger Zeit und Platz zum Aufnehmen.
-          - text: Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist.
+          - text: Es gingen weniger Bausteine ins Blut, weil die Darmwand kürzer ist.
             correct: true
             info: Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
         explanation: Die lange Darmwand des Dünndarms gibt viel Platz, damit viele Bausteine ins Blut gehen können.

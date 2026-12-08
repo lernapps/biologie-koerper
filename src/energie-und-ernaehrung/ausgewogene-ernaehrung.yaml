@@ -43,15 +43,15 @@ blocks:
     blocks:
       - type: table
         caption: Die Gruppen der Lebensmittel, angelehnt an den Ernährungskreis der Deutschen Gesellschaft für Ernährung
-        header: [Gruppe, Was sie liefert, Beispiele]
+        header: [Gruppe (Beispiele), Sie liefert]
         rowHeaders: true
         rows:
-          - [Getreide und Kartoffeln, "Kohlenhydrate und Energie", "Brot, Nudeln, Kartoffeln"]
-          - [Gemüse und Obst, "Vitamine, Mineralstoffe, Ballaststoffe", "Salat, Möhren, Äpfel"]
-          - [Milch und Milchprodukte, "Eiweiß und Calcium für Knochen", "Milch, Joghurt, Käse"]
-          - ["Eier, Hülsenfrüchte, Fisch und Fleisch", "Eiweiß für die Muskeln", "Ei, Linsen, Fisch"]
-          - [Fette und Öle, "viel Energie, in kleinen Mengen", "Öl, Butter"]
-          - [Getränke, "Wasser, das der Körper jeden Tag braucht", "Wasser, Tee, verdünnter Saft"]
+          - ["Getreide, Kartoffeln (Brot, Nudeln)", "Energie"]
+          - ["Gemüse, Obst (Salat, Äpfel)", "Vitamine, Ballaststoffe"]
+          - ["Milch, Milchprodukte (Joghurt, Käse)", "Eiweiß, Calcium"]
+          - ["Eier, Hülsenfrüchte, Fisch, Fleisch (Ei, Linsen)", "Eiweiß"]
+          - ["Fette, Öle (Öl, Butter)", "Energie, in kleinen Mengen"]
+          - ["Getränke (Wasser, Tee)", "Flüssigkeit"]
       - type: definition
         term: ausgewogen
         explanation: Eine Mahlzeit ist ausgewogen, wenn sie abwechslungsreich ist und von mehreren Lebensmittelgruppen etwas hat.
@@ -124,15 +124,15 @@ blocks:
         id: nur-nudeln
         text: Auf einem Teller liegen nur Nudeln mit Soße. Ist dieser Teller ausgewogen?
         options:
-          - text: Ja. Nudeln liefern Energie, das reicht.
+          - text: Ja. Nudeln liefern viel Energie, und das reicht für einen Teller.
             correct: false
             info: Energie ist nur ein Teil. Der Körper braucht auch Eiweiß, Vitamine und Mineralstoffe aus anderen Gruppen.
-          - text: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe.
+          - text: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß.
             correct: true
             info: Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
-          - text: Nein, weil Nudeln ein schlechtes Lebensmittel sind und man sie nie essen sollte.
+          - text: Ja, wenn die Portion groß genug ist, ist der Teller ausgewogen.
             correct: false
-            info: Kein Lebensmittel ist für sich allein schlecht. Es fehlt die Mischung mit anderen Gruppen.
+            info: Eine große Portion macht den Teller nicht abwechslungsreicher. Es kommt auf die Gruppen an, nicht auf die Menge.
         explanation: Ausgewogen heißt abwechslungsreich, nicht ein einzelnes Lebensmittel.
       - type: multiple-choice
         id: fakt-oder-wertung

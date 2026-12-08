@@ -27,18 +27,18 @@ blocks:
     blocks:
       - type: table
         caption: Ein Experiment hat vier Schritte und einen Schluss
-        header: [Schritt, Frage, Beispiel von Mia]
+        header: [Schritt, Frage und Beispiel]
         rowHeaders: true
         rows:
-          - [Vermutung, "Was glaubst du, bevor du es prüfst?", "Im Brot ist Stärke."]
-          - [
-              Variable,
-              "Was änderst du von Test zu Test? Alles andere bleibt gleich.",
-              "Das Lebensmittel: Brot oder Butter.",
-            ]
-          - [Kontrolle, "Womit vergleichst du?", "Mit Wasser, in dem keine Stärke ist."]
-          - [Ergebnis, "Was siehst du?", "Das Brot färbt sich blauviolett, das Wasser bleibt gelbbraun."]
-          - [Schluss, "Was heißt das?", "Im Brot ist Stärke."]
+          - [Vermutung, "Was glaubst du? Im Brot ist Stärke."]
+          - [Variable, "Was änderst du? Das Lebensmittel."]
+          - [Kontrolle, "Womit vergleichst du? Mit Wasser."]
+          - [Ergebnis, "Was siehst du? Das Brot wird blauviolett."]
+          - [Schluss, "Was heißt das? Im Brot ist Stärke."]
+      - type: text
+        text: |
+          Die **Variable** ist das, was du von Test zu Test änderst. Alles andere bleibt gleich. Die **Vermutung** ist das,
+          was du glaubst, bevor du es prüfst.
       - type: note
         title: Zum Mitmachen mit der Lehrkraft
         blocks:
@@ -70,9 +70,11 @@ blocks:
         header: [Nährstoff, Nachweis, Ergebnis]
         rowHeaders: true
         rows:
-          - ["Stärke (ein Kohlenhydrat)", "Iodlösung", "blauviolett, sonst gelbbraun"]
-          - [Fett, "Fettfleckprobe", "durchscheinender Fleck"]
-          - ["Traubenzucker (ein Kohlenhydrat)", "Teststreifen", "der Streifen färbt sich"]
+          - ["Stärke", "Iodlösung", "blauviolett"]
+          - ["Fett", "Fettfleck", "heller Fleck"]
+          - ["Zucker", "Teststreifen", "färbt sich"]
+      - type: text
+        text: Stärke und Zucker (Traubenzucker) gehören zu den Kohlenhydraten. Ohne den Nährstoff bleibt Iodlösung gelbbraun, das Papier hat keinen Fleck, und der Streifen bleibt hell.
       - type: text
         text: |
           Der **Teststreifen** für Traubenzucker ist ein kleiner Papierstreifen aus dem Fachhandel. Du hältst ihn kurz in
@@ -166,7 +168,7 @@ blocks:
           - text: Das Wasser verdünnt die Iodlösung, sonst wirkt sie nicht.
             correct: false
             info: Die Kontrolle ist ein eigener Test zum Vergleichen. Sie wird nicht in den anderen Test gegossen.
-          - text: Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann.
+          - text: Damit sie vergleichen kann, wie die Lösung ohne Stärke aussieht.
             correct: true
             info: Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
           - text: Im Brot steckt viel Wasser, das muss mitgetestet werden.
@@ -191,7 +193,7 @@ blocks:
         id: fehlschluss
         text: Selin macht die Fettfleckprobe mit Nudeln. Es bleibt kein Fleck auf dem Papier. Selin sagt, in Nudeln seien keine Nährstoffe. Was ist falsch daran?
         options:
-          - text: Die Probe zeigt nur Fett. Nudeln können trotzdem andere Nährstoffe enthalten, zum Beispiel Stärke.
+          - text: Die Probe zeigt nur Fett. Nudeln können andere Nährstoffe enthalten.
             correct: true
             info: Richtig. Dass kein Fett nachgewiesen wurde, sagt nichts über die anderen Nährstoffe. Nudeln enthalten viel Stärke.
           - text: Die Probe war zu kurz, nach einer Stunde wäre ein Fleck da.
