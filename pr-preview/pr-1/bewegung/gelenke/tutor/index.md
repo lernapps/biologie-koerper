@@ -72,7 +72,7 @@ Der **Gelenkknorpel** ist eine glatte, federnde Schicht auf beiden Knochenenden.
 Flüssigkeit im Spalt, sie wirkt wie Öl. Die **Gelenkkapsel** schließt das Gelenk ein, und **Bänder** verbinden
 Knochen mit Knochen. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen.
 
-Zwei Gelenke kannst du auch in 3D ansehen. Drück auf den Knopf unter dem Bild, dann kannst du die Knochen drehen.
+Zwei Gelenke kannst du auch in 3D ansehen. Drück auf den Knopf im Bild, dann lädt das Modell. Zieh mit dem Finger oder der Maus, um die Knochen zu drehen. Tipp auf das Auge in der Liste, dann verschwindet ein Knochen.
 Das **Schultergelenk** ist ein Kugelgelenk. Der Kopf des Oberarmknochens liegt in einer flachen Pfanne am Schulterblatt.
 
 Bild: Die Knochen der rechten Schulter von vorn. 1 Schlüsselbein, der Knochen oben quer. 2 Schulterblatt, der flache dreieckige Knochen. 3 Oberarmknochen, der lange Knochen, dessen runder Kopf in der Pfanne des Schulterblatts liegt. Bildunterschrift: Das Schultergelenk, ein Kugelgelenk. Im 3D-Modell kannst du die Knochen drehen und einzeln ausblenden. Beschriftungen: 1 Schlüsselbein, 2 Schulterblatt, 3 Oberarmknochen

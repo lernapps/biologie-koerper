@@ -75,7 +75,7 @@ Hinten am Kopf liegt der **Schädel**, und in der Mitte des Rückens spürst du 
 
 ### Die wichtigsten Teile
 
-Bild: Das Skelett eines Menschen von vorn, ein 3D-Modell. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel. Bildunterschrift: Die Teile des Skeletts, von oben nach unten. Du hast alle Knochen doppelt, links und rechts. Der Brustkorb besteht aus den Rippen und dem Brustbein. Die Marker stehen nur an einer Stelle. Im 3D-Modell kannst du das Skelett drehen. Beschriftungen: 1 Schädel, 2 Schlüsselbein, 3 Brustkorb, 4 Oberarmknochen, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen, 8 Schienbein
+Bild: Das Skelett eines Menschen von vorn, ein 3D-Modell. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel. Bildunterschrift: Die Teile des Skeletts, von oben nach unten. Du hast alle Knochen doppelt, links und rechts. Der Brustkorb besteht aus den Rippen und dem Brustbein. Jeder Knochen ist links und rechts da, die Zahl steht nur an einem. Drück auf den Knopf im Bild, dann lädt ein 3D-Modell. Zieh mit dem Finger oder der Maus, um es zu drehen. Tipp auf das Auge in der Liste, dann verschwindet ein Teil. Beschriftungen: 1 Schädel, 2 Schlüsselbein, 3 Brustkorb, 4 Oberarmknochen, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen, 8 Schienbein
 
 Bild: Zeichnung des Skeletts eines Menschen von vorn, ohne Beschriftung. Bildunterschrift: Dasselbe Skelett als Zeichnung.
 
