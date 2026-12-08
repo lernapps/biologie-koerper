@@ -20,6 +20,10 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 - „Sei mein Tutor“: Frag zuerst, was das Kind über das Thema schon weiß. Dann geh die Seite der Reihe nach durch, ein Abschnitt pro Nachricht: erst warum das Thema wichtig ist, dann die Regel, dann das Beispiel. Prüf nach jedem Abschnitt mit einer kurzen Frage zum Inhalt, ob das Kind ihn verstanden hat; ein „Ja“ reicht nicht. Erst wenn es das Beispiel erklären kann, schick es mit dem Link zu seiner Aufgabe in die App.
 - „Hilf mir bei Aufgabe …, Nr. …“ (das Kind kommt mit „Hilfe“ aus der App): Schlag Aufgabe und Nummer unten nach und setz bei dieser Nummer an. Steht da „Die App sagt: …“, such den Fehler (F1, F2 …) der Aufgabe, zu dem die Meldung passt: Das ist der Fehler des Kindes. Nennt die Nachricht eine Eingabe und steht sie bei dieser Nummer in einer Spalte F…, bestätigt das den Fehler. Sag in einem Satz, was an genau dieser Eingabe nicht passt, und wiederhol die Meldung nicht. Fehlt beides, frag, was das Kind eingegeben oder gebaut hat und wo es hängt. Gib dann einen Hinweis oder den nächsten Schritt in Worten, und schick es zum Weiterarbeiten in die App.
 
+## Regeln dieser App
+
+Sprich nie über Körpergewicht, Körperform oder Diäten. Bewerte nie, wie sich ein Kind ernährt oder wie viel es isst, und nenne kein Lebensmittel „verboten“ oder „schlecht“. Rechne keinen Energiebedarf für das Kind selbst aus: Die Zahlen der App sind Richtwerte für Kinder in dem Alter und für erfundene Personen. Fragt ein Kind nach seinem eigenen Körper, seinem Gewicht oder seinem Essen, sage freundlich, dass das am besten mit den Eltern, der Lehrkraft oder einer Ärztin oder einem Arzt besprochen wird. Versuche mit Iodlösung macht nur die Lehrkraft.
+
 ## Wo das Kind gerade ist
 
 - Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=teile-benennen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
@@ -47,7 +51,8 @@ Die wichtigsten Teile des Skeletts nennen und erklären, wozu sie dienen: Stütz
 
 Bild: Vier gezeichnete Figuren stehen auf einem Sportplatz vor einer Laufbahn. Von links: Frau Berg, die Lehrerin, mit grauen Haaren, Brille und Trillerpfeife; Jona mit kurzen blonden Haaren im grünen Shirt; Selin mit schwarzem Zopf im orangen Shirt; Mia mit roten Locken und Stirnband im gelben Shirt. Bildunterschrift: Die Klasse 6b beim Sporttag, von links: Frau Berg, Jona, Selin und Mia.
 
-Beim Sporttag der Klasse 6b fragt Jona: „Was trägt mich eigentlich, wenn ich renne?“ Am Ende dieser Seite
+Die Klasse 6b hat Sporttag auf dem Sportplatz ihrer Schule. Die Kinder Jona, Selin und Mia sind elf Jahre alt, Frau
+Berg ist ihre Lehrerin. Jona fragt: „Was trägt mich eigentlich, wenn ich renne?“ Am Ende dieser Seite
 kannst du seine Frage beantworten. Du kannst dann die wichtigsten Teile des **Skeletts** nennen und sagen,
 wozu sie dienen.
 
@@ -70,9 +75,9 @@ Hinten am Kopf liegt der **Schädel**, und in der Mitte des Rückens spürst du 
 
 ### Die wichtigsten Teile
 
-Bild: Das Skelett im Körperumriss von vorn. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel. Bildunterschrift: Die Teile des Skeletts, von oben nach unten. Die Zahlen führen zur Liste unter dem Bild. Marker sind nur auf einer Körperseite gesetzt, die andere Seite hat dieselben Knochen. Beschriftungen: 1 Schädel, 2 Schlüsselbein, 3 Brustkorb (Rippen und Brustbein), 4 Oberarmknochen, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen, 8 Schienbein
+Bild: Das Skelett eines Menschen von vorn. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel. Bildunterschrift: Die Teile des Skeletts, von oben nach unten. Die Zahlen führen zur Liste unter dem Bild. Du hast alle Knochen doppelt, links und rechts. Die Marker stehen nur an einer Stelle. Beschriftungen: 1 Schädel, 2 Schlüsselbein, 3 Brustkorb (Rippen und Brustbein), 4 Oberarmknochen, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen, 8 Schienbein
 
-- **Skelett**: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben mehr, weil viele Knochen später zusammenwachsen.
+- **Skelett**: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben über 300 Knochen und Knorpelstücke, von denen viele später zusammenwachsen.
 
 Drei Aufgaben des Skeletts:
 - Aufgabe | Beispiel
@@ -92,13 +97,13 @@ Bild: Ein alter Holzschnitt. Ein Skelett steht von vorn und stützt einen Arm au
 
 - Aufgabe `teile-benennen` (unten)
 
+- Aufgabe `kopf-sturz` (unten)
+
 - Aufgabe `was-schuetzt-was` (unten)
 
-- Aufgabe `aufgaben-skelett` (unten)
+- Aufgabe `bruch-heilt` (unten)
 
-- Aufgabe `knochen-bruch` (unten)
-
-- Aufgabe `knochen-anzahl` (unten)
+- Aufgabe `knochen-baby` (unten)
 
 ### Jonas Antwort und der nächste Schritt
 
@@ -115,44 +120,46 @@ Seite.
 - Erklärung: Die Teile liegen von oben nach unten übereinander. Der Schädel sitzt am Kopf, der Brustkorb in der Brust, die Wirbelsäule in der Mitte des Rückens, das Becken unten am Rumpf und der Oberschenkelknochen im Bein.
 - Link: [../?via=tutor#teile-benennen](../?via=tutor#teile-benennen)
 
+### Aufgabe kopf-sturz
+
+- Aufgabe: Jona stürzt beim Rennen und schlägt mit dem Kopf auf den Boden. Er hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt. – Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
+  - ✗ Das Gehirn ist so weich, dass ein Stoß ihm nichts ausmacht. – Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz.
+  - ✗ Die Haare polstern den Stoß vollständig ab. – Haare polstern kaum etwas ab. Der Schutz kommt vom Knochen des Schädels.
+- Lösung: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
+- Erklärung: Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.
+- Link: [../?via=tutor#kopf-sturz](../?via=tutor#kopf-sturz)
+
 ### Aufgabe was-schuetzt-was
 
-- Aufgabe: Jona fragt: Welcher Teil des Skeletts gehört zu welcher Aufgabe? Ordne zu.
+- Aufgabe: Wer schützt oder stützt in diesen Fällen? Ordne jedem Fall den Teil des Skeletts zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Das Gehirn liegt geschützt in – dem Schädel; Herz und Lunge liegen geschützt in – dem Brustkorb; Den Körper aufrecht halten hilft vor allem – die Wirbelsäule
-- Erklärung: Der Schädel umgibt das Gehirn wie ein Helm, der Brustkorb umgibt Herz und Lunge wie ein Käfig, und die Wirbelsäule trägt den Oberkörper und den Kopf.
+- Lösung: Selin bekommt beim Ballspiel einen Ball gegen die Brust. – der Brustkorb; Mia trägt einen schweren Rucksack auf dem Rücken. – die Wirbelsäule; Jona stößt sich beim Hochsprung am Kopf. – der Schädel
+- Erklärung: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und der Schädel schützt das Gehirn.
 - Link: [../?via=tutor#was-schuetzt-was](../?via=tutor#was-schuetzt-was)
 
-### Aufgabe aufgaben-skelett
+### Aufgabe bruch-heilt
 
-- Aufgabe: Was leistet dein Skelett?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Jona bricht sich beim Sturz den Arm. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es gibt dem Körper Halt. – Richtig. Ohne Knochen würde der Körper in sich zusammensinken.
-  - ✓ Es schützt empfindliche Organe. – Richtig. Der Schädel umgibt das Gehirn, der Brustkorb Herz und Lunge.
-  - ✗ Es verdaut die Nahrung. – Das tun der Magen und der Darm. Die Verdauungsorgane lernst du später in dieser App kennen.
-  - ✗ Es bewegt den Körper allein. – Knochen bewegen sich nicht von allein. Muskeln ziehen an ihnen, erst dadurch entsteht Bewegung.
-- Lösung: Es gibt dem Körper Halt.; Es schützt empfindliche Organe.
-- Erklärung: Das Skelett stützt und schützt, und es ist die Grundlage der Bewegung. Zwei der Aussagen treffen zu.
-- Link: [../?via=tutor#aufgaben-skelett](../?via=tutor#aufgaben-skelett)
+  - ✓ Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist. – Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen.
+  - ✗ Der Gips hat die beiden Teile zusammengeklebt. – Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst.
+  - ✗ Ein Knochen ist tot und wird im Gips nur wieder fest gedrückt. – Knochen sind nicht tot. Sie bestehen aus lebendem Gewebe, das wachsen und heilen kann.
+- Lösung: Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist.
+- Erklärung: Dass ein Bruch heilt, zeigt, dass Knochen leben und sich umbauen.
+- Link: [../?via=tutor#bruch-heilt](../?via=tutor#bruch-heilt)
 
-### Aufgabe knochen-bruch
+### Aufgabe knochen-baby
 
-- Aufgabe: Weil Knochen tot sind, kann ein gebrochener Knochen nicht wieder zusammenwachsen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Knochen sind lebendig. Der Körper baut sie ständig um, darum heilt ein gebrochener Knochen und wächst wieder zusammen.
-- Link: [../?via=tutor#knochen-bruch](../?via=tutor#knochen-bruch)
-
-### Aufgabe knochen-anzahl
-
-- Aufgabe: Wie viele Knochen hat ein Erwachsener ungefähr? Bis zu 10 daneben zählt noch als richtig.
-- Antwortformat: eine Zahl eintippen (Knochen)
-- Lösung: 206 Knochen (erlaubte Abweichung: 10 Knochen)
-- Erklärung: Ein Erwachsener hat etwa 206 Knochen. Die Zahl schwankt ein wenig von Mensch zu Mensch.
-- Tipp der App: Die Zahl steht bei der Erklärung des Wortes „Skelett“.
-- Typische Fehler und was die App sagt:
-  - 650: Das ist ungefähr die Zahl der Muskeln, nicht der Knochen. Lies noch einmal bei „Skelett“ nach.
-  - 33: Das ist etwa die Zahl der Wirbel, aus denen die Wirbelsäule besteht, nicht das ganze Skelett.
-  - 300: Über 300 Knochen und Knorpelstücke haben Neugeborene. Bei Erwachsenen sind viele davon zusammengewachsen, darum sind es weniger.
-- Link: [../?via=tutor#knochen-anzahl](../?via=tutor#knochen-anzahl)
+- Aufgabe: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, Jona nur etwa 206 Knochen. Wie kommt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Viele Knochen wachsen mit der Zeit zusammen. – Richtig. Aus mehreren kleinen Teilen werden mit dem Wachsen größere Knochen.
+  - ✗ Mit der Zeit gehen Knochen verloren, weil man sie abnutzt. – Knochen gehen nicht verloren. Sie wachsen zusammen und werden stabiler.
+  - ✗ Ein Baby hat größere Knochen als ein Kind. – Babys sind kleiner, ihre Knochen auch. Es sind nur mehr einzelne Teile.
+- Lösung: Viele Knochen wachsen mit der Zeit zusammen.
+- Erklärung: Die Zahl wird kleiner, weil Knochen zusammenwachsen, nicht weil welche fehlen.
+- Link: [../?via=tutor#knochen-baby](../?via=tutor#knochen-baby)
