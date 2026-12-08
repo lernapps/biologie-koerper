@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gelenke
+description: "Den Bau eines Gelenks beschreiben und Kugelgelenk und Scharniergelenk am eigenen Körper zeigen."
+competencies: [gelenke]
+scope: |
+  Ein Gelenk verbindet zwei Knochen beweglich. Im Gelenk steckt der Gelenkkopf in der Gelenkpfanne. Beide Knochenenden
+  sind von glattem Gelenkknorpel überzogen, dazwischen liegt ein Spalt mit Gelenkschmiere, die wie Öl wirkt. Die
+  Gelenkkapsel umschließt alles und hält das Gelenk zusammen. Im Gelenk reiben darum die Knochen nicht direkt
+  aufeinander. Es gibt verschiedene Gelenkarten. Ein Kugelgelenk (Schulter, Hüfte) kann in alle Richtungen bewegt und
+  gedreht werden. Ein Scharniergelenk (Ellbogen, Knie, Finger) bewegt sich nur in einer Ebene wie eine Tür: beugen und
+  strecken. Die Muskeln, die ein Gelenk bewegen, kommen auf der nächsten Seite.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jona dreht beim Aufwärmen den Arm im Kreis und beugt dann das Knie. Beides geht, aber nicht gleich: Der Arm
+          kreist, das Knie klappt nur auf und zu. Nach dieser Seite kannst du den Bau eines **Gelenks** beschreiben und
+          zeigen, wo an deinem Körper ein Kugelgelenk und wo ein Scharniergelenk sitzt.
+  - type: section
+    id: einstieg
+    title: Erst ausprobieren, dann vergleichen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Kreise mit einem Arm in der Schulter, vor, zur Seite und nach hinten. Beuge dann den Ellbogen und das Knie.
+              Schaffst du auch im Knie einen Kreis? Spüre, wo es sich nur in eine Richtung bewegen lässt.
+      - type: figure
+        image: images/gelenk-kugel.svg
+        alt: Eine Kugel sitzt in einer Pfanne. Vier Pfeile zeigen, dass sie sich in viele Richtungen bewegen und um sich selbst drehen lässt.
+        caption: Ein Kugelgelenk kann sich in viele Richtungen bewegen und drehen, so wie deine Schulter.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: figure
+        image: images/gelenk-scharnier.svg
+        alt: Zwei Knochenstücke sind an einem Bolzen verbunden. Ein gebogener Doppelpfeil zeigt, dass sie sich nur auf und zu bewegen lassen.
+        caption: Ein Scharniergelenk klappt nur auf und zu wie eine Tür. So bewegen sich Ellbogen, Knie und Finger.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: erklaerung
+    title: Wie ein Gelenk gebaut ist
+    blocks:
+      - type: labelled-figure
+        image: images/gelenk-bau.svg
+        alt: "Schnitt durch ein Kugelgelenk. 1 Gelenkkopf, ein runder Knochenkopf links. 2 Gelenkpfanne, der Knochen rechts mit der Mulde. 3 Gelenkknorpel, die blaue Schicht auf beiden Knochen. 4 Gelenkschmiere, der gelbe Spalt dazwischen. 5 Gelenkkapsel, die braune Hülle um das ganze Gelenk."
+        caption: "Ein Gelenk im Schnitt: Der Kopf liegt in der Pfanne, dazwischen liegen Knorpel und Schmiere, außen die Kapsel."
+        legend: true
+        labels:
+          - { marker: "1", x: 41.7, y: 43, text: Gelenkkopf }
+          - { marker: "2", x: 78.3, y: 50, text: Gelenkpfanne }
+          - { marker: "3", x: 54.5, y: 53.8, text: Gelenkknorpel }
+          - { marker: "4", x: 60, y: 43, text: Gelenkschmiere }
+          - { marker: "5", x: 43.7, y: 14.4, text: Gelenkkapsel }
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Gelenk
+        explanation: Ein Gelenk verbindet zwei Knochen so, dass sie sich bewegen lassen.
+      - type: table
+        caption: Die zwei Gelenkarten dieser Seite
+        header: [Gelenkart, Beispiele, Bewegung]
+        rowHeaders: true
+        rows:
+          - [Kugelgelenk, "Schulter, Hüfte", "in alle Richtungen und drehen"]
+          - [Scharniergelenk, "Ellbogen, Knie, Finger", "nur auf und zu: beugen und strecken"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Im Gelenk reiben die Knochen nicht aufeinander. Knorpel und Schmiere liegen dazwischen, wie eine glatte Schicht mit Öl.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: gelenkteile-benennen
+        text: Ordne jedem Teil des Gelenks im Bild seinen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/gelenk-bau.svg
+            alt: "Schnitt durch ein Kugelgelenk. 1 Gelenkkopf, 2 Gelenkpfanne, 3 Gelenkknorpel, 4 Gelenkschmiere, 5 Gelenkkapsel."
+            caption: Ein Gelenk im Schnitt mit fünf nummerierten Teilen. Die Nummern sind dieselben wie oben.
+            legend: false
+            labels:
+              - { marker: "1", x: 41.7, y: 43, text: Gelenkkopf }
+              - { marker: "2", x: 78.3, y: 50, text: Gelenkpfanne }
+              - { marker: "3", x: 54.5, y: 53.8, text: Gelenkknorpel }
+              - { marker: "4", x: 60, y: 43, text: Gelenkschmiere }
+              - { marker: "5", x: 43.7, y: 14.4, text: Gelenkkapsel }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        explanation: Der Gelenkkopf steckt in der Gelenkpfanne. Beide sind von Gelenkknorpel überzogen. Dazwischen liegt die Gelenkschmiere, und die Gelenkkapsel hält alles zusammen.
+      - type: matching
+        id: gelenkteile-aufgaben
+        text: Was macht jeder Teil im Gelenk?
+        pairs:
+          - left: Gelenkknorpel
+            right: bildet eine glatte, federnde Schicht auf dem Knochen
+          - left: Gelenkschmiere
+            right: macht die Flächen glitschig, damit sie leicht gleiten
+          - left: Gelenkkapsel
+            right: umschließt das Gelenk und hält es zusammen
+          - left: Gelenkpfanne
+            right: nimmt den Gelenkkopf des anderen Knochens auf
+        explanation: Knorpel und Schmiere sorgen für wenig Reibung, die Kapsel hält das Gelenk zusammen, und die Pfanne gibt dem Kopf Halt.
+      - type: single-choice
+        id: knie-gelenk
+        text: Jona beugt das Knie, kann es aber nicht im Kreis drehen. Was für ein Gelenk ist das Knie?
+        options:
+          - text: ein Scharniergelenk
+            correct: true
+            info: Richtig. Das Knie klappt nur auf und zu wie eine Tür, es lässt sich beugen und strecken.
+          - text: ein Kugelgelenk
+            correct: false
+            info: Ein Kugelgelenk kann in alle Richtungen bewegt und gedreht werden, wie die Schulter. Das kann das Knie nicht.
+          - text: gar kein Gelenk, nur ein Knochen
+            correct: false
+            info: Im Knie treffen zwei Knochen zusammen, der Oberschenkelknochen und das Schienbein. Dort sitzt ein Gelenk.
+        explanation: Ein Gelenk, das sich nur in eine Ebene bewegt, ist ein Scharniergelenk.
+      - type: multiple-choice
+        id: schulter-bewegungen
+        text: Die Schulter ist ein Kugelgelenk. Welche Bewegungen kann sie?
+        options:
+          - text: den Arm im Kreis drehen
+            correct: true
+            info: Richtig. Der runde Gelenkkopf dreht sich in der Pfanne in alle Richtungen.
+          - text: den Arm zur Seite heben
+            correct: true
+            info: Richtig. Ein Kugelgelenk kann auch zur Seite schwingen.
+          - text: sich nur auf und zu klappen lassen
+            correct: false
+            info: Das kann ein Scharniergelenk, wie der Ellbogen. Die Schulter kann viel mehr.
+          - text: sich gar nicht bewegen
+            correct: false
+            info: Die Schulter ist sogar eines der beweglichsten Gelenke des Körpers.
+        explanation: Ein Kugelgelenk bewegt sich in alle Richtungen und lässt sich drehen.
+      - type: true-false
+        id: knochen-reiben
+        text: Im Gelenk reiben die Knochen direkt aufeinander.
+        answer: false
+        explanation: Zwischen den Knochen liegen glatter Gelenkknorpel und Gelenkschmiere. Darum können die Knochen leicht gleiten.
+  - type: section
+    id: ausblick
+    title: Jonas Gelenke und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Jonas Arm kreist im Kugelgelenk der Schulter, sein Knie klappt im Scharniergelenk auf und zu. Aber was bewegt die
+          Knochen im Gelenk? Ein Gelenk kann sich nicht von selbst drehen. Dafür sind Muskeln da, die auf der nächsten Seite
+          drankommen.

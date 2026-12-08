@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nährstoffe
+description: "Kohlenhydrate, Fette, Eiweiße, Vitamine, Mineralstoffe und Ballaststoffe unterscheiden und ihre Aufgaben im Körper nennen."
+competencies: [naehrstoffe]
+scope: |
+  Im Essen stecken Nährstoffe. Die Hauptnährstoffe sind Kohlenhydrate, Fette und Eiweiße. Kohlenhydrate (zum Beispiel
+  in Brot, Nudeln, Kartoffeln) liefern schnell Energie, Fette (Butter, Öl) speichern viel Energie, Eiweiße (Ei, Milch,
+  Fleisch, Hülsenfrüchte) sind Baustoffe, zum Beispiel für Muskeln. Vitamine und Mineralstoffe liefern keine Energie.
+  Vitamine schützen und regeln, Mineralstoffe sind Baustoffe, zum Beispiel Calcium für Knochen und Zähne.
+  Ballaststoffe sind schwer verdaulich und halten die Verdauung in Gang. Auch Wasser gehört zum Essen und Trinken. Je
+  Gramm liefern Kohlenhydrate und Eiweiße etwa 17 Kilojoule, Fette etwa 37 Kilojoule. Eine typische Fehlvorstellung ist,
+  dass Vitamine Energie liefern. Das Nährstoff-Teilchen, eine kleine Figur aus Jonas Pausenbrot, begleitet die Seiten
+  dieses Kapitels.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: figure
+        image: images/klasse-6b-pausenbrot.svg
+        alt: "Auf dem Schulhof vor einer Bank: Jona im grünen Shirt hält ein Pausenbrot, aus dem ein kleines goldbraunes Teilchen mit Gesicht schaut. Daneben Selin im orangen und Mia im gelben Shirt."
+        caption: Jona hat sein Pausenbrot ausgepackt. Aus dem Brot schaut das Nährstoff-Teilchen, das uns in diesem Kapitel begleitet.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Selin schaut auf Jonas Brot: „Was steckt da eigentlich drin?“ Nach dieser Seite kannst du die sechs Gruppen von
+          **Nährstoffen** auseinanderhalten und sagen, was sie im Körper tun.
+  - type: section
+    id: einstieg
+    title: Erst nachschauen, dann sortieren
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Suche eine Verpackung von etwas, das du isst. Auf vielen steht eine Tabelle mit „Kohlenhydrate“, „Fett“ und
+              „Eiweiß“. Welche Zahl ist bei deinem Essen am größten?
+  - type: section
+    id: erklaerung
+    title: Sechs Gruppen von Nährstoffen
+    blocks:
+      - type: text
+        text: |
+          Essen besteht aus **Nährstoffen**. Dein Körper braucht sie zum Wachsen, für Kraft und damit alles im Körper
+          funktioniert. Es gibt drei große Gruppen und drei kleine, die der Körper nur in kleinen Mengen braucht.
+      - type: table
+        caption: Die Nährstoffe und was sie tun
+        header: [Nährstoff, Aufgabe, Beispiele]
+        rowHeaders: true
+        rows:
+          - [Kohlenhydrate, "liefern schnell Energie", "Brot, Nudeln, Kartoffeln, Reis"]
+          - [Fette, "speichern viel Energie", "Butter, Öl, Nüsse"]
+          - [Eiweiße, "sind Baustoffe, zum Beispiel für Muskeln", "Ei, Milch, Hülsenfrüchte"]
+          - [Vitamine, "schützen und regeln, liefern keine Energie", "Paprika, Obst, Gemüse"]
+          - [Mineralstoffe, "sind Baustoffe, zum Beispiel für Knochen und Zähne", "Milch, Käse, Gemüse"]
+          - [Ballaststoffe, "sind schwer verdaulich und halten die Verdauung in Gang", "Vollkornbrot, Haferflocken"]
+      - type: definition
+        term: Nährstoffe
+        explanation: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Vitamine und Mineralstoffe liefern keine Energie. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen. Auch Wasser gehört zu dem, was du brauchst.
+      - type: table
+        caption: Wie viel Energie ein Gramm liefert
+        header: [Nährstoff, Energie je Gramm]
+        rowHeaders: true
+        rows:
+          - [Kohlenhydrate, "etwa 17 Kilojoule (kJ)"]
+          - [Eiweiße, "etwa 17 Kilojoule (kJ)"]
+          - [Fette, "etwa 37 Kilojoule (kJ)"]
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: aufgaben-zuordnen
+        text: Welcher Nährstoff gehört zu welcher Aufgabe?
+        pairs:
+          - left: liefert schnell Energie
+            right: Kohlenhydrate
+          - left: speichert viel Energie
+            right: Fette
+          - left: baut zum Beispiel Muskeln auf
+            right: Eiweiße
+          - left: schützt und regelt, ohne Energie zu liefern
+            right: Vitamine
+          - left: macht zum Beispiel Knochen und Zähne fest
+            right: Mineralstoffe
+          - left: hält die Verdauung in Gang
+            right: Ballaststoffe
+        explanation: Kohlenhydrate, Fette und Eiweiße liefern Energie oder Baustoffe. Vitamine und Mineralstoffe braucht der Körper nur in kleinen Mengen, und Ballaststoffe helfen dem Darm.
+      - type: multiple-choice
+        id: kohlenhydrate-lebensmittel
+        text: Welche Lebensmittel enthalten besonders viele Kohlenhydrate?
+        options:
+          - text: Nudeln
+            correct: true
+            info: Richtig. Nudeln bestehen zum großen Teil aus Stärke, einem Kohlenhydrat.
+          - text: Kartoffeln
+            correct: true
+            info: Richtig. Auch Kartoffeln enthalten viel Stärke.
+          - text: Olivenöl
+            correct: false
+            info: Öl besteht fast nur aus Fett. Es liefert viel Energie, aber kaum Kohlenhydrate.
+          - text: Butter
+            correct: false
+            info: Butter besteht zum großen Teil aus Fett, nicht aus Kohlenhydraten.
+        explanation: Brot, Nudeln, Kartoffeln und Reis sind reich an Kohlenhydraten. Öl und Butter sind reich an Fett.
+      - type: true-false
+        id: vitamine-energie
+        text: Vitamine liefern dem Körper Energie.
+        answer: false
+        explanation: Vitamine liefern keine Energie. Sie schützen und regeln den Körper. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen.
+      - type: number
+        id: fett-energie
+        text: Wie viel Energie liefert 1 g Fett ungefähr? Bis zu 3 kJ daneben zählt noch als richtig.
+        answer: 37
+        tolerance: 3
+        unit: kJ
+        mistakes:
+          - answer: 17
+            message: Das ist der Wert für ein Gramm Kohlenhydrate oder Eiweiß. Fett liefert mehr als doppelt so viel Energie.
+        hint: Die Tabelle „Wie viel Energie ein Gramm liefert“ hilft dir.
+        explanation: Fett liefert je Gramm etwa 37 Kilojoule, mehr als doppelt so viel wie Kohlenhydrate oder Eiweiße.
+      - type: single-choice
+        id: ballaststoffe
+        text: Selin sagt, Ballaststoffe seien unnütz, weil der Körper sie kaum verwerten kann. Was stimmt?
+        options:
+          - text: Sie sind wichtig, weil sie die Verdauung in Gang halten.
+            correct: true
+            info: Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung.
+          - text: Sie sind gefährlich und man sollte sie meiden.
+            correct: false
+            info: Ballaststoffe sind nicht gefährlich. Vollkornbrot und Haferflocken enthalten viele davon.
+          - text: Sie liefern von allen Nährstoffen die meiste Energie.
+            correct: false
+            info: Die meiste Energie liefern Fette. Ballaststoffe kann der Körper kaum verwerten.
+        explanation: "Dass der Körper Ballaststoffe kaum verwertet, ist gerade ihre Aufgabe: Sie halten die Verdauung in Gang."
+  - type: section
+    id: ausblick
+    title: Jonas Brot und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          In Jonas Brot stecken vor allem Kohlenhydrate, dazu etwas Eiweiß, Fett und Ballaststoffe. Aber wie kannst du das
+          beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit Nachweisen.

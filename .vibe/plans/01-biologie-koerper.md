@@ -32,6 +32,7 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - Archetyp `explainer`: Seiten erklären mit Bildern, dazwischen Übungen; `quiz` hätte keine Erklärung, `interactive` ist für ein eigenes Spielmodell. Interaktive Teile (Arm-Modell, Nachweise, Reise des Nährstoff-Teilchens) sind Vue-Komponenten im Explainer. (Vorgabe des Issues #410.)
 - Strang `biologie/mensch`, nur Welle 1 (Stufe 5-6), Branch `work`. Nie Push auf `main`.
 - Nur Deutsch, keine Sprachausgabe (Regeln 2).
+- Zeichnungen: Vorhandenes vor Neuem (Nachtrag 3 der Regeln). Skelett: `Human skeleton front en.svg` (LadyofHats, gemeinfrei, Beschriftung entfernt) statt eigener Zeichnung. Verdauung: `Digestive system without labels.svg` (Mariana Ruiz, gemeinfrei). Eigen gezeichnet (Fable) bleibt: Körperumriss mit Ebenen als Übersicht „wo liegt was“ (von Menschen freigegeben; geprüft: keine freie Silhouette mit Ebenen gefunden, Servier „body outline“ 0 Treffer), Kugel- und Scharnier-Modell (Bewegungspfeile gibt es nicht), Figuren der Klasse 6b, Arm-Modell. Gelenk-Bau (Schnitt): `Joint ca.svg` (CC BY-SA 3.0, Jmarchn, Text änderbar) wird geholt und umbeschriftet; bis dahin die Fable-Zeichnung `gelenk-bau.svg`. Muskeln: keine freie Antagonisten-Zeichnung gefunden (Gray, Anatomography, OpenStax geprüft), darum ArmModell als eigene Komponente.
 - `scope` ja: die App hat eine `open-task` (Pausenkiosk), das Tutor-Urteil braucht den Umfang; `scope` steht dann in `src/app.yaml` und auf jeder Seite.
 
 ## Notes

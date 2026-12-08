@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was im Essen steckt und wohin es geht
+summary: |
+  Jona packt sein Pausenbrot aus. Was steckt darin, wie kannst du es nachweisen, und was passiert damit, wenn er es
+  isst? In diesem Kapitel lernst du die Nährstoffe kennen, testest Lebensmittel und begleitest ein kleines
+  Nährstoff-Teilchen auf seinem Weg durch den Körper.
+pages: [naehrstoffe]
