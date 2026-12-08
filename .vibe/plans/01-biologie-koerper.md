@@ -35,7 +35,30 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+**Strang:** `biologie/mensch`, Stufe 5-6 (Welle 1). Alle 8 Bausteine; die Karte nennt keine Voraussetzung außerhalb des Explainers, darum keine Sammel-Wiederholung nötig (ungeprüft: Schritt der Karte `place.step` 1-3 gelesen).
+
+**Kapitel und Kompetenzen (ids der Karte):**
+1. Knochen, Gelenke und Muskeln: `skelett` (Schritt 1) → `gelenke` (2) → `gegenspielerprinzip` (3)
+2. Was im Essen steckt: `naehrstoffe` (1) → `naehrstoffnachweise` (2), `verdauungsorgane` (2)
+3. Energie und Ernährung: `energiebedarf` (2) → `ausgewogene-ernaehrung` (3)
+
+**Wie Lernende dorthin kommen / Fehlvorstellung, die die Rückmeldung fängt:**
+- skelett: am eigenen Körper ertasten, am Umriss zuordnen; „Knochen sind tot und starr / nur zum Stützen“ (auch Schutz, Bewegung, Blutbildung).
+- gelenke: Alltagsvergleich Scharnier/Kugel, Bewegungen ausprobieren; „Gelenke sind Knochenverbindungen ohne Spalt“, Knie = Kugelgelenk.
+- gegenspielerprinzip: Arm-Modell (Beuger/Strecker) bedienen; „Muskeln können auch drücken/strecken sich aktiv“.
+- naehrstoffe: Lebensmittel nach Nährstoffen sortieren; „Vitamine liefern Energie“, „Ballaststoffe sind nutzlos“.
+- naehrstoffnachweise: virtuelle Nachweise planen mit Vermutung, Variable, Kontrolle, Ergebnis; „Iod färbt alles blau“, fehlende Kontrolle (Wasser).
+- verdauungsorgane: Reise des Nährstoff-Teilchens, Organe in Reihenfolge; „Nahrung verschwindet im Magen“, „Nährstoffe werden im Magen aufgenommen“, „Dünndarm ist kürzer als Dickdarm“.
+- energiebedarf: Vergleichen von Tagesbedarf (Ruhe, Sport, Wachstum); „Wer nichts tut, braucht keine Energie“.
+- ausgewogene-ernaehrung: Tagesteller zusammenstellen, Fall Pausenkiosk mit eigenem Urteil (Fakt oder Wertung, dafür/dagegen).
+
+**Wie Lernende üben (Muster Biologie):** `labelled-figure` + `matching` (Teil ↔ Aufgabe), `ordering` (Weg der Nahrung; „ordering+“ nach dem Ausbau), `multiple-choice` (Sortieren), `true-false` mit Grund, `number` (Energie), `generated` (Energiebilanz), Komponenten mit Funktionsmodell. Seiten, die vom Ausbau von `ordering` profitieren, bekommen im Plan „ordering+“.
+
+**Umfang:** Drin: Bewegungsapparat, Nährstoffe, Verdauungsweg, Energiebedarf, Ernährungsempfehlung. Draußen: Atmung, Blut, Kreislauf (#411), Enzyme und Zellatmung (#405), Sinne/Nerven/Hormone (#412). Einheiten: kJ und kcal beide (1 kcal = 4,184 kJ), Dezimalkomma. Nur Deutsch.
+
+**Quellen (geöffnet, Details und Links in `.vibe/research/fakten.md`):** Klexikon (Skelett, Gelenk, Muskel, Verdauung), Barmer, gesundheit.gv.at, apotheken.de, DGE (FAQ Energie, Richtwerte, Ernährungskreis, Regeln), FKE optimiX (Ernährungs Umschau 3/2008 und 9/2025), Schweizer Nährwertdatenbank V 7.1, WHO 2015 (freie Zucker), KMK-Bildungsstandards Biologie 2024 (MSA, Klasse 10), NRW-Kernlehrplan Realschule Biologie 2011 (Kernbegriffe 5/6). Bilder: `.vibe/research/bilderliste.md`.
+
+**Ungeprüft / Lücken:** Zahlen zu Schädel, Brustkorb, Rippen, Becken; Energie einzelner Aktivitäten; Fettfleckprobe und Glucose-Test (keine Schulanleitung gefunden); Eiweißnachweis (nicht im Lehrplan 5/6, ausgelassen); Sicherheit Iodlösung (nur Suchtreffer: Schutzbrille, Handschuhe, Haut mit Wasser abspülen, Lehrkraft); Länderlehrpläne außer NRW; Fehlvorstellungen sind Lehrererfahrung (nur sekundär belegt); Bundeslebensmittelschlüssel/USDA nicht geöffnet.
 
 ## Explore
 
@@ -68,13 +91,13 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
