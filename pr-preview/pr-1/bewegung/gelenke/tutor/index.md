@@ -72,6 +72,17 @@ Der **Gelenkknorpel** ist eine glatte, federnde Schicht auf beiden Knochenenden.
 Flüssigkeit im Spalt, sie wirkt wie Öl. Die **Gelenkkapsel** schließt das Gelenk ein, und **Bänder** verbinden
 Knochen mit Knochen. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen.
 
+Zwei Gelenke kannst du auch in 3D ansehen. Drück auf den Knopf unter dem Bild, dann kannst du die Knochen drehen.
+Das **Schultergelenk** ist ein Kugelgelenk. Der Kopf des Oberarmknochens liegt in einer flachen Pfanne am Schulterblatt.
+
+Bild: Die Knochen der rechten Schulter von vorn. 1 Schlüsselbein, der Knochen oben quer. 2 Schulterblatt, der flache dreieckige Knochen. 3 Oberarmknochen, der lange Knochen, dessen runder Kopf in der Pfanne des Schulterblatts liegt. Bildunterschrift: Das Schultergelenk, ein Kugelgelenk. Im 3D-Modell kannst du die Knochen drehen und einzeln ausblenden. Beschriftungen: 1 Schlüsselbein, 2 Schulterblatt, 3 Oberarmknochen
+
+Das **Ellbogengelenk** ist ein Scharniergelenk. Das untere Ende des Oberarmknochens bildet mit der Elle ein
+Scharnier. Darum kannst du den Ellbogen nur beugen und strecken. Die Speiche liegt neben der Elle und kann sich um
+sie drehen. Darum kannst du die Handfläche nach oben und nach unten drehen.
+
+Bild: Die Knochen des rechten Ellbogens von vorn. 1 Oberarmknochen, der dicke Knochen oben. 2 Elle, der Unterarmknochen rechts. 3 Speiche, der Unterarmknochen links. Bildunterschrift: Das Ellbogengelenk, ein Scharniergelenk. Die Knochen sind oben und unten gekürzt. Beschriftungen: 1 Oberarmknochen, 2 Elle, 3 Speiche
+
 - **Gelenk**: Ein Gelenk verbindet zwei Knochen so, dass sie sich bewegen lassen.
 
 - **Kugelgelenk**: Ein Kugelgelenk hat einen runden Gelenkkopf in einer Pfanne. Es lässt sich in alle Richtungen bewegen und drehen, zum Beispiel die Schulter.
@@ -123,7 +134,7 @@ drankommen.
 
 ### Aufgabe schulter-ellbogen
 
-- Aufgabe: Jona kann den Arm in der Schulter in jede Richtung bewegen, im Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
+- Aufgabe: Jona kann den Arm in der Schulter in jede Richtung bewegen, den Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im Ellbogen fehlt die Gelenkschmiere. – Jedes bewegliche Gelenk hat Gelenkschmiere. Sie sagt nichts darüber, in welche Richtungen sich das Gelenk bewegt.
