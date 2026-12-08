@@ -122,6 +122,8 @@ Im Gelenk reiben die Knochen nicht aufeinander. Knorpel und Schmiere liegen dazw
 
 - Aufgabe `gelenkteile-aufgaben` (unten)
 
+- Aufgabe `band-sehne` (unten)
+
 - Aufgabe `schulter-ellbogen` (unten)
 
 - Aufgabe `lampe-gelenk` (unten)
@@ -152,6 +154,14 @@ drankommen.
 - Erklärung: Knorpel und Schmiere sorgen für wenig Reibung, die Kapsel hält das Gelenk zusammen, und die Pfanne gibt dem Kopf Halt.
 - Link: [../?via=tutor#gelenkteile-aufgaben](../?via=tutor#gelenkteile-aufgaben)
 
+### Aufgabe band-sehne
+
+- Aufgabe: Was verbindet was? Ordne zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Band – verbindet einen Knochen mit einem Knochen; Sehne – verbindet einen Muskel mit einem Knochen; Gelenkkapsel – umschließt das Gelenk und hält die Schmiere darin
+- Erklärung: Ein Band hält Knochen zusammen, eine Sehne überträgt den Zug des Muskels, und die Kapsel schließt das Gelenk ein.
+- Link: [../?via=tutor#band-sehne](../?via=tutor#band-sehne)
+
 ### Aufgabe schulter-ellbogen
 
 - Aufgabe: Jona kann den Arm in der Schulter in jede Richtung bewegen, den Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
@@ -166,14 +176,14 @@ drankommen.
 
 ### Aufgabe lampe-gelenk
 
-- Aufgabe: Eine Schreibtischlampe lässt sich mit einem Gelenk aus Kugel und Pfanne in alle Richtungen drehen. Welches Gelenk im Körper ist ähnlich gebaut?
+- Aufgabe: Ein Kamerastativ lässt sich mit einem Gelenk in alle Richtungen schwenken und drehen. Welches Gelenk im Körper kann das auch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ das Kniegelenk, weil es sich beugen lässt – Das Knie ist ein Scharniergelenk. Es klappt nur auf und zu und kann nicht kreisen.
-  - ✓ das Hüftgelenk, weil auch dort eine Kugel in einer Pfanne liegt – Richtig. Ein Kugelgelenk lässt sich wie die Lampe in alle Richtungen bewegen.
+  - ✓ das Hüftgelenk, denn dort kann sich das Bein in alle Richtungen bewegen – Richtig. Die Hüfte ist ein Kugelgelenk. Ein runder Kopf in einer Pfanne lässt Bewegung in alle Richtungen zu.
   - ✗ das Gelenk in der Mitte des Fingers, weil es sich bewegt – Die Gelenke zwischen den Fingergliedern sind Scharniergelenke. Sie klappen nur auf und zu.
-- Lösung: das Hüftgelenk, weil auch dort eine Kugel in einer Pfanne liegt
-- Erklärung: Wer einen Kugelkopf in einer Pfanne sieht, kann auf Beweglichkeit in alle Richtungen schließen.
+- Lösung: das Hüftgelenk, denn dort kann sich das Bein in alle Richtungen bewegen
+- Erklärung: Wer ein Gelenk sieht, das in alle Richtungen beweglich ist, kann auf einen runden Kopf in einer Pfanne schließen.
 - Link: [../?via=tutor#lampe-gelenk](../?via=tutor#lampe-gelenk)
 
 ### Aufgabe scharniergelenke

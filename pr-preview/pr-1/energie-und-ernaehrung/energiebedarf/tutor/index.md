@@ -62,7 +62,7 @@ Zwei Tage von Selin:
 **Merke: Zum Mitmachen, in der Klasse oder zu Hause**
 
 Fühle nach einem Lauf mit dem Handrücken an deiner Wange oder Stirn. Spürst du, dass dir warm ist? Dein
-Körper erzeugt Wärme, wenn die Muskeln arbeiten. Diese Wärme ist ein Teil der Energie.
+Körper erzeugt Wärme, wenn die Muskeln arbeiten. Ein Teil der Energie wird dabei zu Wärme.
 
 ### Drei Dinge, für die der Körper Energie braucht
 
@@ -123,14 +123,14 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 
 ### Aufgabe zittern-kalt
 
-- Aufgabe: Mia friert nach dem Schwimmen und fängt an zu zittern. Wie hilft ihr das Zittern?
+- Aufgabe: Jona hüpft an der kalten Bushaltestelle auf der Stelle. Nach einer Minute ist ihm wärmer. Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim Zittern arbeiten die Muskeln. Das erzeugt Wärme, die den Körper wärmt. – Richtig. Arbeitende Muskeln brauchen Energie und geben Wärme ab.
-  - ✗ Zittern verbrennt Kälte, sodass es draußen wärmer wird. – Zittern macht es nicht draußen wärmer. Es erzeugt Wärme im Körper.
-  - ✗ Beim Zittern ruhen sich die Muskeln aus und sparen Energie. – Beim Zittern arbeiten die Muskeln sogar. Sie brauchen dabei Energie.
-- Lösung: Beim Zittern arbeiten die Muskeln. Das erzeugt Wärme, die den Körper wärmt.
-- Erklärung: Muskeln erzeugen beim Arbeiten Wärme. Das nutzt der Körper, wenn ihm kalt ist.
+  - ✗ Beim Hüpfen sparen die Muskeln Energie, und dann wird es ihm warm. – Beim Hüpfen arbeiten die Muskeln sogar mehr. Sie brauchen dabei viel Energie.
+  - ✗ Die kalte Luft kann beim Bewegen nicht so gut an ihn heran. – Die Luft bleibt kalt. Die Wärme entsteht im Körper.
+  - ✓ Die arbeitenden Muskeln erzeugen Wärme, und die wärmt den Körper. – Richtig. Muskeln brauchen beim Arbeiten Energie und geben dabei Wärme ab.
+- Lösung: Die arbeitenden Muskeln erzeugen Wärme, und die wärmt den Körper.
+- Erklärung: Muskeln erzeugen beim Arbeiten Wärme. Darum wärmt Bewegung, auch das Zittern bei Kälte.
 - Link: [../?via=tutor#zittern-kalt](../?via=tutor#zittern-kalt)
 
 ### Aufgabe schlaf-energie

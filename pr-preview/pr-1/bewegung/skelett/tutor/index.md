@@ -86,7 +86,7 @@ Gerüst aus feinen Stäbchen mit vielen kleinen Hohlräumen, und in der Mitte vi
 Knochenmark. Das hat einen Grund: Die harte Hülle macht den Knochen stabil, und die Hohlräume machen ihn leicht.
 Wäre er innen ganz voll, wäre dein Skelett so schwer, dass Rennen und Springen viel mühsamer wären. Ähnlich ist ein
 Fahrradrahmen aus Rohren gebaut: stabil und doch leicht. Der Vergleich passt nur zum Teil: Ein Knochen ist lebendig
-und wächst, ein Rohr nicht. Im Knochenmark entsteht außerdem Blut.
+und wächst, ein Rohr nicht. Hart wird der Knochen durch Calcium, einen Mineralstoff aus dem Essen (mehr dazu auf der Seite Nährstoffe). Im Knochenmark entsteht außerdem Blut.
 
 **Warum die Teile so gebaut sind.** Jeder Teil des Skeletts hat die Form, die zu seiner Aufgabe passt:
 
@@ -100,11 +100,15 @@ und wächst, ein Rohr nicht. Im Knochenmark entsteht außerdem Blut.
   Rippen sind vorn mit biegsamem Knorpel am Brustbein befestigt. Darum schützt der Brustkorb und gibt beim
   Einatmen doch nach: Er weitet sich, und die Lunge hat Platz. Eine feste Platte würde schützen, aber das Atmen
   verhindern.
-- Das **Becken** ist eine breite Schale aus Knochen. Sie trägt den Oberkörper, und die Beine sitzen fest daran.
+- Das **Becken** ist eine breite Schale aus Knochen. Sie trägt den Oberkörper, und die Beine sind in den Hüftgelenken daran befestigt.
   Darum kann der Oberkörper auf den Beinen ruhen. In der Schale liegen und sind geschützt Organe des Bauchraums.
 - Die **Beinknochen** sind lang und besonders dick, denn sie tragen das ganze Körpergewicht. Der
   Oberschenkelknochen ist der längste und stärkste Knochen im Körper. Je mehr ein Knochen tragen muss, desto
   dicker und stärker ist er gebaut. Darum sind die Knochen der Arme und Finger dünner.
+- Das **Schlüsselbein** ist ein schlanker Knochen wie eine Strebe zwischen Brustbein und Schulter. Es hält die Schulter
+  im Abstand zum Brustkorb. Darum kann der Arm frei schwingen. Das **Schienbein** ist der dicke Knochen vorn im
+  Unterschenkel und trägt dort das Gewicht. Der **Oberarmknochen** ist ein langer Röhrenknochen und der Hebel
+  für Bewegungen des Arms.
 
 Drei Aufgaben des Skeletts:
 - Aufgabe | Beispiel
@@ -123,6 +127,8 @@ Knochen sind lebendig. Sie wachsen mit dir und werden im Körper ständig umgeba
 - Aufgabe `kopf-sturz` (unten)
 
 - Aufgabe `was-schuetzt-was` (unten)
+
+- Aufgabe `bau-grund` (unten)
 
 - Aufgabe `knochen-dick` (unten)
 
@@ -165,16 +171,24 @@ Seite.
 - Erklärung: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.
 - Link: [../?via=tutor#was-schuetzt-was](../?via=tutor#was-schuetzt-was)
 
+### Aufgabe bau-grund
+
+- Aufgabe: Warum sind Teile des Skeletts so gebaut? Ordne jedem Bau seinen Grund zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Der Brustkorb hat Lücken zwischen den Rippen und biegsamen Knorpel. – Er schützt Herz und Lunge und gibt beim Einatmen nach.; Die Wirbelsäule besteht aus vielen einzelnen Wirbeln. – Man kann sich bücken und drehen, und sie federt Stöße ab.; Das Becken ist eine breite Schale aus Knochen. – Es trägt den Oberkörper und schützt Organe im Bauch.
+- Erklärung: Die Form jedes Teils passt zu seiner Aufgabe. Viele kleine Teile machen beweglich, Lücken und Knorpel lassen das Atmen zu, und eine Schale trägt und umschließt.
+- Link: [../?via=tutor#bau-grund](../?via=tutor#bau-grund)
+
 ### Aufgabe knochen-dick
 
-- Aufgabe: Die Knochen in Jonas kleinem Finger sind viel dünner als sein Oberschenkelknochen. Was ist der Grund?
+- Aufgabe: Ein Elefant wiegt viel mehr als ein Hund. Was ist bei den Beinknochen des Elefanten anders, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Oberschenkelknochen trägt das ganze Körpergewicht, ein Fingerknochen trägt fast nichts. – Richtig. Ein Knochen ist so stark gebaut, wie er tragen muss.
-  - ✗ Finger bestehen aus einem anderen, weicheren Stoff als der Oberschenkel. – Alle Knochen sind aus dem gleichen Stoff gebaut. Sie unterscheiden sich in Form und Dicke.
-  - ✗ Der Oberschenkelknochen ist älter und hatte mehr Zeit zum Wachsen. – Alle Knochen wachsen gleichzeitig mit dem Körper. Die Dicke hängt davon ab, wie viel der Knochen tragen muss.
-- Lösung: Der Oberschenkelknochen trägt das ganze Körpergewicht, ein Fingerknochen trägt fast nichts.
-- Erklärung: Wer viel tragen muss, ist dick und stark gebaut. Das gilt auch bei Bauwerken, zum Beispiel bei Brückenpfeilern.
+  - ✗ Sie sind länger, weil der Elefant größer ist, und sonst genauso gebaut wie beim Hund. – Die Länge allein reicht nicht. Bei einem schweren Tier müssen die Beinknochen auch dicker und stärker sein.
+  - ✗ Sie sind aus einem härteren Stoff, den Hunde nicht haben. – Alle Wirbeltiere haben Knochen aus dem gleichen Stoff. Sie unterscheiden sich in Form und Dicke.
+  - ✓ Sie sind viel dicker, weil sie ein viel größeres Gewicht tragen müssen. – Richtig. Ein Knochen ist so stark gebaut, wie er tragen muss.
+- Lösung: Sie sind viel dicker, weil sie ein viel größeres Gewicht tragen müssen.
+- Erklärung: Wer viel tragen muss, ist dick und stark gebaut. Das gilt auch für Brückenpfeiler.
 - Link: [../?via=tutor#knochen-dick](../?via=tutor#knochen-dick)
 
 ### Aufgabe bruch-heilt

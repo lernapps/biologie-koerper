@@ -88,8 +88,8 @@ länger.
 - **Kohlenhydrate** sind der Treibstoff, den Muskeln und Gehirn schnell nutzen können.
 - **Calcium**, ein Mineralstoff, macht Knochen und Zähne hart. Darum sind Knochen fest. Das kennst du von der Seite
   über das Skelett.
-- **Ballaststoffe** stecken in Pflanzen und sind faserig. Der Körper kann sie kaum verwerten, sie bleiben im
-  Darm. Darum füllen sie den Darm und halten die Verdauung in Gang.
+- **Ballaststoffe** stecken in Pflanzen und sind faserig. Der Körper kann sie kaum verwerten, sie wandern fast
+  unverdaut durch den Darm. Darum füllen sie ihn und halten die Verdauung in Gang.
 
 - **Nährstoffe**: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
 
@@ -164,10 +164,10 @@ Nr. | fett | Lösung | F1 | F2
 - Aufgabe: Frau Berg packt für eine Bergwanderung Proviant ein. Der Rucksack soll möglichst leicht sein und doch viel Energie enthalten. Was passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nüsse und Schokolade, weil Fett viel Energie auf kleinem Platz enthält – Richtig. Fett liefert je Gramm mehr als doppelt so viel Energie wie Kohlenhydrate oder Eiweiß. So bleibt der Rucksack leicht.
   - ✗ Gurken und Äpfel, weil Gemüse und Obst viele Vitamine haben – Vitamine liefern keine Energie. Gurken und Äpfel bestehen auch zum großen Teil aus Wasser und sind schwer im Verhältnis zur Energie.
   - ✗ Möglichst viel Wasser, denn Wasser liefert die meiste Energie – Wasser liefert keine Energie, auch wenn der Körper es braucht.
-- Lösung: Nüsse und Schokolade, weil Fett viel Energie auf kleinem Platz enthält
+  - ✓ Nüsse und Käse, weil Fett viel Energie auf kleinem Platz enthält – Richtig. Fett liefert je Gramm mehr als doppelt so viel Energie wie Kohlenhydrate oder Eiweiß. So bleibt der Rucksack leicht.
+- Lösung: Nüsse und Käse, weil Fett viel Energie auf kleinem Platz enthält
 - Erklärung: Wer Energie sparsam transportieren will, nimmt Nährstoffe mit viel Energie je Gramm.
 - Link: [../?via=tutor#rucksack-bergtour](../?via=tutor#rucksack-bergtour)
 
@@ -177,8 +177,8 @@ Nr. | fett | Lösung | F1 | F2
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft. – Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
-  - ✓ Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
-  - ✗ Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit. – Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
+  - ✓ Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Jona braucht etwas zu essen.
+  - ✗ Die Tablette war zu klein, mit mehr Vitaminen wäre Jona fit. – Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
 - Lösung: Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen.
 - Erklärung: Energie liefern nur Kohlenhydrate, Fette und Eiweiße.
 - Link: [../?via=tutor#vitamine-tablette](../?via=tutor#vitamine-tablette)

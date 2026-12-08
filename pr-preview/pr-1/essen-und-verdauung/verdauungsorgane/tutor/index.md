@@ -88,7 +88,7 @@ Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, 
 - Die **Speiseröhre** ist ein Schlauch mit Muskeln in der Wand. Die Muskeln ziehen sich wellenartig zusammen.
   Darum wird der Bissen auch im Liegen in den Magen geschoben.
 - Der **Magen** ist ein dehnbarer Sack mit einer starken Muskelwand. Darum nimmt er viel Essen auf und knetet
-  es durch. Der Magensaft ist sauer. Er tötet Keime ab. Eine Schicht Schleim an der Magenwand schützt den Magen
+  es durch. Der Magensaft ist sauer. Er tötet Keime ab und fängt an, Eiweiß zu zerlegen. Eine Schicht Schleim an der Magenwand schützt den Magen
   selbst vor der Säure.
 - Der **Dünndarm** ist ein sehr langer Schlauch, innen gefaltet und mit winzigen Zotten besetzt. Das ist wie ein
   Handtuch mit vielen Schlingen: Es hat viel mehr Fläche als ein glattes Tuch. Darum können viele Bausteine aus dem
@@ -168,9 +168,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Eine Katze hat im Mund spitze Zähne zum Festhalten und Reißen. Eine Kuh hat hinten im Mund breite, flache Zähne. Was ist der Grund für den Unterschied?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Alle Zähne haben die gleiche Form, der Unterschied kommt nur von der Größe des Tiers. – Zähne haben verschiedene Formen, auch bei dir. Vorn schneiden sie, hinten mahlen sie.
   - ✓ Die Katze reißt Fleisch, die Kuh mahlt Gras. Die Zahnform passt zur Nahrung. – Richtig. Die Form eines Zahns passt zu dem, was er tun muss.
   - ✗ Die Zähne der Kuh sind kleiner, weil Kühe weniger essen als Katzen. – Kühe fressen sehr viel. Die breiten Zähne brauchen sie zum Mahlen von Gras.
-  - ✗ Alle Zähne haben die gleiche Form, der Unterschied kommt nur von der Größe des Tiers. – Zähne haben verschiedene Formen, auch bei dir. Vorn schneiden sie, hinten mahlen sie.
 - Lösung: Die Katze reißt Fleisch, die Kuh mahlt Gras. Die Zahnform passt zur Nahrung.
 - Erklärung: Vom Bau des Zahns kannst du auf seine Aufgabe schließen, auch bei Tieren.
 - Link: [../?via=tutor#katze-kuh](../?via=tutor#katze-kuh)
@@ -181,10 +181,10 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im Magen verschwindet das Essen, weil der Körper es sofort braucht. – Essen verschwindet nicht. Es wird Schritt für Schritt zerlegt und geht erst im Dünndarm ins Blut.
-  - ✓ Im Magen wird nur geknetet. Erst im Dünndarm gehen Bausteine ins Blut. – Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
+  - ✓ Im Magen wird vor allem geknetet und gemischt. Erst im Dünndarm gehen Bausteine ins Blut. – Richtig. Der Magen mischt und knetet, und der Magensaft fängt an, Eiweiß zu zerlegen. Die Aufnahme ins Blut passiert erst im Dünndarm.
   - ✗ Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter. – Im Dickdarm wird dem Rest vor allem Wasser entzogen. Die Bausteine werden schon im Dünndarm aufgenommen.
-- Lösung: Im Magen wird nur geknetet. Erst im Dünndarm gehen Bausteine ins Blut.
-- Erklärung: Der Magen knetet, der Dünndarm nimmt auf.
+- Lösung: Im Magen wird vor allem geknetet und gemischt. Erst im Dünndarm gehen Bausteine ins Blut.
+- Erklärung: Der Magen knetet und mischt, der Dünndarm nimmt auf.
 - Link: [../?via=tutor#magen-fall](../?via=tutor#magen-fall)
 
 ### Aufgabe duenndarm-kurz
@@ -192,7 +192,7 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Angenommen, der Dünndarm eines Menschen wäre nur halb so lang. Was wäre die Folge?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nichts, der Magen nimmt die restlichen Nährstoffe auf. – Der Magen nimmt kaum Nährstoffe auf. Er knetet nur den Brei.
+  - ✗ Nichts, der Magen nimmt die restlichen Nährstoffe auf. – Der Magen nimmt kaum Nährstoffe auf. Er knetet und mischt den Brei.
   - ✗ Das Essen würde schneller verdaut, und es ginge trotzdem alles ins Blut. – Schneller heißt nicht besser. Mit weniger Darmwand bleibt weniger Zeit und Platz zum Aufnehmen.
   - ✓ Es gingen weniger Bausteine ins Blut, weil die Darmwand kürzer ist. – Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
 - Lösung: Es gingen weniger Bausteine ins Blut, weil die Darmwand kürzer ist.

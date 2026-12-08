@@ -68,7 +68,7 @@ Speiseröhre drückt den Bissen mit Muskeln in den Magen. Im Magen wird der Biss
 Im Dünndarm wird der Brei in kleinste Bausteine zerlegt, die durch die Darmwand ins Blut gehen. Leber und
 Bauchspeicheldrüse liefern dem Dünndarm Säfte. Im Dickdarm wird dem Rest Wasser entzogen. Der Rest wird ausgeschieden.
 Der Dünndarm ist mit 3 bis 5 Metern länger als der Dickdarm mit etwa 1,5 Metern, aber dünner. Der ganze Weg dauert ein
-bis zwei Tage. Nahrung verschwindet nicht im Magen, und die Nährstoffe gehen nicht im Magen, sondern im Dünndarm ins
+bis drei Tage. Nahrung verschwindet nicht im Magen, und die Nährstoffe gehen nicht im Magen, sondern im Dünndarm ins
 Blut. Das Nährstoff-Teilchen aus Jonas Pausenbrot wird auf dem Weg immer kleiner.
 
 ## Energiebedarf und ausgewogene Ernährung
