@@ -106,8 +106,6 @@ blocks:
           covers: "Der Teller hat etwas aus: {groups}."
           none: noch nichts
           energy: "Die Energie der Lebensmittel auf dem Teller: {kcal} kcal, das sind etwa {kj} kJ."
-          addLabel: "{food} auf den Teller legen"
-          removeLabel: "{food} vom Teller nehmen"
         examples:
           accepted:
             - answer: { foods: [vollkornbrot, gemuese, ei] }

@@ -40,9 +40,6 @@ const props = defineProps<{
   none: string;
   /** The sentence about the energy, with {kcal} and {kj}. */
   energy: string;
-  /** The labels of the button that puts a food on the plate and that takes it off, with {food}. */
-  addLabel: string;
-  removeLabel: string;
   /** The task number, which the explainer gives. */
   seed: number;
   /** Whether the explainer checked the answer the plate gives now. */
@@ -70,7 +67,6 @@ function toggle(id: string): void {
   onPlate.value = onPlate.value.includes(id) ? onPlate.value.filter((x) => x !== id) : [...onPlate.value, id];
   emit("answer", { foods: onPlate.value });
 }
-const label = (template: string, food: string) => template.replace("{food}", food);
 </script>
 
 <template>
@@ -81,13 +77,7 @@ const label = (template: string, food: string) => template.replace("{food}", foo
         <p class="teller-titel">{{ listHeading }}</p>
         <ul class="teller-knoepfe">
           <li v-for="f in offered" :key="f.id">
-            <button
-              type="button"
-              class="teller-knopf"
-              :aria-pressed="onPlate.includes(f.id)"
-              :aria-label="label(onPlate.includes(f.id) ? removeLabel : addLabel, f.label)"
-              @click="toggle(f.id)"
-            >
+            <button type="button" class="teller-knopf" :aria-pressed="onPlate.includes(f.id)" @click="toggle(f.id)">
               <span>{{ f.label }}</span>
               <span class="teller-kcal">{{ f.kcal }} kcal</span>
             </button>
