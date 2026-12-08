@@ -237,9 +237,10 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 - [x] Körperumriss: Fable-Agent zeichnet die Silhouette mit Ebenen Skelett, Muskeln, Verdauung (SVG, viewBox, Farben, Muster zusätzlich zur Farbe) nach src/images/; Nachweis; Meldung an den Orchestrator mit Dateiname, viewBox, Farben, Ebenen.
 - [x] Musterseite bewegung/skelett komplett: Komponente Koerperumriss mit Test, Seite mit Ertast-Versuch, labelled-figure, Bildern mit Nachweis (Vesalius, Tierskelett), vier Übungen mit eigenem info je Fehler; app.yaml, chapter.yaml, LICENSE, LICENSE-CONTENT.md, README. Danach lernapps check und Lernenden-Prüfung.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
+      Creator: Orchestrator: Ja, die übrigen Seiten folgen dem Muster (ziel, einstieg, erklaerung, merke, uebung, ausblick; etwa fünf Aufgaben; Fall als Anwendung). Eine Figurenszene je Kapitel am Anfang der ersten Seite, danach Jona, Selin und Mia nur im Text. Höhe der Körper-Bilder begrenzen (etwa 70vh oder Legende daneben ab breiten Bildschirmen), in Aufgabe und Erklärung gleich. Vesalius: Satz, dass Künstler damals Skelette in Posen wie Lebende zeichneten. Funde der Prüfer vor Veröffentlichen einarbeiten.
 - [ ] Seite bewegung/gelenke: Bauzeichnung (Fable) mit Gelenkschmiere und Knorpel, Alltagsvergleich mit Fotos (Scharnier, Kugelkopf) mit Nachweis, vier Übungen.
 - [ ] Seite bewegung/gegenspielerprinzip: Komponente ArmModell mit Logik und Test, Anleitung Pappe-Modell, Skelettmuskel-Mikrofoto, ordering+ vermerken, Rückblick auf Kapitel 1.
 - [ ] Seite essen-und-verdauung/naehrstoffe: Nährstoffe, Daten lebensmittel.yaml (Schweizer Nährwertdatenbank), Lebensmittelbilder, Nährstoff-Teilchen aus dem Pausenbrot (Fable) und Figuren Jona, Selin, Mia, Frau Berg, Übungen.

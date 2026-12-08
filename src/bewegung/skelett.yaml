@@ -66,19 +66,19 @@ blocks:
     title: Die wichtigsten Teile
     blocks:
       - type: labelled-figure
-        image: images/koerper-skelett-mit-umriss.svg
+        image: images/koerper-skelett-quer.svg
         alt: "Das Skelett im Körperumriss von vorn. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel."
         caption: "Die Teile des Skeletts, von oben nach unten. Die Zahlen führen zur Liste unter dem Bild. Marker sind nur auf einer Körperseite gesetzt, die andere Seite hat dieselben Knochen."
         legend: true
         labels:
-          - { marker: "1", x: 50, y: 8.3, text: Schädel }
-          - { marker: "2", x: 59, y: 22.2, text: Schlüsselbein }
-          - { marker: "3", x: 58.8, y: 27.8, text: Brustkorb (Rippen und Brustbein) }
-          - { marker: "4", x: 75.3, y: 34.2, text: Oberarmknochen }
-          - { marker: "5", x: 50, y: 42.2, text: Wirbelsäule }
-          - { marker: "6", x: 60, y: 46.1, text: Becken }
-          - { marker: "7", x: 59.5, y: 61.1, text: Oberschenkelknochen }
-          - { marker: "8", x: 59.3, y: 82.2, text: Schienbein }
+          - { marker: "1", x: 50.0, y: 8.3, text: Schädel }
+          - { marker: "2", x: 56.0, y: 22.2, text: Schlüsselbein }
+          - { marker: "3", x: 55.9, y: 27.8, text: Brustkorb (Rippen und Brustbein) }
+          - { marker: "4", x: 66.9, y: 34.2, text: Oberarmknochen }
+          - { marker: "5", x: 50.0, y: 42.2, text: Wirbelsäule }
+          - { marker: "6", x: 56.7, y: 46.1, text: Becken }
+          - { marker: "7", x: 56.3, y: 61.1, text: Oberschenkelknochen }
+          - { marker: "8", x: 56.2, y: 82.2, text: Schienbein }
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
       - type: definition
@@ -104,7 +104,7 @@ blocks:
       - type: figure
         image: images/vesalius-skelett.jpg
         alt: Ein alter Holzschnitt. Ein Skelett steht von vorn und stützt einen Arm auf einen Spaten, dahinter ist eine Berglandschaft.
-        caption: Der Arzt Andreas Vesalius zeichnete 1543 ein Skelett. Die Schrift ist lateinisch, so schrieben Gelehrte damals. Suche die Teile aus der Liste oben im Bild.
+        caption: Der Arzt Andreas Vesalius zeichnete 1543 ein Skelett. Künstler stellten Skelette damals in Posen wie Lebende dar, darum stützt es sich auf einen Spaten. Die Schrift ist lateinisch, so schrieben Gelehrte damals. Suche die Teile aus der Liste oben im Bild.
         source: Andreas Vesalius, De humani corporis fabrica, 1543, Seite 163 (Wikimedia Commons, File:Vesalius_Fabrica_p163.jpg), verkleinert
         licence: gemeinfrei
   - type: section
@@ -116,16 +116,16 @@ blocks:
         text: Ordne jedem Knochenteil im Bild seinen Namen zu.
         material:
           - type: labelled-figure
-            image: images/koerper-skelett-mit-umriss.svg
+            image: images/koerper-skelett-quer.svg
             alt: "Das Skelett im Körperumriss von vorn. 1 Schädel, 3 Brustkorb, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen."
             caption: Das Skelett mit fünf nummerierten Teilen. Die Nummern sind dieselben wie oben.
             legend: false
             labels:
-              - { marker: "1", x: 50, y: 8.3, text: Schädel }
-              - { marker: "3", x: 58.8, y: 27.8, text: Brustkorb }
-              - { marker: "5", x: 50, y: 42.2, text: Wirbelsäule }
-              - { marker: "6", x: 60, y: 46.1, text: Becken }
-              - { marker: "7", x: 59.5, y: 61.1, text: Oberschenkelknochen }
+              - { marker: "1", x: 50.0, y: 8.3, text: Schädel }
+              - { marker: "3", x: 55.9, y: 27.8, text: Brustkorb }
+              - { marker: "5", x: 50.0, y: 42.2, text: Wirbelsäule }
+              - { marker: "6", x: 56.7, y: 46.1, text: Becken }
+              - { marker: "7", x: 56.3, y: 61.1, text: Oberschenkelknochen }
             source: eigene Zeichnung
             licence: CC-BY-SA-4.0
         pairsFrom: material
