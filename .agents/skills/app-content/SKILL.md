@@ -91,3 +91,7 @@ Jede Übung steht auch in der Selbsteinschätzung und auf der Tutor-Seite: verst
 4. Bilder prüfen (Lizenz auf der Dateiseite), nach `src/images/` mit Nachweis, Alternativtext; Zeichnungen an einen Fable-Agenten mit vollständigem Auftrag.
 5. Körperumriss weiterverwenden (neue Ebene in derselben viewBox), Figuren der 6b beibehalten.
 6. `npx vp check --fix`, `npx --no -- lernapps check`, eigene Eigenschaftsprüfung der Übungen, Seiten bei 360 und 1280 px ansehen, committen.
+
+## Rules learned from mistakes
+
+None yet.
