@@ -109,20 +109,19 @@ blocks:
             correct: false
             info: Auch Denken braucht Energie, aber viel weniger als lange Bewegung.
         explanation: Wer sich viel bewegt und wächst, braucht mehr Energie.
-      - type: single-choice
+      - type: number
         id: riegel-vergleich
-        text: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Welcher Riegel liefert mehr Energie? Rechne mit 1 kcal = 4,2 kJ.
-        options:
-          - text: Riegel B, denn 250 kcal sind etwa 1050 kJ.
-            correct: true
-            info: Richtig. 250 mal 4,2 ergibt 1050 kJ. Das ist ein bisschen mehr als 1000 kJ.
-          - text: Riegel A, denn 1000 ist mehr als 250.
-            correct: false
-            info: Die Zahlen sind in verschiedenen Einheiten. Erst wenn du umrechnest, kannst du vergleichen.
-          - text: Beide gleich, denn kJ und kcal sind dasselbe.
-            correct: false
-            info: Eine Kilokalorie ist etwa 4,2 Kilojoule. Die Einheiten sind nicht gleich groß.
-        explanation: Um Energie in verschiedenen Einheiten zu vergleichen, rechnet man erst um.
+        text: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Wie viele kJ hat Riegel B mehr als Riegel A? Rechne mit 1 kcal = 4,2 kJ. Bis zu 10 kJ daneben zählt noch als richtig.
+        answer: 50
+        tolerance: 10
+        unit: kJ
+        mistakes:
+          - answer: 750
+            message: Du hast 1000 und 250 abgezogen, aber die Zahlen stehen in verschiedenen Einheiten. Rechne erst die kcal in kJ um.
+          - answer: 1050
+            message: 1050 kJ sind der ganze Riegel B. Gefragt ist, wie viel mehr er hat als Riegel A.
+        hint: Rechne erst 250 kcal in kJ um, dann ziehe 1000 kJ ab.
+        explanation: 250 kcal sind etwa 1050 kJ. Das sind etwa 50 kJ mehr als bei Riegel A.
       - type: generated
         id: kcal-in-kj
         given:
