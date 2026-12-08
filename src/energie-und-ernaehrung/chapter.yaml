@@ -5,3 +5,13 @@ summary: |
   der satt macht und Kraft gibt? In diesem Kapitel geht es um den Energiebedarf und um die Frage, wie ein
   ausgewogenes Essen zusammengestellt ist.
 pages: [energiebedarf, ausgewogene-ernaehrung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /energie-und-ernaehrung/energiebedarf/#kcal-in-kj
+        - /energie-und-ernaehrung/energiebedarf/#wofuer-energie
+        - /energie-und-ernaehrung/energiebedarf/#aktivitaeten-ordnen
+    - exercises:
+        - /energie-und-ernaehrung/ausgewogene-ernaehrung/#tagesteller
+        - /energie-und-ernaehrung/ausgewogene-ernaehrung/#gruppen-aufgaben
+        - /energie-und-ernaehrung/ausgewogene-ernaehrung/#warum-ausgewogen

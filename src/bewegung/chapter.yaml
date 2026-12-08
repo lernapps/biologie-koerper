@@ -5,3 +5,17 @@ summary: |
   zieht ihn in Bewegung? In diesem Kapitel zeichnen wir das Skelett in den Körperumriss, schauen uns Gelenke an und
   bauen ein Armmodell mit Beuger und Strecker.
 pages: [skelett, gelenke, gegenspielerprinzip]
+selfAssessment:
+  pages:
+    - exercises:
+        - /bewegung/skelett/#teile-benennen
+        - /bewegung/skelett/#aufgaben-skelett
+        - /bewegung/skelett/#knochen-anzahl
+    - exercises:
+        - /bewegung/gelenke/#gelenkteile-benennen
+        - /bewegung/gelenke/#knie-gelenk
+        - /bewegung/gelenke/#schulter-bewegungen
+    - exercises:
+        - /bewegung/gegenspielerprinzip/#armmodell
+        - /bewegung/gegenspielerprinzip/#wer-streckt
+        - /bewegung/gegenspielerprinzip/#teile-zuordnen

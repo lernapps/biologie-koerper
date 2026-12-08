@@ -242,13 +242,13 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
       Creator: Orchestrator: Ja, die übrigen Seiten folgen dem Muster (ziel, einstieg, erklaerung, merke, uebung, ausblick; etwa fünf Aufgaben; Fall als Anwendung). Eine Figurenszene je Kapitel am Anfang der ersten Seite, danach Jona, Selin und Mia nur im Text. Höhe der Körper-Bilder begrenzen (etwa 70vh oder Legende daneben ab breiten Bildschirmen), in Aufgabe und Erklärung gleich. Vesalius: Satz, dass Künstler damals Skelette in Posen wie Lebende zeichneten. Funde der Prüfer vor Veröffentlichen einarbeiten.
-- [ ] Seite bewegung/gelenke: Bauzeichnung (Fable) mit Gelenkschmiere und Knorpel, Alltagsvergleich mit Fotos (Scharnier, Kugelkopf) mit Nachweis, vier Übungen.
-- [ ] Seite bewegung/gegenspielerprinzip: Komponente ArmModell mit Logik und Test, Anleitung Pappe-Modell, Skelettmuskel-Mikrofoto, ordering+ vermerken, Rückblick auf Kapitel 1.
-- [ ] Seite essen-und-verdauung/naehrstoffe: Nährstoffe, Daten lebensmittel.yaml (Schweizer Nährwertdatenbank), Lebensmittelbilder, Nährstoff-Teilchen aus dem Pausenbrot (Fable) und Figuren Jona, Selin, Mia, Frau Berg, Übungen.
-- [ ] Seite essen-und-verdauung/naehrstoffnachweise: Komponente NachweisLabor mit Test, nachweise.yaml, Vermutung, Variable, Kontrolle, Ergebnis, Sicherheitshinweis Iod mit Lehrkraft, Anleitung Fettfleck und Glucose.
-- [ ] Seite essen-und-verdauung/verdauungsorgane: Komponente TeilchenReise mit Test, organe.yaml, Körperumriss Ebene Verdauung (Fable), Darmzotten-Schema, ordering+ vermerken, Fehlvorstellungen, Rückblick auf Kapitel 2.
-- [ ] Seite energie-und-ernaehrung/energiebedarf: energiebedarf.yaml (DGE-Richtwerte), Teilchen-Maß, generated kJ und kcal mit Fehlern, Übungen.
-- [ ] Seite energie-und-ernaehrung/ausgewogene-ernaehrung: Komponente Tagesteller mit Test, Teller- und Kioskzeichnungen (Fable), open-task Pausenkiosk, scope in app.yaml und auf jeder Seite, Rückblick auf Kapitel 3.
+- [x] Seite bewegung/gelenke: Bauzeichnung (Fable) mit Gelenkschmiere und Knorpel, Alltagsvergleich mit Fotos (Scharnier, Kugelkopf) mit Nachweis, vier Übungen.
+- [x] Seite bewegung/gegenspielerprinzip: Komponente ArmModell mit Logik und Test, Anleitung Pappe-Modell, Skelettmuskel-Mikrofoto, ordering+ vermerken, Rückblick auf Kapitel 1.
+- [x] Seite essen-und-verdauung/naehrstoffe: Nährstoffe, Daten lebensmittel.yaml (Schweizer Nährwertdatenbank), Lebensmittelbilder, Nährstoff-Teilchen aus dem Pausenbrot (Fable) und Figuren Jona, Selin, Mia, Frau Berg, Übungen.
+- [x] Seite essen-und-verdauung/naehrstoffnachweise: Komponente NachweisLabor mit Test, nachweise.yaml, Vermutung, Variable, Kontrolle, Ergebnis, Sicherheitshinweis Iod mit Lehrkraft, Anleitung Fettfleck und Glucose.
+- [x] Seite essen-und-verdauung/verdauungsorgane: Komponente TeilchenReise mit Test, organe.yaml, Körperumriss Ebene Verdauung (Fable), Darmzotten-Schema, ordering+ vermerken, Fehlvorstellungen, Rückblick auf Kapitel 2.
+- [x] Seite energie-und-ernaehrung/energiebedarf: energiebedarf.yaml (DGE-Richtwerte), Teilchen-Maß, generated kJ und kcal mit Fehlern, Übungen.
+- [x] Seite energie-und-ernaehrung/ausgewogene-ernaehrung: Komponente Tagesteller mit Test, Teller- und Kioskzeichnungen (Fable), open-task Pausenkiosk, scope in app.yaml und auf jeder Seite, Rückblick auf Kapitel 3.
 - [ ] Selbsteinschätzungen je Kapitel, Glossar aller Fachwörter auf jeder Seite, Medienübersicht mit allen Bildnachweisen, Startseite (intro), Tutor-Regeln, Lizenzen prüfen (LICENSE, LICENSE-CONTENT.md, README, Urheber Oliver Jägle überall).
 - [ ] Eigenschaftsprüfung per Skript: alle Antworten jeder Übung durchprobieren, falsche aus der richtigen ableiten; typische Fehler paarweise unterscheidbar.
 - [ ] Alle Seiten bei 360 und 1280 px mit Playwright ansehen; Bilder, Körperumriss und Komponenten prüfen.
