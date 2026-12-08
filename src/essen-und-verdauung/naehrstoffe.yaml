@@ -4,7 +4,7 @@ description: "Kohlenhydrate, Fette, Eiweiße, Vitamine, Mineralstoffe und Ballas
 competencies: [naehrstoffe]
 scope: |
   Im Essen stecken Nährstoffe. Die Hauptnährstoffe sind Kohlenhydrate, Fette und Eiweiße. Kohlenhydrate (zum Beispiel
-  in Brot, Nudeln, Kartoffeln) liefern schnell Energie, Fette (Butter, Öl) speichern viel Energie, Eiweiße (Ei, Milch,
+  in Brot, Nudeln, Kartoffeln) liefern Energie, Zucker schnell und Stärke länger, Fette (Butter, Öl) speichern viel Energie, Eiweiße (Ei, Milch,
   Fleisch, Hülsenfrüchte) sind Baustoffe, zum Beispiel für Muskeln. Vitamine und Mineralstoffe liefern keine Energie.
   Vitamine schützen und regeln, Mineralstoffe sind Baustoffe, zum Beispiel Calcium für Knochen und Zähne.
   Ballaststoffe sind schwer verdaulich und halten die Verdauung in Gang. Auch Wasser gehört zum Essen und Trinken. Je
@@ -53,7 +53,7 @@ blocks:
         rows:
           - [
               Kohlenhydrate,
-              "liefern schnell Energie, zum Beispiel Stärke (in Brot und Kartoffeln) und Zucker",
+              "liefern Energie: Zucker schnell, Stärke (in Brot und Kartoffeln) länger",
               "Brot, Nudeln, Kartoffeln, Reis",
             ]
           - [Fette, "speichern viel Energie", "Butter, Öl, Nüsse"]
@@ -85,7 +85,7 @@ blocks:
         id: aufgaben-zuordnen
         text: Welcher Nährstoff gehört zu welcher Aufgabe?
         pairs:
-          - left: liefert schnell Energie
+          - left: liefert Energie, aus Zucker schnell und aus Stärke länger
             right: Kohlenhydrate
           - left: speichert viel Energie
             right: Fette
@@ -122,7 +122,7 @@ blocks:
       - type: generated
         id: fett-kj
         given:
-          fett: { oneOf: [5, 10, 15, 20, 30] }
+          fett: { oneOf: [5, 8, 10, 12] }
         task:
           text: "Jonas Pausenbrot hat {{fett}} g Fett. Ein Gramm Fett liefert etwa 37 kJ. Wie viel Energie in kJ liefert das Fett im Brot?"
         answer: { value: "fett * 37", compare: { number: { format: integer } } }
@@ -141,9 +141,9 @@ blocks:
           - text: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
             correct: true
             info: Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
-          - text: Vitamine geben erst nach einer Stunde Kraft.
+          - text: Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft.
             correct: false
-            info: Auch später geben Vitamine keine Energie. Sie helfen dem Körper nur bei seinen Aufgaben.
+            info: Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
           - text: Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit.
             correct: false
             info: Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.

@@ -6,6 +6,14 @@
   label: Vollkornbrot, 2 Scheiben
   group: getreide
   vegetarisch: true
+- id: broetchen
+  label: Brötchen, 1 Stück
+  group: getreide
+  vegetarisch: true
+- id: reis
+  label: Reis, 1 Teller
+  group: getreide
+  vegetarisch: true
 - id: nudeln
   label: Vollkornnudeln, 1 Teller
   group: getreide

@@ -139,12 +139,12 @@ blocks:
           - text: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
             correct: true
             info: Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
-          - text: Das Gehirn ist so weich, dass ein Stoß ihm nichts ausmacht.
+          - text: Die Haut am Kopf ist so dick, dass sie jeden Stoß abfängt.
             correct: false
-            info: Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz.
-          - text: Die Haare polstern den Stoß vollständig ab.
+            info: Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab.
+          - text: Das Gehirn kann bei einem Sturz gar nicht verletzt werden.
             correct: false
-            info: Haare polstern kaum etwas ab. Der Schutz kommt vom Knochen des Schädels.
+            info: Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden.
         explanation: Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.
       - type: matching
         id: was-schuetzt-was

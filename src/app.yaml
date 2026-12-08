@@ -21,6 +21,10 @@ sources:
     url: https://klexikon.zum.de/wiki/Verdauung
   - title: Klexikon, Muskel
     url: https://klexikon.zum.de/wiki/Muskel
+  - title: Dünndarm (Wikipedia, nur Fakten wie die Länge)
+    url: https://de.wikipedia.org/wiki/D%C3%BCnndarm
+  - title: Dickdarm (Wikipedia, nur Fakten wie Länge und Wasserentzug)
+    url: https://de.wikipedia.org/wiki/Dickdarm
   - title: Deutsche Gesellschaft für Ernährung, Referenzwerte für die Nährstoffzufuhr
     url: https://www.dge.de/wissenschaft/referenzwerte/
 scope:

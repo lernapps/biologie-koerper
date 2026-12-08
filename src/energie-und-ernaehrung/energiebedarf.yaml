@@ -109,19 +109,20 @@ blocks:
             correct: false
             info: Auch Denken braucht Energie, aber viel weniger als lange Bewegung.
         explanation: Wer sich viel bewegt und wächst, braucht mehr Energie.
-      - type: number
-        id: kj-gegen-kcal
-        text: Auf einer Packung stehen 1200 kJ. Jona sagt, das sei viel weniger Energie als 1200 kcal. Wie viele kcal sind 1200 kJ ungefähr? Rechne mit 1 kcal = 4,2 kJ. Bis zu 10 kcal daneben zählt noch als richtig.
-        answer: 286
-        tolerance: 10
-        unit: kcal
-        mistakes:
-          - answer: 5040
-            message: Du hast mit 4,2 multipliziert statt geteilt. Eine Kilokalorie ist größer als ein Kilojoule, darum ist die Zahl in kcal kleiner.
-          - answer: 1200
-            message: Du hast die Zahl nicht umgerechnet. 1 kcal sind etwa 4,2 kJ, also sind es weniger kcal als kJ.
-        hint: Teile die Zahl der Kilojoule durch 4,2.
-        explanation: 1200 geteilt durch 4,2 ergibt etwa 286. Jona hat recht, 1200 kJ sind viel weniger als 1200 kcal.
+      - type: single-choice
+        id: riegel-vergleich
+        text: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Welcher Riegel liefert mehr Energie? Rechne mit 1 kcal = 4,2 kJ.
+        options:
+          - text: Riegel B, denn 250 kcal sind etwa 1050 kJ.
+            correct: true
+            info: Richtig. 250 mal 4,2 ergibt 1050 kJ. Das ist ein bisschen mehr als 1000 kJ.
+          - text: Riegel A, denn 1000 ist mehr als 250.
+            correct: false
+            info: Die Zahlen sind in verschiedenen Einheiten. Erst wenn du umrechnest, kannst du vergleichen.
+          - text: Beide gleich, denn kJ und kcal sind dasselbe.
+            correct: false
+            info: Eine Kilokalorie ist etwa 4,2 Kilojoule. Die Einheiten sind nicht gleich groß.
+        explanation: Um Energie in verschiedenen Einheiten zu vergleichen, rechnet man erst um.
       - type: generated
         id: kcal-in-kj
         given:

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ausgewogen essen
-description: "Eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie gesund ist."
+description: "Eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie ausgewogen ist."
 competencies: [ausgewogene-ernaehrung]
 scope: |
   Ausgewogen essen heißt abwechslungsreich essen. Die Lebensmittel lassen sich in Gruppen einteilen: Getreide und
@@ -42,7 +42,7 @@ blocks:
     title: Was ausgewogen heißt
     blocks:
       - type: table
-        caption: Die Gruppen der Lebensmittel, wie sie die Deutsche Gesellschaft für Ernährung im Ernährungskreis zeigt
+        caption: Die Gruppen der Lebensmittel, angelehnt an den Ernährungskreis der Deutschen Gesellschaft für Ernährung
         header: [Gruppe, Was sie liefert, Beispiele]
         rowHeaders: true
         rows:
@@ -122,15 +122,15 @@ blocks:
               seed: 1
       - type: single-choice
         id: nur-nudeln
-        text: Mia isst jeden Tag fast nur Nudeln mit Soße. Ist das ausgewogen?
+        text: Auf einem Teller liegen nur Nudeln mit Soße. Ist dieser Teller ausgewogen?
         options:
-          - text: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Obst, und damit Vitamine und Ballaststoffe.
+          - text: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe.
             correct: true
             info: Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
           - text: Ja. Nudeln liefern Energie, das reicht.
             correct: false
             info: Energie ist nur ein Teil. Der Körper braucht auch Eiweiß, Vitamine und Mineralstoffe aus anderen Gruppen.
-          - text: Nein, weil Nudeln ein schlechtes Lebensmittel sind.
+          - text: Nein, weil Nudeln ein schlechtes Lebensmittel sind und man sie nie essen sollte.
             correct: false
             info: Kein Lebensmittel ist für sich allein schlecht. Es fehlt die Mischung mit anderen Gruppen.
         explanation: Ausgewogen heißt abwechslungsreich, nicht ein einzelnes Lebensmittel.
