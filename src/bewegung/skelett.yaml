@@ -15,6 +15,12 @@ blocks:
     id: ziel
     title: Was du hier lernst
     blocks:
+      - type: figure
+        image: images/klasse-6b-sporttag.svg
+        alt: "Vier gezeichnete Figuren stehen auf einem Sportplatz vor einer Laufbahn. Von links: Frau Berg, die Lehrerin, mit grauen Haaren, Brille und Trillerpfeife; Jona mit kurzen blonden Haaren im grünen Shirt; Selin mit schwarzem Zopf im orangen Shirt; Mia mit roten Locken und Stirnband im gelben Shirt."
+        caption: "Die Klasse 6b beim Sporttag, von links: Frau Berg, Jona, Selin und Mia."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Beim Sporttag der Klasse 6b fragt Jona: „Was trägt mich eigentlich, wenn ich renne?“ Nach dieser Seite kannst
