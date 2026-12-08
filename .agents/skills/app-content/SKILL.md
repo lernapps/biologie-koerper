@@ -30,14 +30,15 @@ Jede Seite übt genau eine Kompetenz (`competencies:` im Kopf der Seite). Ids un
    - `ausgewogene-ernaehrung` · `energie-und-ernaehrung/ausgewogene-ernaehrung`: Ich kann eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie gesund ist.
 
 Übungen je Seite (id, Art; `★` = verlangt mehr als Wiedergabe):
-- `skelett`: teile-benennen (matching, Bild), kopf-sturz ★ (single-choice), was-schuetzt-was ★ (matching, Fälle), bruch-heilt ★ (single-choice), knochen-baby ★ (single-choice)
-- `gelenke`: gelenkteile-benennen (matching, Bild), gelenkteile-aufgaben (matching), schulter-ellbogen ★ (single-choice), scharniergelenke ★ (multiple-choice), gelenk-trocken ★ (single-choice)
-- `gegenspielerprinzip`: armmodell ★ (Komponente ArmModell), klettern ★, beuger-drueckt ★ (single-choice), teile-zuordnen (matching), beugen-schritte (ordering, ordering+)
-- `naehrstoffe`: aufgaben-zuordnen (matching), packungen-deuten ★ (matching mit Tabelle), fett-kj ★ (generated), vitamine-tablette ★, ballaststoffe-urteil ★ (single-choice)
+- `skelett`: teile-benennen (matching, Bild), kopf-sturz ★ (single-choice), was-schuetzt-was ★ (matching, Fälle), bruch-heilt ★ (single-choice), knochen-dick ★ (single-choice, neuer Fall), knochen-baby ★ (single-choice)
+- `gelenke`: gelenkteile-benennen (matching, Bild), gelenkteile-aufgaben (matching), schulter-ellbogen ★ (single-choice), scharniergelenke ★ (multiple-choice), gelenk-trocken ★ (single-choice), lampe-gelenk ★ (single-choice, neuer Fall)
+- `gegenspielerprinzip`: armmodell ★ (Komponente ArmModell), klettern ★, beuger-drueckt ★ (single-choice), knie-gegenspieler ★ (single-choice, neuer Fall), teile-zuordnen (matching), beugen-schritte (ordering, ordering+)
+- `naehrstoffe`: aufgaben-zuordnen (matching), packungen-deuten ★ (matching mit Tabelle), fett-kj ★ (generated), rucksack-bergtour ★ (single-choice, neuer Fall), vitamine-tablette ★, ballaststoffe-urteil ★ (single-choice)
 - `naehrstoffnachweise`: nachweislabor ★ (Komponente NachweisLabor), schritte-ordnen (ordering), kontrolle-wasser ★, ergebnis-deuten ★, fehlschluss ★ (single-choice)
-- `verdauungsorgane`: organe-benennen (matching, Bild), teilchenreise ★ (Komponente TeilchenReise), weg-ordnen (ordering, ordering+), magen-fall ★, duenndarm-kurz ★ (single-choice)
-- `energiebedarf`: mia-muede ★, schlaf-energie ★, zwei-kinder ★ (single-choice), riegel-vergleich ★ (number), kcal-in-kj ★ (generated)
-- `ausgewogene-ernaehrung`: tagesteller ★ (Komponente Tagesteller), nur-nudeln ★ (single-choice), fakt-oder-wertung ★ (multiple-choice), warum-ausgewogen ★ (single-choice), kiosk-urteil ★ (open-task)
+- `verdauungsorgane`: organe-benennen (matching, Bild), teilchenreise ★ (Komponente TeilchenReise), weg-ordnen (ordering, ordering+), magen-fall ★, duenndarm-kurz ★, katze-kuh ★ (single-choice, neuer Fall)
+- `energiebedarf`: mia-muede ★, schlaf-energie ★, zwei-kinder ★, zittern-kalt ★ (single-choice, neuer Fall), riegel-vergleich ★ (number), kcal-in-kj ★ (generated)
+- `ausgewogene-ernaehrung`: tagesteller ★ (Komponente Tagesteller), nur-nudeln ★ (single-choice), calcium-kiosk ★ (single-choice, neuer Fall), fakt-oder-wertung ★ (multiple-choice), warum-ausgewogen ★ (single-choice), kiosk-urteil ★ (open-task)
+Struktur und Funktion (Nachtrag 7): Jede Seite erklärt zu jedem Teil Bau, Aufgabe und Grund („weil …, darum …“) im Text vor den Übungen; die Tabelle dazu steht in `.vibe/research/struktur-funktion.md`. Je Seite gibt es mindestens eine Übung an einem neuen Fall (Kennzeichnung „neuer Fall“). Einstiege verraten keinen Zusammenhang vorab. Neue Seiten brauchen dieselbe Tabelle.
 Selbsteinschätzung: je Kapitel in `chapter.yaml`, drei Übungen je Seite (Komponenten über ihre `id`).
 
 ## Content structure
