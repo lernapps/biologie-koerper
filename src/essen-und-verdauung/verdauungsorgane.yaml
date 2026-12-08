@@ -8,7 +8,7 @@ scope: |
   Im Dünndarm wird der Brei in kleinste Bausteine zerlegt, die durch die Darmwand ins Blut gehen. Leber und
   Bauchspeicheldrüse liefern dem Dünndarm Säfte. Im Dickdarm wird dem Rest Wasser entzogen. Der Rest wird ausgeschieden.
   Der Dünndarm ist mit 3 bis 5 Metern länger als der Dickdarm mit etwa 1,5 Metern, aber dünner. Der ganze Weg dauert ein
-  bis zwei Tage. Nahrung verschwindet nicht im Magen, und die Nährstoffe gehen nicht im Magen, sondern im Dünndarm ins
+  bis drei Tage. Nahrung verschwindet nicht im Magen, und die Nährstoffe gehen nicht im Magen, sondern im Dünndarm ins
   Blut. Das Nährstoff-Teilchen aus Jonas Pausenbrot wird auf dem Weg immer kleiner.
 blocks:
   - type: section
@@ -97,7 +97,7 @@ blocks:
           - Die **Speiseröhre** ist ein Schlauch mit Muskeln in der Wand. Die Muskeln ziehen sich wellenartig zusammen.
             Darum wird der Bissen auch im Liegen in den Magen geschoben.
           - Der **Magen** ist ein dehnbarer Sack mit einer starken Muskelwand. Darum nimmt er viel Essen auf und knetet
-            es durch. Der Magensaft ist sauer. Er tötet Keime ab. Eine Schicht Schleim an der Magenwand schützt den Magen
+            es durch. Der Magensaft ist sauer. Er tötet Keime ab und fängt an, Eiweiß zu zerlegen. Eine Schicht Schleim an der Magenwand schützt den Magen
             selbst vor der Säure.
           - Der **Dünndarm** ist ein sehr langer Schlauch, innen gefaltet und mit winzigen Zotten besetzt. Das ist wie ein
             Handtuch mit vielen Schlingen: Es hat viel mehr Fläche als ein glattes Tuch. Darum können viele Bausteine aus dem
@@ -190,15 +190,15 @@ blocks:
         id: katze-kuh
         text: Eine Katze hat im Mund spitze Zähne zum Festhalten und Reißen. Eine Kuh hat hinten im Mund breite, flache Zähne. Was ist der Grund für den Unterschied?
         options:
+          - text: Alle Zähne haben die gleiche Form, der Unterschied kommt nur von der Größe des Tiers.
+            correct: false
+            info: Zähne haben verschiedene Formen, auch bei dir. Vorn schneiden sie, hinten mahlen sie.
           - text: Die Katze reißt Fleisch, die Kuh mahlt Gras. Die Zahnform passt zur Nahrung.
             correct: true
             info: Richtig. Die Form eines Zahns passt zu dem, was er tun muss.
           - text: Die Zähne der Kuh sind kleiner, weil Kühe weniger essen als Katzen.
             correct: false
             info: Kühe fressen sehr viel. Die breiten Zähne brauchen sie zum Mahlen von Gras.
-          - text: Alle Zähne haben die gleiche Form, der Unterschied kommt nur von der Größe des Tiers.
-            correct: false
-            info: Zähne haben verschiedene Formen, auch bei dir. Vorn schneiden sie, hinten mahlen sie.
         explanation: Vom Bau des Zahns kannst du auf seine Aufgabe schließen, auch bei Tieren.
       - type: single-choice
         id: magen-fall
@@ -207,20 +207,20 @@ blocks:
           - text: Im Magen verschwindet das Essen, weil der Körper es sofort braucht.
             correct: false
             info: Essen verschwindet nicht. Es wird Schritt für Schritt zerlegt und geht erst im Dünndarm ins Blut.
-          - text: Im Magen wird nur geknetet. Erst im Dünndarm gehen Bausteine ins Blut.
+          - text: Im Magen wird vor allem geknetet und gemischt. Erst im Dünndarm gehen Bausteine ins Blut.
             correct: true
-            info: Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
+            info: Richtig. Der Magen mischt und knetet, und der Magensaft fängt an, Eiweiß zu zerlegen. Die Aufnahme ins Blut passiert erst im Dünndarm.
           - text: Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter.
             correct: false
             info: Im Dickdarm wird dem Rest vor allem Wasser entzogen. Die Bausteine werden schon im Dünndarm aufgenommen.
-        explanation: Der Magen knetet, der Dünndarm nimmt auf.
+        explanation: Der Magen knetet und mischt, der Dünndarm nimmt auf.
       - type: single-choice
         id: duenndarm-kurz
         text: Angenommen, der Dünndarm eines Menschen wäre nur halb so lang. Was wäre die Folge?
         options:
           - text: Nichts, der Magen nimmt die restlichen Nährstoffe auf.
             correct: false
-            info: Der Magen nimmt kaum Nährstoffe auf. Er knetet nur den Brei.
+            info: Der Magen nimmt kaum Nährstoffe auf. Er knetet und mischt den Brei.
           - text: Das Essen würde schneller verdaut, und es ginge trotzdem alles ins Blut.
             correct: false
             info: Schneller heißt nicht besser. Mit weniger Darmwand bleibt weniger Zeit und Platz zum Aufnehmen.

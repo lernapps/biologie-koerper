@@ -174,6 +174,17 @@ blocks:
           - left: Gelenkpfanne
             right: nimmt den Gelenkkopf des anderen Knochens auf
         explanation: Knorpel und Schmiere sorgen für wenig Reibung, die Kapsel hält das Gelenk zusammen, und die Pfanne gibt dem Kopf Halt.
+      - type: matching
+        id: band-sehne
+        text: Was verbindet was? Ordne zu.
+        pairs:
+          - left: Band
+            right: verbindet einen Knochen mit einem Knochen
+          - left: Sehne
+            right: verbindet einen Muskel mit einem Knochen
+          - left: Gelenkkapsel
+            right: umschließt das Gelenk und hält die Schmiere darin
+        explanation: Ein Band hält Knochen zusammen, eine Sehne überträgt den Zug des Muskels, und die Kapsel schließt das Gelenk ein.
       - type: single-choice
         id: schulter-ellbogen
         text: Jona kann den Arm in der Schulter in jede Richtung bewegen, den Ellbogen aber nur beugen und strecken. Was erklärt den Unterschied?
@@ -190,18 +201,18 @@ blocks:
         explanation: Die Form des Gelenks bestimmt, wie es sich bewegt.
       - type: single-choice
         id: lampe-gelenk
-        text: Eine Schreibtischlampe lässt sich mit einem Gelenk aus Kugel und Pfanne in alle Richtungen drehen. Welches Gelenk im Körper ist ähnlich gebaut?
+        text: Ein Kamerastativ lässt sich mit einem Gelenk in alle Richtungen schwenken und drehen. Welches Gelenk im Körper kann das auch?
         options:
           - text: das Kniegelenk, weil es sich beugen lässt
             correct: false
             info: Das Knie ist ein Scharniergelenk. Es klappt nur auf und zu und kann nicht kreisen.
-          - text: das Hüftgelenk, weil auch dort eine Kugel in einer Pfanne liegt
+          - text: das Hüftgelenk, denn dort kann sich das Bein in alle Richtungen bewegen
             correct: true
-            info: Richtig. Ein Kugelgelenk lässt sich wie die Lampe in alle Richtungen bewegen.
+            info: Richtig. Die Hüfte ist ein Kugelgelenk. Ein runder Kopf in einer Pfanne lässt Bewegung in alle Richtungen zu.
           - text: das Gelenk in der Mitte des Fingers, weil es sich bewegt
             correct: false
             info: Die Gelenke zwischen den Fingergliedern sind Scharniergelenke. Sie klappen nur auf und zu.
-        explanation: Wer einen Kugelkopf in einer Pfanne sieht, kann auf Beweglichkeit in alle Richtungen schließen.
+        explanation: Wer ein Gelenk sieht, das in alle Richtungen beweglich ist, kann auf einen runden Kopf in einer Pfanne schließen.
       - type: multiple-choice
         id: scharniergelenke
         text: Welche Gelenke sind Scharniergelenke? Du erkennst sie daran, wie sie sich bewegen.

@@ -30,8 +30,8 @@ Jede Seite übt genau eine Kompetenz (`competencies:` im Kopf der Seite). Ids un
    - `ausgewogene-ernaehrung` · `energie-und-ernaehrung/ausgewogene-ernaehrung`: Ich kann eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie gesund ist.
 
 Übungen je Seite (id, Art; `★` = verlangt mehr als Wiedergabe):
-- `skelett`: teile-benennen (matching, Bild), kopf-sturz ★ (single-choice), was-schuetzt-was ★ (matching, Fälle), bruch-heilt ★ (single-choice), knochen-dick ★ (single-choice, neuer Fall), knochen-baby ★ (single-choice)
-- `gelenke`: gelenkteile-benennen (matching, Bild), gelenkteile-aufgaben (matching), schulter-ellbogen ★ (single-choice), scharniergelenke ★ (multiple-choice), gelenk-trocken ★ (single-choice), lampe-gelenk ★ (single-choice, neuer Fall)
+- `skelett`: teile-benennen (matching, Bild), bau-grund ★ (matching), kopf-sturz ★ (single-choice), was-schuetzt-was ★ (matching, Fälle), bruch-heilt ★ (single-choice), knochen-dick ★ (single-choice, neuer Fall), knochen-baby ★ (single-choice)
+- `gelenke`: gelenkteile-benennen (matching, Bild), gelenkteile-aufgaben (matching), band-sehne (matching), schulter-ellbogen ★ (single-choice), scharniergelenke ★ (multiple-choice), gelenk-trocken ★ (single-choice), lampe-gelenk ★ (single-choice, neuer Fall)
 - `gegenspielerprinzip`: armmodell ★ (Komponente ArmModell), klettern ★, beuger-drueckt ★ (single-choice), knie-gegenspieler ★ (single-choice, neuer Fall), teile-zuordnen (matching), beugen-schritte (ordering, ordering+)
 - `naehrstoffe`: aufgaben-zuordnen (matching), packungen-deuten ★ (matching mit Tabelle), fett-kj ★ (generated), rucksack-bergtour ★ (single-choice, neuer Fall), vitamine-tablette ★, ballaststoffe-urteil ★ (single-choice)
 - `naehrstoffnachweise`: nachweislabor ★ (Komponente NachweisLabor), schritte-ordnen (ordering), kontrolle-wasser ★, ergebnis-deuten ★, fehlschluss ★ (single-choice)

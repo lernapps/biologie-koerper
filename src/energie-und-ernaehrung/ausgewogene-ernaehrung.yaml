@@ -129,17 +129,17 @@ blocks:
               seed: 1
       - type: single-choice
         id: calcium-kiosk
-        text: Der Kiosk bietet Käsebrote an. Für welchen Teil des Körpers ist das Calcium darin besonders wichtig?
+        text: Selin trinkt keine Milch und isst keinen Käse und Joghurt. Für welchen Teil des Körpers kann ihr auf Dauer etwas fehlen?
         options:
-          - text: für die Knochen und Zähne, die durch Calcium hart und fest werden
+          - text: für die Muskeln, weil sie nur aus Milch aufgebaut werden
+            correct: false
+            info: Muskeln bestehen zu einem großen Teil aus Eiweiß. Das steckt auch in Linsen, Eiern und Fisch.
+          - text: für die Knochen und Zähne, denn Milchprodukte liefern viel Calcium
             correct: true
-            info: Richtig. Calcium ist ein Baustoff für Knochen und Zähne.
-          - text: für die Muskeln, weil Calcium sie aufbaut
+            info: Richtig. Calcium macht Knochen und Zähne hart. Es steckt auch in anderen Lebensmitteln, zum Beispiel in grünem Gemüse. Wichtig ist darum eine gute Mischung.
+          - text: für den Darm, weil nur Milch Ballaststoffe enthält
             correct: false
-            info: Muskeln bestehen vor allem aus Eiweiß. Calcium ist vor allem für Knochen und Zähne wichtig.
-          - text: für den Darm, weil Calcium Ballaststoffe enthält
-            correct: false
-            info: Calcium ist kein Ballaststoff. Ballaststoffe stecken in Pflanzen wie Vollkornbrot und Gemüse.
+            info: Ballaststoffe stecken in Pflanzen wie Vollkornbrot und Gemüse, nicht in Milch.
         explanation: Für jeden Teil des Körpers braucht es bestimmte Nährstoffe. Calcium gehört zu Knochen und Zähnen.
       - type: single-choice
         id: nur-nudeln

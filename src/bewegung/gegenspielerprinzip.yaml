@@ -66,8 +66,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein **Muskel** kann sich zusammenziehen. Dann wird er kürzer und dicker und zieht. Er kann nicht drücken. Für
-          jede Richtung braucht ein Gelenk darum einen eigenen Muskel. Die zwei Muskeln arbeiten **gegeneinander**:
+          Ein **Muskel** kann sich zusammenziehen. Die zwei Muskeln, die ein Gelenk bewegen, arbeiten **gegeneinander**:
           Sie sind **Gegenspieler**.
       - type: text
         text: |
@@ -78,7 +77,7 @@ blocks:
 
           **Wie eine Sehne gebaut ist.** Ein Muskel ist weich und gibt nach. Eine Sehne ist dagegen ein fester, kaum
           dehnbarer Strang. Darum geht der ganze Zug des Muskels auf den Knochen über und nichts geht verloren. Eine Sehne
-          ist dünn. Darum kann ein Muskel weit vom Gelenk entfernt liegen: Die Muskeln, die deine Finger bewegen, sitzen
+          ist viel schmaler als der Muskel. Darum kann ein Muskel weit vom Gelenk entfernt liegen: Die Muskeln, die deine Finger bewegen, sitzen
           zum großen Teil im Unterarm, und ihre Sehnen laufen bis zu den Fingern.
       - type: table
         caption: Das Zusammenspiel am Ellbogen
@@ -166,9 +165,9 @@ blocks:
         id: beuger-drueckt
         text: Mia sagt, nach dem Beugen drücke der Beuger den Arm wieder gerade. Was ist an ihrer Aussage falsch?
         options:
-          - text: Der Arm streckt sich ganz von allein, dafür braucht man keinen Muskel.
+          - text: Der Beuger kann auch drücken, wenn er sich stark genug zusammenzieht.
             correct: false
-            info: Wenn der Arm hängt, zieht er von allein nach unten. Gegen einen Widerstand, zum Beispiel beim Werfen, muss der Strecker ziehen.
+            info: Ein Muskel kann sich nur zusammenziehen, er kann nie drücken, auch wenn er sehr stark ist. Zum Strecken zieht der Strecker.
           - text: Der Beuger ist für das Strecken zu schwach.
             correct: false
             info: Es liegt nicht an der Kraft. Ein Muskel kann nie drücken, auch ein starker nicht.
@@ -178,17 +177,17 @@ blocks:
         explanation: Muskeln können nur ziehen. Für das Gegenteil braucht der Körper den Gegenspieler.
       - type: single-choice
         id: knie-gegenspieler
-        text: Selin kickt einen Ball. Ein Muskel an der Vorderseite ihres Oberschenkels zieht sich zusammen und streckt das Knie. Welcher Muskel bringt das Knie danach wieder zum Beugen?
+        text: Selin kickt einen Ball. Ein Muskel an der Vorderseite ihres Oberschenkels zieht sich zusammen und streckt das Knie. Welcher Muskel beugt das Knie danach wieder?
         options:
-          - text: ein Muskel an der Rückseite des Oberschenkels, denn er zieht in die andere Richtung
-            correct: true
-            info: Richtig. Auch am Knie arbeiten zwei Muskeln gegeneinander, einer vorn und einer hinten.
           - text: derselbe Muskel an der Vorderseite, er drückt das Knie zurück
             correct: false
             info: Ein Muskel kann nur ziehen. Zum Beugen braucht das Knie einen anderen Muskel.
-          - text: keiner, denn das Knie beugt sich von allein
+          - text: ein Muskel an der Rückseite des Oberschenkels, denn er zieht in die andere Richtung
+            correct: true
+            info: Richtig. Auch am Knie arbeiten zwei Muskeln gegeneinander, einer vorn und einer hinten.
+          - text: ein Muskel im Fuß, denn der liegt am weitesten vom Knie entfernt
             correct: false
-            info: Ein Gelenk bewegt sich nicht von selbst. Jede Richtung braucht einen Muskel, der zieht.
+            info: Der Gegenspieler liegt am selben Gelenk auf der anderen Seite. Wie weit er entfernt ist, spielt keine Rolle.
         explanation: Zu jedem Muskel gehört ein Gegenspieler, der in die andere Richtung zieht, auch am Knie.
       - type: matching
         id: teile-zuordnen
