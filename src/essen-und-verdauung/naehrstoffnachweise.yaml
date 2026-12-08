@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nährstoffe nachweisen
+description: "Stärke mit Iodlösung und Fett mit der Fettfleckprobe in Lebensmitteln nachweisen und das Ergebnis festhalten."
+competencies: [naehrstoffnachweise]
+scope: |
+  Mit einem Nachweis findet man heraus, ob ein Lebensmittel einen Nährstoff enthält. Stärke, ein Kohlenhydrat, weist man
+  mit Iod-Kaliumiodid-Lösung nach: Die braune Lösung färbt sich mit Stärke blauviolett, sonst bleibt sie gelbbraun. Das
+  Experiment darf nur mit der Lehrkraft und mit Schutzbrille gemacht werden. Fett weist man mit der Fettfleckprobe
+  nach: Ein Fleck auf Papier, der gegen das Licht durchscheinend ist, zeigt Fett. Traubenzucker (Glucose) weist man mit einem
+  Teststreifen nach. Ein Experiment hat vier Schritte, in dieser Reihenfolge: Vermutung, Variable, Kontrolle, Ergebnis.
+  Die Variable ist das, was man ändert (hier das Lebensmittel), die Kontrolle ist ein Ansatz, bei dem man weiß, was
+  herauskommt (hier Wasser, das keinen der Nährstoffe enthält), damit man das Ergebnis deuten kann. Eine typische
+  Fehlvorstellung ist, dass Iod alles blau färbt.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Mia möchte es genau wissen: „Ist in Jonas Pausenbrot wirklich Stärke?“ Glauben reicht ihr nicht, sie will es
+          **nachweisen**. Nach dieser Seite kannst du Stärke und Fett in Lebensmitteln nachweisen und dein Ergebnis
+          festhalten. Dabei planst du wie in der Forschung: mit Vermutung, Variable, Kontrolle und Ergebnis.
+  - type: section
+    id: einstieg
+    title: Erst planen, dann testen
+    blocks:
+      - type: table
+        caption: Ein Experiment hat vier Schritte
+        header: [Schritt, Frage, Beispiel von Mia]
+        rowHeaders: true
+        rows:
+          - [Vermutung, "Was glaubst du?", "Im Brot ist Stärke."]
+          - [Variable, "Was änderst du?", "Das Lebensmittel: Brot oder Butter."]
+          - [Kontrolle, "Womit vergleichst du?", "Mit Wasser, in dem keine Stärke ist."]
+          - [Ergebnis, "Was siehst du?", "Das Brot färbt sich blauviolett, das Wasser bleibt gelbbraun."]
+      - type: note
+        title: Zum Mitmachen mit der Lehrkraft
+        blocks:
+          - type: text
+            text: |
+              **Stärke mit Iodlösung:** Das darf nur die Lehrkraft vorbereiten, du trägst eine Schutzbrille. Iodlösung ist
+              braun und färbt Haut und Kleidung. Gelangt etwas auf die Haut, spüle es sofort mit klarem Wasser ab. Entsorgt
+              wird nach Anweisung der Lehrkraft. Tropfe wenige Tropfen auf eine Probe: Mit Stärke wird sie blauviolett.
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              **Fett mit der Fettfleckprobe:** Reibe etwas Butter auf ein Blatt Papier und daneben einen Tropfen Wasser.
+              Lasse es trocknen und halte das Papier gegen das Licht. Wo Fett war, scheint das Papier durch. Der
+              Wasserfleck verschwindet wieder.
+  - type: section
+    id: erklaerung
+    title: Was die Nachweise zeigen
+    blocks:
+      - type: table
+        caption: Drei Nachweise
+        header: [Nährstoff, Nachweis, Ergebnis]
+        rowHeaders: true
+        rows:
+          - [Stärke, "Iodlösung", "blauviolett, sonst gelbbraun"]
+          - [Fett, "Fettfleckprobe", "durchscheinender Fleck"]
+          - [Traubenzucker, "Teststreifen", "der Streifen färbt sich"]
+      - type: definition
+        term: Kontrolle
+        explanation: Die Kontrolle ist ein Ansatz, bei dem du weißt, was herauskommen muss. Mit Wasser siehst du, wie ein Test ohne den Nährstoff aussieht.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Iod färbt nicht alles blau. Es wird nur blauviolett, wenn Stärke da ist.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: vue-component
+        id: nachweislabor
+        component: NachweisLabor
+        props:
+          tasks:
+            - text: "Mia fragt: Enthält Brot Stärke? Plane einen Nachweis, mit dem sie das Ergebnis deuten kann."
+              nutrient: staerke
+              food: brot
+            - text: "Jona fragt: Enthält Butter Fett? Plane einen Nachweis, mit dem er das Ergebnis deuten kann."
+              nutrient: fett
+              food: butter
+            - text: "Selin fragt: Enthält die Kartoffel Stärke? Plane einen Nachweis, mit dem sie das Ergebnis deuten kann."
+              nutrient: staerke
+              food: kartoffel
+            - text: "Mia fragt: Enthält Apfelsaft Traubenzucker? Plane einen Nachweis, mit dem sie das Ergebnis deuten kann."
+              nutrient: zucker
+              food: saft
+          foods: { data: lebensmittel }
+          reagents:
+            - id: iod
+              label: Iodlösung (Stärke)
+              nutrient: staerke
+              positive: blauviolett, hier ist Stärke
+              negative: gelbbraun, hier ist keine Stärke
+            - id: fettfleck
+              label: Fettfleckprobe (Fett)
+              nutrient: fett
+              positive: durchscheinender Fleck, hier ist Fett
+              negative: kein Fleck, hier ist kein Fett
+            - id: glucose
+              label: Teststreifen (Traubenzucker)
+              nutrient: zucker
+              positive: der Streifen färbt sich, hier ist Traubenzucker
+              negative: der Streifen bleibt hell, hier ist kein Traubenzucker
+          messages:
+            wrongReagent: "Dieses Nachweismittel zeigt einen anderen Nährstoff. Überlege, welcher Nährstoff gefragt ist und welcher Nachweis dazu passt."
+            wrongFood: "Du testest nicht das Lebensmittel aus der Frage. Die Variable ist das Lebensmittel, nach dem gefragt wird."
+            noControl: "Dir fehlt die Kontrolle. Ohne Wasser zum Vergleichen weißt du nicht, wie ein Test ohne den Nährstoff aussieht."
+          sampleLabel: Probe
+          reagentLabel: Nachweismittel
+          controlLabel: Kontrolle
+          choose: bitte wählen
+          controlNone: ohne Kontrolle
+          controlWater: mit Wasser als Kontrolle
+          run: Test ausführen
+          resultHeading: Ergebnis des Tests
+          controlWord: Kontrolle
+          notYet: Du hast noch keinen Test ausgeführt.
+        examples:
+          accepted:
+            - answer: { food: brot, reagent: iod, control: wasser }
+              seed: 1
+            - answer: { food: butter, reagent: fettfleck, control: wasser }
+              seed: 2
+          rejected:
+            - answer: { food: brot, reagent: iod, control: keine }
+              seed: 1
+            - answer: { food: brot, reagent: fettfleck, control: wasser }
+              seed: 1
+            - answer: { food: butter, reagent: iod, control: wasser }
+              seed: 1
+      - type: ordering
+        id: schritte-ordnen
+        text: Mia plant ihren Versuch. Bringe die Schritte eines Experiments in die richtige Reihenfolge.
+        items:
+          - Vermutung aufstellen
+          - Variable festlegen
+          - Kontrolle planen
+          - Ergebnis festhalten
+        explanation: Zuerst überlegst du, was du glaubst (Vermutung). Dann legst du fest, was du änderst (Variable) und womit du vergleichst (Kontrolle). Am Ende hältst du fest, was du siehst (Ergebnis).
+      - type: single-choice
+        id: kontrolle-wasser
+        text: Warum macht Mia beim Stärkenachweis auch einen Test mit Wasser?
+        options:
+          - text: Damit sie sieht, wie die Lösung ohne Stärke aussieht.
+            correct: true
+            info: Richtig. Mit Wasser weiß sie, was ohne Stärke herauskommt, und kann das Brot damit vergleichen.
+          - text: Weil Wasser auch Stärke enthält.
+            correct: false
+            info: Wasser enthält keine Stärke. Darum ist es eine gute Kontrolle.
+          - text: Weil man die Iodlösung mit Wasser verdünnen muss, um sie zu sehen.
+            correct: false
+            info: Die Kontrolle ist ein eigener Ansatz zum Vergleichen, kein Verdünnen.
+        explanation: Die Kontrolle zeigt, wie das Ergebnis ohne den Nährstoff aussieht.
+      - type: matching
+        id: nachweis-ergebnis
+        text: Welches Ergebnis zeigt welcher Nachweis?
+        pairs:
+          - left: Iodlösung auf Stärke
+            right: färbt sich blauviolett
+          - left: Fettfleckprobe auf Fett
+            right: durchscheinender Fleck im Papier
+          - left: Teststreifen in Traubenzuckerlösung
+            right: der Streifen färbt sich
+        distractors: [Wasser kocht]
+        explanation: Jeder Nachweis hat sein eigenes Ergebnis. Ohne den Nährstoff bleibt Iodlösung gelbbraun, das Papier hat keinen Fleck und der Streifen bleibt hell.
+      - type: true-false
+        id: iod-alles-blau
+        text: Iodlösung färbt jedes Lebensmittel blau.
+        answer: false
+        explanation: Iodlösung wird nur blauviolett, wenn Stärke da ist. Bei Butter oder Wasser bleibt sie gelbbraun.
+  - type: section
+    id: ausblick
+    title: Mias Ergebnis und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Mias Ergebnis: Das Brot wird blauviolett, das Wasser bleibt gelbbraun. Im Brot ist also Stärke. Und was passiert mit
+          dieser Stärke, wenn Jona sein Brot isst? Darauf antwortet die nächste Seite: Das Nährstoff-Teilchen macht sich auf
+          den Weg durch den Körper.

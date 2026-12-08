@@ -23,6 +23,12 @@ blocks:
     id: einstieg
     title: Erst fühlen, dann bauen
     blocks:
+      - type: figure
+        image: images/gelenk-scharnier.svg
+        alt: Zwei Knochenstücke sind an einem Bolzen verbunden. Ein gebogener Doppelpfeil zeigt, dass sie sich nur auf und zu bewegen lassen.
+        caption: "Der Ellbogen ist ein Scharniergelenk, du kennst es von der letzten Seite. Aber was klappt es auf und zu?"
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
       - type: note
         title: Zum Mitmachen, in der Klasse oder zu Hause
         blocks:
@@ -31,6 +37,22 @@ blocks:
               Lege eine Hand auf die Vorderseite deines Oberarms. Beuge den Arm, als wolltest du Muskeln zeigen: Was
               wird hart? Strecke den Arm nun wieder gerade und taste die Rückseite des Oberarms ab: Was wird hart?
               Dein Oberarm hat vorn und hinten einen Muskel.
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: "Ein neutraler Körperumriss von vorn. Wenn die Ebene Muskeln eingeschaltet ist, sieht man darin die großen Muskeln, am Oberarm den Beuger vorn. Die Ebene Skelett zeigt die Knochen darunter."
+          legend: Blick in den Körper
+          layers:
+            - { id: skelett, label: Skelett }
+            - { id: muskeln, label: Muskeln }
+          shown: [skelett]
+          status: "Du siehst: {layers}."
+          none: nur den Körperumriss
+        nojs: |
+          Ein Körperumriss von vorn. Mit zwei Schaltern blendest du das Skelett und die Muskeln ein. Die Muskeln liegen
+          über den Knochen: am Oberarm liegt vorn der Beuger, auf dem Bauch und an den Beinen liegen große Muskeln.
+      - type: text
+        text: Schalte die Muskeln ein. Welche Muskeln liegen über den Knochen von Arm und Bein?
       - type: note
         title: Ein Armmodell bauen (Pappe und Gummibänder)
         blocks:
