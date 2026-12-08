@@ -1,0 +1,136 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wofür der Körper Energie braucht
+description: "An Beispielen erklären, wofür der Körper Energie braucht, und warum der Bedarf bei Anstrengung steigt."
+competencies: [energiebedarf]
+scope: |
+  Der Körper braucht Energie für Bewegung, für das Wachstum und für die Körperwärme. Auch in Ruhe braucht er Energie,
+  weil die Organe arbeiten und die Körpertemperatur von etwa 37 Grad gehalten wird. Bei Anstrengung, zum Beispiel beim
+  Sport, steigt der Bedarf, weil die Muskeln mehr arbeiten. Kinder und Jugendliche brauchen zusätzlich Energie zum
+  Wachsen. Energie misst man in Kilojoule (kJ) oder Kilokalorien (kcal). Eine Kilokalorie sind etwa 4,2 Kilojoule. Der
+  Energiebedarf ist von Mensch zu Mensch verschieden. Als Richtwert nennt die Deutsche Gesellschaft für Ernährung für
+  Kinder zwischen 10 und 12 Jahren, je nach Bewegung, etwa 1700 bis 2400 Kilokalorien am Tag (etwa 7100 bis 10 000
+  Kilojoule). Eine typische Fehlvorstellung ist, dass man ohne Bewegung keine Energie braucht.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Nach dem Sporttag-Lauf sagt Selin: „Ich habe riesigen Hunger!“ Nach dieser Seite kannst du an Beispielen erklären,
+          wofür der Körper **Energie** braucht und warum der Bedarf bei Anstrengung steigt.
+      - type: table
+        caption: Zwei erfundene Tage von Selin
+        header: [Tag, Was Selin macht, Energiebedarf]
+        rowHeaders: true
+        rows:
+          - [Ruhiger Schultag, "sitzen, schreiben, kurz gehen", "weniger"]
+          - [Sporttag, "laufen, springen, werfen", "mehr"]
+  - type: section
+    id: einstieg
+    title: Wohin geht die Energie?
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Lege nach einem Lauf eine Hand auf die Haut an deinem Arm. Spürst du, dass dir warm ist? Dein Körper
+              erzeugt Wärme, wenn die Muskeln arbeiten. Diese Wärme ist ein Teil der Energie.
+  - type: section
+    id: erklaerung
+    title: Drei Dinge, für die der Körper Energie braucht
+    blocks:
+      - type: table
+        caption: Wofür der Körper Energie braucht
+        header: [Wofür, Beispiel]
+        rowHeaders: true
+        rows:
+          - [Bewegung, "Die Muskeln brauchen Energie beim Rennen, Springen und Werfen."]
+          - [Wachstum, "Kinder wachsen. Neue Knochen, Muskeln und Haut brauchen Energie und Baustoffe."]
+          - [Körperwärme, "Der Körper hält eine Temperatur von etwa 37 °C, auch wenn es draußen kalt ist."]
+      - type: definition
+        term: Energie
+        explanation: Energie braucht der Körper, damit er sich bewegen, wachsen und warm bleiben kann. Man misst sie in Kilojoule (kJ) oder Kilokalorien (kcal).
+      - type: text
+        text: |
+          Auch wer still sitzt, braucht Energie, denn die Organe arbeiten immer. Bei Anstrengung steigt der Bedarf, weil die
+          Muskeln viel mehr arbeiten. Eine Kilokalorie sind etwa 4,2 Kilojoule. Wie viel Energie Kinder in deinem Alter
+          ungefähr brauchen, ist verschieden: Der Richtwert liegt zwischen etwa 1700 und 2400 Kilokalorien am Tag, je nachdem,
+          wie viel sie sich bewegen und wie schnell sie wachsen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Der Bedarf ist von Mensch zu Mensch verschieden. Zahlen wie diese sind nur Richtwerte.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: multiple-choice
+        id: wofuer-energie
+        text: Wofür braucht der Körper Energie?
+        options:
+          - text: für Bewegung
+            correct: true
+            info: Richtig. Die Muskeln brauchen Energie, wenn sie arbeiten.
+          - text: für das Wachstum
+            correct: true
+            info: Richtig. Neue Körperteile aufbauen braucht Energie und Baustoffe.
+          - text: für die Körperwärme
+            correct: true
+            info: Richtig. Der Körper hält von selbst eine Temperatur von etwa 37 °C.
+          - text: nur beim Sport
+            correct: false
+            info: Auch in Ruhe braucht der Körper Energie, weil die Organe immer arbeiten.
+        explanation: Bewegung, Wachstum und Körperwärme brauchen Energie. Und auch in Ruhe verbraucht der Körper welche.
+      - type: ordering
+        id: aktivitaeten-ordnen
+        text: Ordne diese Tätigkeiten von Jona nach dem Energiebedarf, vom kleinsten zum größten.
+        items:
+          - im Sitzen ein Buch lesen
+          - langsam gehen
+          - schnell rennen
+        explanation: Je mehr die Muskeln arbeiten, desto mehr Energie braucht der Körper. Beim schnellen Rennen arbeiten sie am meisten.
+      - type: true-false
+        id: ohne-bewegung
+        text: Wenn Selin den ganzen Tag still sitzt, braucht ihr Körper keine Energie.
+        answer: false
+        explanation: Auch im Sitzen arbeiten die Organe und der Körper hält seine Wärme. Darum braucht er immer Energie, nur weniger als beim Sport.
+      - type: single-choice
+        id: sporttag-bedarf
+        text: Am Sporttag laufen und springen Jona und Selin viel. Was ändert sich im Vergleich zu einem ruhigen Schultag?
+        options:
+          - text: Ihr Energiebedarf steigt.
+            correct: true
+            info: Richtig. Die Muskeln arbeiten mehr und brauchen mehr Energie.
+          - text: Ihr Energiebedarf sinkt.
+            correct: false
+            info: Beim Sport arbeiten die Muskeln mehr, der Bedarf sinkt dabei nicht.
+          - text: Ihr Energiebedarf bleibt gleich.
+            correct: false
+            info: Bei mehr Bewegung braucht der Körper mehr Energie als an einem ruhigen Tag.
+        explanation: Mehr Bewegung heißt mehr Energiebedarf.
+      - type: generated
+        id: kcal-in-kj
+        given:
+          kcal: { oneOf: [100, 150, 200, 250, 300, 400] }
+        task:
+          text: "Auf Mias Müsliriegel steht: {{kcal}} kcal. Wie viele Kilojoule (kJ) sind das ungefähr? Rechne mit 1 kcal ≈ 4,2 kJ."
+        answer: { value: "kcal * 42 / 10", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "kcal"
+            message: Du hast die Zahl nicht umgerechnet. Eine Kilokalorie ist mehr als ein Kilojoule, nämlich etwa 4,2.
+          - value: "kcal * 10 / 42"
+            message: Du hast geteilt statt multipliziert. Kilojoule sind kleiner als Kilokalorien, darum ist die Zahl in kJ größer.
+        hint: Nimm die Zahl der Kilokalorien mal 4,2.
+        steps:
+          - "$\\text{{{kcal}} kcal} \\cdot 4{,}2 = {{answer}}\\text{ kJ}$, also etwa {{answer}} kJ."
+  - type: section
+    id: ausblick
+    title: Selins Hunger und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Selins Hunger nach dem Lauf hat einen Grund: Ihre Muskeln haben viel Energie gebraucht. Was gehört auf einen Teller,
+          der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der nächsten Seite.

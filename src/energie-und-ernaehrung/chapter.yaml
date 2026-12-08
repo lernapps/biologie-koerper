@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Energiebedarf und ausgewogene Ernährung
+summary: |
+  Beim Sporttag laufen, springen und werfen alle. Wofür braucht der Körper dabei Energie, und was gehört auf einen Teller,
+  der satt macht und Kraft gibt? In diesem Kapitel geht es um den Energiebedarf und um die Frage, wie ein
+  ausgewogenes Essen zusammengestellt ist.
+pages: [energiebedarf, ausgewogene-ernaehrung]

@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ausgewogen essen
+description: "Eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie gesund ist."
+competencies: [ausgewogene-ernaehrung]
+scope: |
+  Ausgewogen essen heißt abwechslungsreich essen. Die Lebensmittel lassen sich in Gruppen einteilen: Getreide und
+  Kartoffeln liefern Kohlenhydrate und Energie, Gemüse und Obst liefern Vitamine, Mineralstoffe und Ballaststoffe, Milch
+  und Milchprodukte liefern Eiweiß und Calcium, Fleisch, Fisch, Eier und Hülsenfrüchte liefern Eiweiß, Fette und Öle
+  braucht der Körper in kleinen Mengen, und Getränke, am besten Wasser, brauchen Kinder jeden Tag reichlich. Eine
+  ausgewogene Mahlzeit hat von mehreren dieser Gruppen etwas. Kein Lebensmittel ist allein gut oder schlecht, es kommt auf
+  die Mischung an. Auch Süßes kann zu einer ausgewogenen Ernährung gehören, in kleinen Mengen. Ein Urteil begründet man
+  mit Fakten (was man prüfen kann, zum Beispiel was ein Lebensmittel enthält) und trennt sie von Wertungen (was man gut
+  findet). Am Ende der Seite urteilen die Lernenden über einen erfundenen Pausenkiosk mit Gründen für und gegen.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: figure
+        image: images/klasse-6b-kiosk.svg
+        alt: "Ein Pausenkiosk mit Holztheke und rot-weißer Markise, im Regal Äpfel, Brezeln und Flaschen. Davor Selin im orangen und Mia im gelben Shirt, daneben Frau Berg mit Trillerpfeife."
+        caption: Beim Sporttag gibt es einen Pausenkiosk. Frau Berg, Selin und Mia überlegen, was dort angeboten werden soll.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Frau Berg fragt die Klasse: „Was sollen wir am Sporttag anbieten, damit alle Kraft haben?“ Nach dieser Seite kannst du
+          eine **ausgewogene** Mahlzeit zusammenstellen und begründen, warum sie gesund ist.
+  - type: section
+    id: einstieg
+    title: Erst zusammenstellen, dann begründen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Schaut zusammen im Klassenzimmer auf ein Bild von vielen Lebensmitteln oder in einen Prospekt vom Supermarkt.
+              Sortiert die Lebensmittel in eure Gruppen: Was ist Getreide, was Gemüse, was Milch? Welche Gruppe ist am größten?
+  - type: section
+    id: erklaerung
+    title: Was ausgewogen heißt
+    blocks:
+      - type: table
+        caption: Die Gruppen der Lebensmittel
+        header: [Gruppe, Was sie liefert, Beispiele]
+        rowHeaders: true
+        rows:
+          - [Getreide und Kartoffeln, "Kohlenhydrate und Energie", "Brot, Nudeln, Kartoffeln"]
+          - [Gemüse und Obst, "Vitamine, Mineralstoffe, Ballaststoffe", "Salat, Möhren, Äpfel"]
+          - [Milch und Milchprodukte, "Eiweiß und Calcium für Knochen", "Milch, Joghurt, Käse"]
+          - ["Eier, Hülsenfrüchte, Fisch und Fleisch", "Eiweiß für die Muskeln", "Ei, Linsen, Fisch"]
+          - [Fette und Öle, "viel Energie, in kleinen Mengen", "Öl, Butter"]
+          - [Getränke, "Wasser, das der Körper jeden Tag braucht", "Wasser, Tee, verdünnter Saft"]
+      - type: definition
+        term: ausgewogen
+        explanation: Eine Mahlzeit ist ausgewogen, wenn sie abwechslungsreich ist und von mehreren Lebensmittelgruppen etwas hat.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Kein Lebensmittel ist für sich allein gut oder schlecht. Es kommt auf die Mischung an.
+      - type: note
+        title: Fakt oder Wertung?
+        blocks:
+          - type: text
+            text: |
+              Ein **Fakt** kannst du prüfen: „Ein Apfel enthält Vitamine.“ Eine **Wertung** ist deine Meinung: „Äpfel schmecken
+              am besten.“ Ein gutes Urteil nennt Gründe, die auf Fakten beruhen, und sagt, was dafür und was dagegen spricht.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: vue-component
+        id: tagesteller
+        component: Tagesteller
+        props:
+          tasks:
+            - text: "Jona hat Sporttag und hat Hunger. Lege einen Teller zusammen, auf dem Getreide, Gemüse und Eiweiß etwas haben."
+              vegetarian: false
+              needs: [getreide, gemuese, eiweiss]
+            - text: "Selin isst kein Fleisch und keinen Fisch. Lege einen Teller für sie zusammen, auf dem Getreide, Gemüse und Eiweiß etwas haben."
+              vegetarian: true
+              needs: [getreide, gemuese, eiweiss]
+            - text: "Mia möchte nach dem Lauf einen Teller mit Milch, Obst und Getreide. Lege ihn zusammen."
+              vegetarian: false
+              needs: [getreide, obst, milch]
+            - text: "Frau Berg will ein Mittagessen für die Klasse, das vegetarisch ist und Getreide, Gemüse und Eiweiß enthält. Lege einen Teller zusammen."
+              vegetarian: true
+              needs: [getreide, gemuese, eiweiss]
+          foods: { data: teller }
+          groups:
+            getreide: Getreide und Kartoffeln
+            gemuese: Gemüse
+            obst: Obst
+            eiweiss: Eiweiß
+            milch: Milch
+            fett: Fette und Öle
+            getraenk: Getränke
+          messages:
+            missing: "Auf dem Teller fehlt noch etwas aus der Gruppe: {group}. Schau auf die Gruppen in der Aufgabe."
+            meat: "Auf dem Teller liegt {food}. Der Teller soll aber ohne Fleisch und Fisch sein."
+            empty: "Der Teller ist noch leer. Lege Lebensmittel darauf."
+          listHeading: Lebensmittel
+          plateHeading: Auf dem Teller
+          covers: "Der Teller hat etwas aus: {groups}."
+          none: noch nichts
+          energy: "Die Energie der Lebensmittel auf dem Teller: {kcal} kcal, das sind etwa {kj} kJ."
+          addLabel: "{food} auf den Teller legen"
+          removeLabel: "{food} vom Teller nehmen"
+        examples:
+          accepted:
+            - answer: { foods: [vollkornbrot, gemuese, ei] }
+              seed: 1
+            - answer: { foods: [nudeln, salat, linsen, wasser] }
+              seed: 2
+            - answer: { foods: [vollkornbrot, apfel, joghurt] }
+              seed: 3
+          rejected:
+            - answer: { foods: [wasser] }
+              seed: 1
+            - answer: { foods: [vollkornbrot, gemuese, haehnchen] }
+              seed: 2
+            - answer: { foods: [] }
+              seed: 1
+      - type: matching
+        id: gruppen-aufgaben
+        text: Welche Lebensmittelgruppe passt zu welcher Aufgabe im Körper?
+        pairs:
+          - left: Getreide und Kartoffeln
+            right: liefern Kohlenhydrate und damit Energie
+          - left: Gemüse und Obst
+            right: liefern Vitamine und Ballaststoffe
+          - left: Milch und Milchprodukte
+            right: liefern Calcium für Knochen und Zähne
+          - left: Eier und Hülsenfrüchte
+            right: liefern Eiweiß für die Muskeln
+        explanation: Jede Gruppe liefert etwas anderes. Darum ist eine Mischung aus mehreren Gruppen ausgewogen.
+      - type: true-false
+        id: suesses-weg
+        text: Wer ausgewogen isst, muss Süßes ganz weglassen.
+        answer: false
+        explanation: Auch Süßes kann zu einer ausgewogenen Ernährung gehören, in kleinen Mengen. Wichtig ist, dass der Rest abwechslungsreich ist.
+      - type: single-choice
+        id: warum-ausgewogen
+        text: "Selin hat Nudeln, Salat und Linsen auf dem Teller. Ihre Begründung: „Der Teller ist ausgewogen.“ Welcher Grund passt?"
+        options:
+          - text: Er hat Getreide, Gemüse und Eiweiß und ist damit abwechslungsreich.
+            correct: true
+            info: Richtig. Von drei verschiedenen Lebensmittelgruppen ist etwas dabei.
+          - text: Er ist ausgewogen, weil er viel Energie hat.
+            correct: false
+            info: Viel Energie allein macht noch keinen ausgewogenen Teller. Es kommt auf die Mischung der Gruppen an.
+          - text: Er ist ausgewogen, weil er gut schmeckt.
+            correct: false
+            info: Geschmack ist eine Wertung. Für „ausgewogen“ zählt, was auf dem Teller liegt, also ein Fakt.
+        explanation: Ein ausgewogener Teller hat von mehreren Gruppen etwas. Das lässt sich prüfen, ist also ein Fakt.
+      - type: open-task
+        id: kiosk-urteil
+        task: |
+          Frau Berg fragt: „Was soll der Pausenkiosk beim Sporttag anbieten?“ Zur Auswahl stehen Brezeln, Äpfel,
+          Schokoriegel, Wasser und Saftschorle. Schreibe dein Urteil in zwei bis fünf Sätzen. Nenne mindestens einen Fakt, eine
+          Wertung und was dafür und was dagegen spricht.
+        points:
+          - text: "Ich nenne mindestens einen Fakt, den man prüfen kann (zum Beispiel was ein Lebensmittel enthält)."
+            source: /energie-und-ernaehrung/ausgewogene-ernaehrung/#erklaerung
+          - text: "Ich sage, was meine Wertung ist und was ein Fakt."
+            source: /energie-und-ernaehrung/ausgewogene-ernaehrung/#erklaerung
+          - text: "Ich nenne etwas, das für mein Urteil spricht, und etwas, das dagegen spricht."
+            source: /energie-und-ernaehrung/ausgewogene-ernaehrung/#erklaerung
+          - text: "Ich begründe mein Urteil mit ganzen Sätzen (weil …, darum …)."
+            kind: form
+        solution: |
+          Ein mögliches Urteil: „Der Kiosk sollte Äpfel, Brezeln und Wasser anbieten und zum Beispiel einige Schokoriegel
+          dazu legen. Fakt: Brezeln liefern Kohlenhydrate und damit Energie für den Sport, Äpfel enthalten Vitamine und
+          Ballaststoffe, und beim Sport braucht der Körper viel Wasser. Wertung: Ich finde Äpfel und Brezeln dafür am besten.
+          Dafür spricht, dass die Gruppen abwechslungsreich sind. Dagegen spricht, dass nicht alle Äpfel mögen. Ein kleines
+          Stück Süßes kann dabei sein, wenn der Rest abwechslungsreich ist.“ Es gibt keine einzige richtige Antwort. Wichtig sind
+          die Gründe.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Der Pausenkiosk steht, und die Klasse 6b hat ihre Gründe. Du weißt jetzt, wofür der Körper Energie braucht, was in
+          einem ausgewogenen Teller steckt und wie du ein Urteil mit Fakten begründest. Von den Knochen über das Essen bis zum
+          Teller: So hängt dein Körper mit dem zusammen, was du isst.

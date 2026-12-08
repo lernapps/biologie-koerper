@@ -1,0 +1,185 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Weg der Nahrung
+description: "Den Weg der Nahrung durch die Verdauungsorgane beschreiben und erklären, was in jedem Organ geschieht."
+competencies: [verdauungsorgane]
+scope: |
+  Die Nahrung geht durch die Verdauungsorgane. Im Mund zerkleinern die Zähne sie, und der Speichel macht sie feucht. Die
+  Speiseröhre drückt den Bissen mit Muskeln in den Magen. Im Magen wird der Bissen mit Magensaft zu einem Brei geknetet.
+  Im Dünndarm wird der Brei in kleinste Bausteine zerlegt, die durch die Darmwand ins Blut gehen. Leber und
+  Bauchspeicheldrüse liefern dem Dünndarm Säfte. Im Dickdarm wird dem Rest Wasser entzogen. Der Rest wird ausgeschieden.
+  Der Dünndarm ist mit 3 bis 5 Metern länger als der Dickdarm mit etwa 1,5 Metern, aber dünner. Der ganze Weg dauert ein
+  bis zwei Tage. Nahrung verschwindet nicht im Magen, und die Nährstoffe gehen nicht im Magen, sondern im Dünndarm ins
+  Blut. Das Nährstoff-Teilchen aus Jonas Pausenbrot wird auf dem Weg immer kleiner.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jona hat sein Brot gegessen. Das Nährstoff-Teilchen macht sich auf den Weg durch seinen Körper. Nach dieser Seite
+          kannst du den Weg der Nahrung durch die **Verdauungsorgane** beschreiben und sagen, was in jedem Organ passiert.
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: "Ein neutraler Körperumriss von vorn. Wenn die Ebene Verdauung eingeschaltet ist, sieht man darin die Verdauungsorgane: Mund, Speiseröhre, Magen, Leber, Dünndarm und Dickdarm."
+          legend: Blick in den Körper
+          layers:
+            - { id: verdauung, label: Verdauungsorgane }
+          shown: []
+          status: "Du siehst: {layers}."
+          none: nur den Körperumriss
+        nojs: |
+          Ein Körperumriss von vorn. Mit einem Schalter blendest du die Verdauungsorgane ein: Mund, Speiseröhre, Magen,
+          Leber, Dünndarm und Dickdarm im Rumpf.
+      - type: text
+        text: Schalte die Verdauungsorgane ein. Wo im Körper liegen sie, und wie lang ist der Weg vom Mund bis ganz unten?
+  - type: section
+    id: einstieg
+    title: Erst schmecken, dann verfolgen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Kaue ein Stück Brot ein bis zwei Minuten, ohne es zu schlucken. Wie schmeckt es am Anfang, und wie später?
+              Es schmeckt nach einer Weile süßlich. Schon im Mund wird ein Teil der Stärke in Zucker zerlegt.
+  - type: section
+    id: erklaerung
+    title: Der Weg durch den Körper
+    blocks:
+      - type: labelled-figure
+        image: images/verdauung-vorne.svg
+        alt: "Die Verdauungsorgane im Körper von vorn. 1 Mund am Kopf, 2 Speiseröhre als langer Schlauch im Hals und in der Brust, 3 Magen links im Bauch, 4 Leber rechts im Bauch, 5 Dünndarm in Schlingen in der Bauchmitte, 6 Dickdarm als Rahmen um den Dünndarm, 7 Enddarm ganz unten."
+        caption: "Die Verdauungsorgane in der Reihenfolge des Weges, von oben nach unten. Die Leber hilft dem Dünndarm, die Nahrung kommt nicht durch sie hindurch."
+        legend: true
+        labels:
+          - { marker: "1", x: 42.8, y: 18.9, text: Mund }
+          - { marker: "2", x: 50.4, y: 40, text: Speiseröhre }
+          - { marker: "3", x: 61.8, y: 57.8, text: Magen }
+          - { marker: "4", x: 37.1, y: 58.3, text: Leber }
+          - { marker: "5", x: 53.3, y: 77.8, text: Dünndarm }
+          - { marker: "6", x: 32.2, y: 76.7, text: Dickdarm }
+          - { marker: "7", x: 50.1, y: 95.3, text: Enddarm }
+        source: "Digestive system without labels.svg von Mariana Ruiz Villarreal (LadyofHats) und Jmarchn, Wikimedia Commons (File:Digestive_system_without_labels.svg); auf breitere Fläche gesetzt, Zahlen gerundet"
+        licence: gemeinfrei
+      - type: table
+        caption: Was in jedem Organ geschieht
+        header: [Organ, Was geschieht, Das Teilchen]
+        rowHeaders: true
+        rows:
+          - [Mund, "Die Zähne zerkleinern das Brot, der Speichel macht es feucht.", "ein Bissen"]
+          - [Speiseröhre, "Muskeln drücken den Bissen nach unten.", "ein Bissen"]
+          - [Magen, "Der Magen knetet den Bissen mit Magensaft zu Brei.", "ein Brei"]
+          - [
+              Dünndarm,
+              "Der Brei wird in kleinste Bausteine zerlegt. Sie gehen durch die Darmwand ins Blut.",
+              "kleinste Bausteine",
+            ]
+          - [Dickdarm, "Dem Rest wird Wasser entzogen.", "ein Rest"]
+      - type: definition
+        term: Verdauung
+        explanation: Verdauung heißt, dass die Nahrung auf ihrem Weg durch den Körper in kleine Bausteine zerlegt wird, die der Körper aufnehmen kann.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Der Dünndarm ist 3 bis 5 Meter lang, der Dickdarm etwa 1,5 Meter. Der ganze Weg dauert ein bis zwei Tage.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: organe-benennen
+        text: Ordne jedem Verdauungsorgan im Bild seinen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/verdauung-vorne.svg
+            alt: "Die Verdauungsorgane im Körper von vorn. 1 Mund, 2 Speiseröhre, 3 Magen, 5 Dünndarm, 6 Dickdarm."
+            caption: Die Verdauungsorgane mit fünf nummerierten Teilen. Die Nummern sind dieselben wie oben.
+            legend: false
+            labels:
+              - { marker: "1", x: 42.8, y: 18.9, text: Mund }
+              - { marker: "2", x: 50.4, y: 40, text: Speiseröhre }
+              - { marker: "3", x: 61.8, y: 57.8, text: Magen }
+              - { marker: "5", x: 53.3, y: 77.8, text: Dünndarm }
+              - { marker: "6", x: 32.2, y: 76.7, text: Dickdarm }
+            source: "Digestive system without labels.svg von Mariana Ruiz Villarreal (LadyofHats) und Jmarchn, Wikimedia Commons (File:Digestive_system_without_labels.svg); auf breitere Fläche gesetzt, Zahlen gerundet"
+            licence: gemeinfrei
+        pairsFrom: material
+        distractors: [Leber]
+        explanation: Die Nahrung geht vom Mund durch die Speiseröhre in den Magen, dann durch den Dünndarm und den Dickdarm. Die Leber liegt neben diesem Weg.
+      - type: vue-component
+        id: teilchenreise
+        component: TeilchenReise
+        props:
+          tasks:
+            - text: "Hier zerkleinern die Zähne das Brot."
+              station: mund
+            - text: "Hier wird der Bissen mit Magensaft zu einem Brei geknetet."
+              station: magen
+            - text: "Hier gehen die kleinsten Bausteine durch die Darmwand ins Blut."
+              station: duenndarm
+            - text: "Hier wird dem Rest Wasser entzogen."
+              station: dickdarm
+            - text: "Hier drücken Muskeln den Bissen nach unten."
+              station: speiseroehre
+          stations: { data: organe }
+          messages:
+            tooEarly: "Dort ist das Teilchen noch zu früh. Im {organ} geschieht Folgendes: {here} Es muss noch weiter."
+            tooLate: "Da ist das Teilchen schon zu weit. Im {organ} geschieht Folgendes: {here} Es muss früher stehen bleiben."
+          particle: Nährstoff-Teilchen
+          next: Weiter
+          back: Zurück
+          status: "Das Nährstoff-Teilchen ist jetzt: {organ}"
+          alt: "Der Weg des Nährstoff-Teilchens, von oben nach unten: Pausenbrot, Mund, Speiseröhre, Magen, Dünndarm, Dickdarm. Das Teilchen steht an einem Halt und wird auf dem Weg kleiner."
+        examples:
+          accepted:
+            - answer: { station: mund }
+              seed: 1
+            - answer: { station: magen }
+              seed: 2
+          rejected:
+            - answer: { station: start }
+              seed: 1
+            - answer: { station: dickdarm }
+              seed: 2
+      - type: ordering
+        id: weg-ordnen
+        text: "Bringe die Verdauungsorgane in die Reihenfolge, in der die Nahrung sie erreicht."
+        items:
+          - Mund
+          - Speiseröhre
+          - Magen
+          - Dünndarm
+          - Dickdarm
+        explanation: Der Weg beginnt im Mund, geht durch die Speiseröhre in den Magen, dann durch den langen Dünndarm und zuletzt durch den Dickdarm.
+      - type: true-false
+        id: magen-blut
+        text: Im Magen gehen die Nährstoffe ins Blut.
+        answer: false
+        explanation: Im Magen wird die Nahrung zu Brei geknetet. Erst im Dünndarm gehen die Bausteine durch die Darmwand ins Blut.
+      - type: single-choice
+        id: darm-laenge
+        text: Welcher Darm ist länger?
+        options:
+          - text: der Dünndarm
+            correct: true
+            info: Richtig. Der Dünndarm ist 3 bis 5 Meter lang, aber dünn.
+          - text: der Dickdarm
+            correct: false
+            info: Der Dickdarm ist dicker, aber nur etwa 1,5 Meter lang und damit kürzer.
+          - text: beide gleich lang
+            correct: false
+            info: Sie sind verschieden lang. Der Dünndarm ist mehr als doppelt so lang wie der Dickdarm.
+        explanation: Der Name beschreibt die Dicke, nicht die Länge. Der Dünndarm ist dünner, aber länger.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Jonas Brot ist unterwegs: Zerkaut im Mund, durch die Speiseröhre, zu Brei im Magen, zerlegt im Dünndarm und eingedickt
+          im Dickdarm. Du weißt jetzt, was im Essen steckt, wie du es nachweist und wohin es geht. Auf den nächsten Seiten
+          fragen wir: Wie viel von diesem Essen braucht der Körper?
