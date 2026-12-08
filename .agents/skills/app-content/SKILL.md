@@ -29,7 +29,16 @@ Jede Seite übt genau eine Kompetenz (`competencies:` im Kopf der Seite). Ids un
    - `energiebedarf` · `energie-und-ernaehrung/energiebedarf`: Ich kann an Beispielen erklären, wofür der Körper Energie braucht, etwa für Bewegung, Wachstum und Körperwärme, und warum der Bedarf bei Anstrengung steigt.
    - `ausgewogene-ernaehrung` · `energie-und-ernaehrung/ausgewogene-ernaehrung`: Ich kann eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie gesund ist.
 
-(Exercise-Ids je Seite werden beim Bauen der Seite hier ergänzt.)
+Übungen je Seite (id, Art; `★` = verlangt mehr als Wiedergabe):
+- `skelett`: teile-benennen (matching, Bild), kopf-sturz ★ (single-choice), was-schuetzt-was ★ (matching, Fälle), bruch-heilt ★ (single-choice), knochen-baby ★ (single-choice)
+- `gelenke`: gelenkteile-benennen (matching, Bild), gelenkteile-aufgaben (matching), schulter-ellbogen ★ (single-choice), scharniergelenke ★ (multiple-choice), gelenk-trocken ★ (single-choice)
+- `gegenspielerprinzip`: armmodell ★ (Komponente ArmModell), klettern ★, beuger-drueckt ★ (single-choice), teile-zuordnen (matching), beugen-schritte (ordering, ordering+)
+- `naehrstoffe`: aufgaben-zuordnen (matching), packungen-deuten ★ (matching mit Tabelle), fett-kj ★ (generated), vitamine-tablette ★, ballaststoffe-urteil ★ (single-choice)
+- `naehrstoffnachweise`: nachweislabor ★ (Komponente NachweisLabor), schritte-ordnen (ordering), kontrolle-wasser ★, ergebnis-deuten ★, fehlschluss ★ (single-choice)
+- `verdauungsorgane`: organe-benennen (matching, Bild), teilchenreise ★ (Komponente TeilchenReise), weg-ordnen (ordering, ordering+), magen-fall ★, duenndarm-kurz ★ (single-choice)
+- `energiebedarf`: mia-muede ★, schlaf-energie ★, zwei-kinder ★ (single-choice), riegel-vergleich ★ (number), kcal-in-kj ★ (generated)
+- `ausgewogene-ernaehrung`: tagesteller ★ (Komponente Tagesteller), nur-nudeln ★ (single-choice), fakt-oder-wertung ★ (multiple-choice), warum-ausgewogen ★ (single-choice), kiosk-urteil ★ (open-task)
+Selbsteinschätzung: je Kapitel in `chapter.yaml`, drei Übungen je Seite (Komponenten über ihre `id`).
 
 ## Content structure
 
@@ -53,6 +62,8 @@ Jede Seite übt genau eine Kompetenz (`competencies:` im Kopf der Seite). Ids un
 
 ## Exercise patterns
 
+- **Anspruch (Regel des Menschen, Nachtrag 4):** Keine Übung, die ein Kind ohne die Seite lösen kann (Alltagswissen, Titel, Ausschluss absurder Optionen). Mindestens die Hälfte je Seite verlangt Anwenden, Erklären oder Deuten (neuer Fall, Beobachtung deuten, Vorhersage begründen, Fehler finden, vergleichen). Falsche Antworten sind Fehlvorstellungen, die Kinder wirklich haben. Die richtige Antwort steht nicht immer an erster Stelle (Reihenfolge in der YAML durchmischen). Im Fall steht nicht schon die Lösung im Aufgabentext. Fälle verwenden erfundene Figuren; kein Kind wird mit seinem eigenen Essen oder Körper bewertet.
+
 Jede Übung steht auch in der Selbsteinschätzung und auf der Tutor-Seite: verständlich ohne „oben“, ohne „drück Prüfen“, ohne Antwort vor der ersten Eingabe. Ein Bild, das zur Übung gehört, kommt als `material`. Jede falsche Antwort hat ein eigenes `info` mit dem Grund; typische Fehlvorstellungen gehören hinein.
 
 - **Teile benennen**: `labelled-figure` (Legende bei der Erklärung) und `matching` mit `pairsFrom: material` (`legend: false`) in der Übung.
@@ -65,20 +76,21 @@ Jede Übung steht auch in der Selbsteinschätzung und auf der Tutor-Seite: verst
 - **Urteilen am Fall**: `open-task` Pausenkiosk mit Punkten „Fakt oder Wertung“ und „dafür oder dagegen“. Die Fakten kommen aus dem Modell der Seite; geprüft werden die Gründe, nicht eine „richtige“ Antwort.
 - **Komponenten** (je ≤ 20 kB gzip, importieren nur `vue` und die Runtime, Herkunft im Dateikopf, statische Form, Test): `Koerperumriss` (Ebenen ein-/ausblenden), `ArmModell` (Beuger und Strecker), `NachweisLabor`, `TeilchenReise`, `Tagesteller`.
 - **Versuche zum Mitmachen** als Anleitung mit Sicherheitshinweis (Box `note`): Ertasten (Klasse oder zu Hause), Arm-Modell aus Pappe und Gummibändern, Fettfleckprobe und Glucose-Teststreifen (auch zu Hause), Iod-Kaliumiodid-Stärkenachweis nur mit Lehrkraft und Schutzbrille (RiSU, GESTIS, Entsorgung nach Anweisung). Kein Versuch mit Tieren oder Tierteilen zu Hause. Die Prüfung macht trotzdem eine Übung.
-- Datendateien in `src/data/`: `lebensmittel.yaml` (Name, Gruppe, Hauptnährstoff, Energie je 100 g; Quelle Schweizer Nährwertdatenbank V 7.1), `nachweise.yaml`, `organe.yaml`, `energiebedarf.yaml` (DGE-Richtwerte als Spanne).
+- Datendateien in `src/data/`: `lebensmittel.yaml` (für die Nachweise: id, Name, enthält Stärke, Fett oder Zucker), `organe.yaml` (Verdauungsorgane in der Reihenfolge des Weges mit Teilchengröße und dem, was dort geschieht), `teller.yaml` (Lebensmittel für den Tagesteller mit Gruppe und vegetarisch; erfundene Portionen, ohne Energieangabe). `nachweise.yaml` und `energiebedarf.yaml` wurden nicht gebraucht: die Richtwerte (1700 bis 2400 kcal für Kinder von 10 bis 12 Jahren, DGE 2015) stehen als Spanne im Text.
 
 ## Figures
 
-- **Körperumriss** (vom Menschen freigegeben am 2026-12-08; Form, viewBox, Farben und ids nicht ohne Rücksprache ändern; geteilt mit #403 und #411 bis #414): neutrale Silhouette von vorn, geschlechtsneutral, ohne Geschlechtsorgane und Gesicht, Arme leicht abgespreizt, Strichzeichnung mit weicher Füllung; viewBox 0 0 400 900; Organsysteme als Ebenen mit eigener Farbe und zusätzlich eigenem Muster (nicht nur Farbe). Dateien in `src/images/` (`koerper-*.svg`); Pfade inline in der Komponente `Koerperumriss`. Details (Farben, Ebenen-ids) stehen nach der Zeichnung in `src/images/README` des Umrisses und hier.
-- **Körper-Bilder in `labelled-figure` und Übungen** nehmen die breiteren Fassungen `koerper-<ebene>-quer.svg` (viewBox 0 0 600 900, der Körper unverändert in der Mitte, nur größerer Rand; erzeugt aus `koerper-<ebene>-mit-umriss.svg`), damit das Bild bei 1280 px nicht über 1000 px hoch wird und bei 360 px die Marker nicht überlappen. Marker-x aus dem Umriss (x in Prozent von 400): `x_neu = (100 + 4 · x) / 6`, y bleibt. In Erklärung und Übung dieselbe Datei und dieselben Marker-Nummern.
-- Zeichnungen: eigene Werke, CC BY-SA 4.0, Urheber Oliver Jägle; gezeichnet von einem Fable-Agenten; kein Text im SVG, Beschriftung über `labelled-figure` mit Legende oder Props; unten rechts etwa 35 Einheiten frei für das Lizenz-Abzeichen.
-- Fotos und Zeichnungen anderer: nur gemeinfrei, CC0, CC BY, CC BY-SA; jede Datei in `src/images/` mit Quelle, Urheber, Lizenz, Link und Bearbeitung (Seite „Medienübersicht“); Alternativtext sagt, was man sehen soll; Fotos mindestens 1200 px breit, unter etwa 300 kB als WebP oder JPEG; keine Fotos von Menschen.
-- Nicht verwenden: DGE-Ernährungskreis und Ernährungspyramiden fremder Herkunft (Rechte nur unverändert mit Antrag); menschliche Knochenpräparate; Röntgenbilder; Bilder mit erkennbarer Marke.
-- Figuren der Klasse 6b: Stil von `story-characters.svg` aus dem Skill `lernapps-exercise-patterns` (Kopf, runder Körper, kein Hals); Namen, Aussehen und Platz je Szene werden hier eingetragen, sobald sie gezeichnet sind.
+- **Körperumriss** (vom Menschen freigegeben am 2026-12-08; Form, viewBox, Farben und ids nicht ohne Rücksprache ändern; geteilt mit #403 und #411 bis #414): eigene Zeichnung, neutrale Silhouette von vorn, geschlechtsneutral, ohne Geschlechtsorgane und Gesicht, Arme leicht abgespreizt, Strichzeichnung mit weicher Füllung; viewBox 0 0 400 900; Ebenen Skelett, Muskeln, Verdauung (Linie/Füllung `#5a4a3a`/`#e8dcc8`, `#9b2d2d`/`#e8a5a0`, `#a04f00`/`#f5c26b`; zusätzlich Muster, nicht nur Farbe) und leere Platzhalter für Atmung, Kreislauf, Nerven. Dateien `src/images/koerper-*.svg`; im Bundle als Daten der Komponente `Koerperumriss` (`KoerperumrissZeichnung.ts`, erzeugt aus `koerper-gesamt.svg`). Er dient als Übersicht „wo liegt was“. Die Teile, die man benennen soll, kommen aus vorhandenen freien Zeichnungen (Nachtrag 3).
+- **Skelett zum Benennen**: `Human skeleton front en.svg` von LadyofHats (Mariana Ruiz Villarreal), gemeinfrei; Beschriftung und Hintergrund entfernt, Zahlen gerundet, auf eine Fläche von 640 × 842 gesetzt (`src/images/skelett-vorne.svg`). **Verdauung zum Benennen**: `Digestive system without labels.svg` von Mariana Ruiz Villarreal und Jmarchn, gemeinfrei, ebenso auf breitere Fläche gesetzt (`verdauung-vorne.svg`). Marker-Koordinaten stehen in den Seiten (`labelled-figure`); Erklärung und Übung nehmen dieselben Marker-Nummern.
+- **Eigene Zeichnungen (Fable-Agent, CC BY-SA 4.0, Urheber Oliver Jägle)**, weil es keine freie Vorlage gibt: Gelenk im Schnitt (`gelenk-bau.svg`; die freie Vorlage `Joint ca.svg` ließ sich wegen Wikimedia-Drosselung nicht holen), Kugel- und Scharnier-Modell mit Bewegungspfeilen, die Figuren und Szenen der Klasse 6b, das Arm-Modell als Komponente. Kein Text im SVG, unten rechts frei für das Lizenz-Abzeichen.
+- **Figuren der Klasse 6b** (Stil von `story-characters.svg`: Kopf, runder Körper, kein Hals): Jona (kurze dunkelblonde Haare, grünes Shirt), Selin (schwarzer Zopf, oranges Shirt), Mia (rote Locken, Stirnband, gelbes Shirt), alle elf Jahre; Frau Berg (Lehrerin, graue Haare, Brille, dunkelblaue Jacke, Trillerpfeife, 1,15-mal so groß); das Nährstoff-Teilchen (goldbraunes Brotstück mit Gesicht). Szenen: `klasse-6b-sporttag.svg` (Seite Skelett), `klasse-6b-pausenbrot.svg` (Nährstoffe), `klasse-6b-kiosk.svg` (Ausgewogen essen); `klasse-6b-figuren.svg` ist das Blatt mit den Figuren zum Wiederverwenden.
+- Körper-Bilder in `labelled-figure` brauchen breite Flächen, damit sie bei 1280 px nicht über 1000 px hoch sind und bei 360 px die Marker nicht überlappen: Körper mittig, Rand links und rechts frei (Marker-x neu berechnen: `x_neu = (Versatz + Breite_alt · x) / Breite_neu`).
+- Fremde Fotos und Zeichnungen: nur gemeinfrei, CC0, CC BY, CC BY-SA; jede Datei mit Quelle, Urheber, Lizenz, Link und Bearbeitung im Feld `source` (Seite „Medienübersicht“); Alternativtext sagt, was man sehen soll. Keine Fotos von Menschen. Nicht verwenden: DGE-Ernährungskreis und Ernährungspyramiden fremder Herkunft (Rechte nur unverändert mit Antrag), menschliche Knochenpräparate, Röntgenbilder, Bilder mit erkennbarer Marke, historische Skelettbilder mit unheimlicher Stimmung (der Vesalius-Holzschnitt wurde nach der Lernenden-Prüfung entfernt).
+- Marker-Bilder: `labelled-figure` mit Legende bei der Erklärung, `legend: false` in der Übung (`matching`, `pairsFrom: material`).
 
 ## Sources
 
-- Klexikon (klexikon.zum.de, CC BY-SA 4.0): Skelett, Gelenk, Muskel, Verdauung, Ernährung; eigene Sätze, Fakten übernommen.
+- Klexikon (klexikon.zum.de, CC BY-SA 4.0): Skelett, Gelenk, Muskel, Verdauung, Ernährung; eigene Sätze, Fakten übernommen. Längen von Dünn- und Dickdarm und die Dauer: Wikipedia (nur Fakten), Fachprüfung ungeprüft.
 - Barmer, gesundheit.gv.at, apotheken.de (Skelett, Gelenke, Blutbildung); Wikipedia nur für Fakten.
 - DGE (FAQ Energie 2015, Richtwerte Energie 10-12 Jahre, 10 Regeln), FKE optimiX (Ernährungs Umschau 3/2008, 9/2025), WHO 2015 (freie Zucker unter 10 % der Energie), Schweizer Nährwertdatenbank V 7.1.
 - Ungeprüft: Länderlehrpläne außer NRW, Zahlen zu Rippen und Schädel, Energie einzelner Aktivitäten, Fettfleck- und Glucose-Anleitungen aus Schulquellen, Iod-Sicherheit nur aus Suchtreffern (RiSU, GESTIS beim Bau öffnen).
@@ -104,4 +116,8 @@ Jede Übung steht auch in der Selbsteinschätzung und auf der Tutor-Seite: verst
 - Jede Seite beantwortet am Ende die Frage, mit der sie begann, und nennt den nächsten Schritt.
 - Rückmeldung zu Zahlen: typische falsche Zahlen (Zahl der Muskeln, der Wirbel, der Neugeborenen) mit eigener Nachricht; keine Rückmeldung, die eine nicht gelesene Tatsache einführt.
 - Wörter wie „Kapitel“ und „Organsystem“ sprechen Lernende nicht an: „diese App“, „später“, „Teile des Körpers“.
+- Die Seiten schließen aneinander an: Das Ende einer Seite nennt den nächsten Schritt, der Anfang der nächsten nimmt ihn auf. Wiederkehrende Figuren (das Nährstoff-Teilchen) werden einmal erklärt und danach wiederverwendet.
+- Fachwörter werden vor der Übung erklärt, die sie braucht (Stärke, Calcium, Variable, Kontrolle, Organ, Energie), und kommen in der Rückmeldung nicht neu vor.
+- Kein Kind der Geschichte erlebt mehrere Unfälle oder wird mit Essen oder Körper bloßgestellt; Fälle über Ernährung gehen über Teller und erfundene Tage, nicht über das Essverhalten einer Figur.
+- Zahlenaufgaben nennen die Toleranz und die Rechenregel (1 kcal = 4,2 kJ) im Text; die Rückmeldung nennt den typischen Fehler (falsche Richtung, nicht umgerechnet).
 - Mit `lernapps screenshots` und Playwright bei 360 und 1280 px prüfen; auf 360 px stehen alle Abschnitte untereinander, auf 1280 px sind sie mit „Weiter“ getrennt.
