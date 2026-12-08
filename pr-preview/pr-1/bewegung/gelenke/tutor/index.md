@@ -81,7 +81,7 @@ Knochen mit Knochen. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen
 Die zwei Gelenkarten dieser Seite:
 - Gelenkart | Beispiele | Bewegung
 - Kugelgelenk | Schulter, Hüfte | in alle Richtungen und drehen
-- Scharniergelenk | Ellbogen, Knie, Gelenke zwischen den Fingergliedern | nur auf und zu: beugen und strecken
+- Scharniergelenk | Ellbogen, Knie, Gelenke zwischen den Fingergliedern | vor allem auf und zu: beugen und strecken
 
 **Merke: Merke**
 

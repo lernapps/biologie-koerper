@@ -3,7 +3,7 @@
 ## Nährstoffe
 
 Im Essen stecken Nährstoffe. Die Hauptnährstoffe sind Kohlenhydrate, Fette und Eiweiße. Kohlenhydrate (zum Beispiel
-in Brot, Nudeln, Kartoffeln) liefern schnell Energie, Fette (Butter, Öl) speichern viel Energie, Eiweiße (Ei, Milch,
+in Brot, Nudeln, Kartoffeln) liefern Energie, Zucker schnell und Stärke länger, Fette (Butter, Öl) speichern viel Energie, Eiweiße (Ei, Milch,
 Fleisch, Hülsenfrüchte) sind Baustoffe, zum Beispiel für Muskeln. Vitamine und Mineralstoffe liefern keine Energie.
 Vitamine schützen und regeln, Mineralstoffe sind Baustoffe, zum Beispiel Calcium für Knochen und Zähne.
 Ballaststoffe sind schwer verdaulich und halten die Verdauung in Gang. Auch Wasser gehört zum Essen und Trinken. Je

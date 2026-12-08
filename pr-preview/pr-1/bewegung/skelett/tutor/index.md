@@ -126,8 +126,8 @@ Seite.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt. – Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
-  - ✗ Das Gehirn ist so weich, dass ein Stoß ihm nichts ausmacht. – Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz.
-  - ✗ Die Haare polstern den Stoß vollständig ab. – Haare polstern kaum etwas ab. Der Schutz kommt vom Knochen des Schädels.
+  - ✗ Die Haut am Kopf ist so dick, dass sie jeden Stoß abfängt. – Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab.
+  - ✗ Das Gehirn kann bei einem Sturz gar nicht verletzt werden. – Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden.
 - Lösung: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
 - Erklärung: Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.
 - Link: [../?via=tutor#kopf-sturz](../?via=tutor#kopf-sturz)

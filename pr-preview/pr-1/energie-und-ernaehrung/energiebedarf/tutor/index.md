@@ -91,7 +91,7 @@ Der Bedarf ist von Mensch zu Mensch verschieden. Zahlen wie diese sind nur Richt
 
 - Aufgabe `zwei-kinder` (unten)
 
-- Aufgabe `kj-gegen-kcal` (unten)
+- Aufgabe `riegel-vergleich` (unten)
 
 - Aufgabe `kcal-in-kj` (unten)
 
@@ -136,17 +136,17 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 - Erklärung: Wer sich viel bewegt und wächst, braucht mehr Energie.
 - Link: [../?via=tutor#zwei-kinder](../?via=tutor#zwei-kinder)
 
-### Aufgabe kj-gegen-kcal
+### Aufgabe riegel-vergleich
 
-- Aufgabe: Auf einer Packung stehen 1200 kJ. Jona sagt, das sei viel weniger Energie als 1200 kcal. Wie viele kcal sind 1200 kJ ungefähr? Rechne mit 1 kcal = 4,2 kJ. Bis zu 10 kcal daneben zählt noch als richtig.
-- Antwortformat: eine Zahl eintippen (kcal)
-- Lösung: 286 kcal (erlaubte Abweichung: 10 kcal)
-- Erklärung: 1200 geteilt durch 4,2 ergibt etwa 286. Jona hat recht, 1200 kJ sind viel weniger als 1200 kcal.
-- Tipp der App: Teile die Zahl der Kilojoule durch 4,2.
-- Typische Fehler und was die App sagt:
-  - 5040: Du hast mit 4,2 multipliziert statt geteilt. Eine Kilokalorie ist größer als ein Kilojoule, darum ist die Zahl in kcal kleiner.
-  - 1200: Du hast die Zahl nicht umgerechnet. 1 kcal sind etwa 4,2 kJ, also sind es weniger kcal als kJ.
-- Link: [../?via=tutor#kj-gegen-kcal](../?via=tutor#kj-gegen-kcal)
+- Aufgabe: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Welcher Riegel liefert mehr Energie? Rechne mit 1 kcal = 4,2 kJ.
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Riegel B, denn 250 kcal sind etwa 1050 kJ. – Richtig. 250 mal 4,2 ergibt 1050 kJ. Das ist ein bisschen mehr als 1000 kJ.
+  - ✗ Riegel A, denn 1000 ist mehr als 250. – Die Zahlen sind in verschiedenen Einheiten. Erst wenn du umrechnest, kannst du vergleichen.
+  - ✗ Beide gleich, denn kJ und kcal sind dasselbe. – Eine Kilokalorie ist etwa 4,2 Kilojoule. Die Einheiten sind nicht gleich groß.
+- Lösung: Riegel B, denn 250 kcal sind etwa 1050 kJ.
+- Erklärung: Um Energie in verschiedenen Einheiten zu vergleichen, rechnet man erst um.
+- Link: [../?via=tutor#riegel-vergleich](../?via=tutor#riegel-vergleich)
 
 ### Aufgabe kcal-in-kj
 

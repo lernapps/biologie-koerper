@@ -45,7 +45,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Ausgewogen essen“
 
-Eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie gesund ist.
+Eine ausgewogene Mahlzeit zusammenstellen und begründen, warum sie ausgewogen ist.
 
 ### Was du hier lernst
 
@@ -63,7 +63,7 @@ Sortiert die Lebensmittel in eure Gruppen: Was ist Getreide, was Gemüse, was Mi
 
 ### Was ausgewogen heißt
 
-Die Gruppen der Lebensmittel, wie sie die Deutsche Gesellschaft für Ernährung im Ernährungskreis zeigt:
+Die Gruppen der Lebensmittel, angelehnt an den Ernährungskreis der Deutschen Gesellschaft für Ernährung:
 - Gruppe | Was sie liefert | Beispiele
 - Getreide und Kartoffeln | Kohlenhydrate und Energie | Brot, Nudeln, Kartoffeln
 - Gemüse und Obst | Vitamine, Mineralstoffe, Ballaststoffe | Salat, Möhren, Äpfel
@@ -123,13 +123,13 @@ Nr. | Aufgabe | Lösung | F1 | F2
 
 ### Aufgabe nur-nudeln
 
-- Aufgabe: Mia isst jeden Tag fast nur Nudeln mit Soße. Ist das ausgewogen?
+- Aufgabe: Auf einem Teller liegen nur Nudeln mit Soße. Ist dieser Teller ausgewogen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Obst, und damit Vitamine und Ballaststoffe. – Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
+  - ✓ Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe. – Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
   - ✗ Ja. Nudeln liefern Energie, das reicht. – Energie ist nur ein Teil. Der Körper braucht auch Eiweiß, Vitamine und Mineralstoffe aus anderen Gruppen.
-  - ✗ Nein, weil Nudeln ein schlechtes Lebensmittel sind. – Kein Lebensmittel ist für sich allein schlecht. Es fehlt die Mischung mit anderen Gruppen.
-- Lösung: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Obst, und damit Vitamine und Ballaststoffe.
+  - ✗ Nein, weil Nudeln ein schlechtes Lebensmittel sind und man sie nie essen sollte. – Kein Lebensmittel ist für sich allein schlecht. Es fehlt die Mischung mit anderen Gruppen.
+- Lösung: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Eiweiß, und damit Vitamine und Baustoffe.
 - Erklärung: Ausgewogen heißt abwechslungsreich, nicht ein einzelnes Lebensmittel.
 - Link: [../?via=tutor#nur-nudeln](../?via=tutor#nur-nudeln)
 

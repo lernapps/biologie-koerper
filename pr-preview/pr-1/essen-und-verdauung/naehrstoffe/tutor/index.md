@@ -69,7 +69,7 @@ und Mineralstoffe braucht der Körper nur in kleinen Mengen.
 
 Die Nährstoffe und was sie tun:
 - Nährstoff | Aufgabe | Beispiele
-- Kohlenhydrate | liefern schnell Energie, zum Beispiel Stärke (in Brot und Kartoffeln) und Zucker | Brot, Nudeln, Kartoffeln, Reis
+- Kohlenhydrate | liefern Energie: Zucker schnell, Stärke (in Brot und Kartoffeln) länger | Brot, Nudeln, Kartoffeln, Reis
 - Fette | speichern viel Energie | Butter, Öl, Nüsse
 - Eiweiße | bauen den Körper auf, zum Beispiel die Muskeln | Ei, Milch, Hülsenfrüchte
 - Vitamine | schützen und regeln, liefern keine Energie | Paprika, Obst, Gemüse
@@ -109,7 +109,7 @@ beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit
 
 - Aufgabe: Welcher Nährstoff gehört zu welcher Aufgabe?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: liefert schnell Energie – Kohlenhydrate; speichert viel Energie – Fette; baut zum Beispiel Muskeln auf – Eiweiße; schützt und regelt, ohne Energie zu liefern – Vitamine; macht zum Beispiel Knochen und Zähne fest – Mineralstoffe; hält die Verdauung in Gang – Ballaststoffe
+- Lösung: liefert Energie, aus Zucker schnell und aus Stärke länger – Kohlenhydrate; speichert viel Energie – Fette; baut zum Beispiel Muskeln auf – Eiweiße; schützt und regelt, ohne Energie zu liefern – Vitamine; macht zum Beispiel Knochen und Zähne fest – Mineralstoffe; hält die Verdauung in Gang – Ballaststoffe
 - Erklärung: Kohlenhydrate, Fette und Eiweiße liefern Energie oder Baustoffe. Vitamine und Mineralstoffe braucht der Körper nur in kleinen Mengen, und Ballaststoffe helfen dem Darm.
 - Link: [../?via=tutor#aufgaben-zuordnen](../?via=tutor#aufgaben-zuordnen)
 
@@ -136,11 +136,10 @@ beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit
 
 ```
 Nr. | fett | Lösung | F1 | F2
-1 | 15 | 555 | 255 | 15
-2 | 10 | 370 | 170 | 10
-3 | 5 | 185 | 85 | 5
-4 | 30 | 1110 | 510 | 30
-5 | 20 | 740 | 340 | 20
+1 | 8 | 296 | 136 | 8
+2 | 5 | 185 | 85 | 5
+3 | 10 | 370 | 170 | 10
+4 | 12 | 444 | 204 | 12
 ```
 
 ### Aufgabe vitamine-tablette
@@ -149,7 +148,7 @@ Nr. | fett | Lösung | F1 | F2
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
-  - ✗ Vitamine geben erst nach einer Stunde Kraft. – Auch später geben Vitamine keine Energie. Sie helfen dem Körper nur bei seinen Aufgaben.
+  - ✗ Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft. – Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
   - ✗ Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit. – Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
 - Lösung: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
 - Erklärung: Energie liefern nur Kohlenhydrate, Fette und Eiweiße.
