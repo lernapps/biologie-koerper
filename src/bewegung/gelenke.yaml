@@ -54,8 +54,8 @@ blocks:
         labels:
           - { marker: "1", x: 41.7, y: 43, text: Gelenkkopf }
           - { marker: "2", x: 78.3, y: 50, text: Gelenkpfanne }
-          - { marker: "3", x: 54.5, y: 53.8, text: Gelenkknorpel }
-          - { marker: "4", x: 60, y: 43, text: Gelenkschmiere }
+          - { marker: "3", x: 52.2, y: 64.8, text: Gelenkknorpel }
+          - { marker: "4", x: 24.8, y: 48.4, text: Gelenkschmiere }
           - { marker: "5", x: 43.7, y: 14.4, text: Gelenkkapsel }
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
@@ -90,8 +90,8 @@ blocks:
             labels:
               - { marker: "1", x: 41.7, y: 43, text: Gelenkkopf }
               - { marker: "2", x: 78.3, y: 50, text: Gelenkpfanne }
-              - { marker: "3", x: 54.5, y: 53.8, text: Gelenkknorpel }
-              - { marker: "4", x: 60, y: 43, text: Gelenkschmiere }
+              - { marker: "3", x: 52.2, y: 64.8, text: Gelenkknorpel }
+              - { marker: "4", x: 24.8, y: 48.4, text: Gelenkschmiere }
               - { marker: "5", x: 43.7, y: 14.4, text: Gelenkkapsel }
             source: eigene Zeichnung
             licence: CC-BY-SA-4.0
