@@ -118,6 +118,12 @@ blocks:
         source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
         licence: CC-BY-SA-4.0
       - type: definition
+        term: Gelenkknorpel
+        explanation: Der Gelenkknorpel ist eine glatte, federnde Schicht auf den Knochenenden im Gelenk. Er lässt die Knochen leicht gleiten.
+      - type: definition
+        term: Band
+        explanation: Ein Band ist ein fester Strang, der im Gelenk einen Knochen mit einem Knochen verbindet.
+      - type: definition
         term: Gelenk
         explanation: Ein Gelenk verbindet zwei Knochen so, dass sie sich bewegen lassen.
       - type: definition
