@@ -138,14 +138,14 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 
 ### Aufgabe riegel-vergleich
 
-- Aufgabe: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Welcher Riegel liefert mehr Energie? Rechne mit 1 kcal = 4,2 kJ.
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Riegel B, denn 250 kcal sind etwa 1050 kJ. – Richtig. 250 mal 4,2 ergibt 1050 kJ. Das ist ein bisschen mehr als 1000 kJ.
-  - ✗ Riegel A, denn 1000 ist mehr als 250. – Die Zahlen sind in verschiedenen Einheiten. Erst wenn du umrechnest, kannst du vergleichen.
-  - ✗ Beide gleich, denn kJ und kcal sind dasselbe. – Eine Kilokalorie ist etwa 4,2 Kilojoule. Die Einheiten sind nicht gleich groß.
-- Lösung: Riegel B, denn 250 kcal sind etwa 1050 kJ.
-- Erklärung: Um Energie in verschiedenen Einheiten zu vergleichen, rechnet man erst um.
+- Aufgabe: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Wie viele kJ hat Riegel B mehr als Riegel A? Rechne mit 1 kcal = 4,2 kJ. Bis zu 10 kJ daneben zählt noch als richtig.
+- Antwortformat: eine Zahl eintippen (kJ)
+- Lösung: 50 kJ (erlaubte Abweichung: 10 kJ)
+- Erklärung: 250 kcal sind etwa 1050 kJ. Das sind etwa 50 kJ mehr als bei Riegel A.
+- Tipp der App: Rechne erst 250 kcal in kJ um, dann ziehe 1000 kJ ab.
+- Typische Fehler und was die App sagt:
+  - 750: Du hast 1000 und 250 abgezogen, aber die Zahlen stehen in verschiedenen Einheiten. Rechne erst die kcal in kJ um.
+  - 1050: 1050 kJ sind der ganze Riegel B. Gefragt ist, wie viel mehr er hat als Riegel A.
 - Link: [../?via=tutor#riegel-vergleich](../?via=tutor#riegel-vergleich)
 
 ### Aufgabe kcal-in-kj
