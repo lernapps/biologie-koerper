@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Skelett
+description: "Die wichtigsten Teile des Skeletts benennen und erklären, wozu sie dienen: Stütze, Schutz und Bewegung."
+competencies: [skelett]
+scope: |
+  Das Skelett besteht aus allen Knochen des Körpers, bei Erwachsenen sind es etwa 206. Die wichtigsten Teile sind
+  der Schädel, die Wirbelsäule, der Brustkorb, das Becken und die Knochen der Arme und Beine. Das Skelett hat drei
+  Aufgaben: Es stützt den Körper und gibt ihm Halt (Stütze), es schützt empfindliche Organe (der Schädel das Gehirn,
+  der Brustkorb Herz und Lunge) und es ermöglicht Bewegung, weil Muskeln an den Knochen ziehen. Im Inneren vieler
+  Knochen entsteht außerdem Blut. Knochen sind nicht tot: Sie wachsen, werden umgebaut und heilen nach einem Bruch.
+  Die Seite führt den Körperumriss ein, in den das Skelett eingezeichnet wird. Die Gelenke und die Muskeln kommen
+  auf den nächsten Seiten.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Beim Sporttag der Klasse 6b fragt Jona: „Was trägt mich eigentlich, wenn ich renne?“ Nach dieser Seite kannst
+          du die wichtigsten Teile des **Skeletts** benennen und sagen, wozu sie dienen. Es ist die erste Seite der
+          App: Du lernst hier auch den Körperumriss kennen, in den wir von Seite zu Seite mehr einzeichnen.
+  - type: section
+    id: einstieg
+    title: Erst ertasten, dann ansehen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Taste nur dich selbst ab, ganz sanft. Lege die Finger auf den Brustkorb: Spürst du die **Rippen**, wenn
+              du tief einatmest? Taste an der Schulter entlang: Das ist das **Schlüsselbein**. Taste hinten am Kopf und am
+              Nacken: Das ist der **Schädel** und der Anfang der **Wirbelsäule**. Beuge den Arm: Der Knochen am Ellbogen
+              ist hart und liegt dicht unter der Haut.
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: "Ein neutraler Körperumriss von vorn. Wenn die Ebene Skelett eingeschaltet ist, sieht man darin die Knochen: Schädel, Wirbelsäule, Rippen, Becken, Arm- und Beinknochen."
+          legend: Blick in den Körper
+          layers:
+            - { id: skelett, label: Skelett }
+          shown: []
+          status: "Du siehst: {layers}."
+          none: nur den Körperumriss
+        nojs: |
+          Ein Körperumriss von vorn. Mit einem Schalter blendest du das Skelett ein: Schädel, Wirbelsäule, Rippen, Becken
+          sowie die Knochen von Armen und Beinen. Das Skelett liegt innen, der Umriss außen.
+      - type: text
+        text: Schalte das Skelett ein und aus. Was liegt ganz oben, was in der Mitte, was unten?
+  - type: section
+    id: erklaerung
+    title: Die wichtigsten Teile
+    blocks:
+      - type: labelled-figure
+        image: images/koerper-skelett-mit-umriss.svg
+        alt: "Das Skelett im Körperumriss von vorn. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel."
+        caption: Die Teile des Skeletts, von oben nach unten. Die Zahlen führen zur Liste unter dem Bild.
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 8.3, text: Schädel }
+          - { marker: "2", x: 59, y: 22.2, text: Schlüsselbein }
+          - { marker: "3", x: 58.8, y: 27.8, text: Brustkorb }
+          - { marker: "4", x: 75.3, y: 34.2, text: Oberarmknochen }
+          - { marker: "5", x: 50, y: 42.2, text: Wirbelsäule }
+          - { marker: "6", x: 60, y: 46.1, text: Becken }
+          - { marker: "7", x: 59.5, y: 61.1, text: Oberschenkelknochen }
+          - { marker: "8", x: 59.3, y: 82.2, text: Schienbein }
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Skelett
+        explanation: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206.
+      - type: table
+        caption: Drei Aufgaben des Skeletts
+        header: [Aufgabe, Beispiel]
+        rowHeaders: true
+        rows:
+          - [Stütze, "Die Wirbelsäule und die Beinknochen halten den Körper aufrecht."]
+          - [Schutz, "Der Schädel schützt das Gehirn, der Brustkorb schützt Herz und Lunge."]
+          - [Bewegung, "Muskeln ziehen an den Knochen. So bewegen sich Arme und Beine."]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Knochen sind nicht tot und nicht starr. Sie wachsen mit dir, werden ständig umgebaut und wachsen nach einem
+              Bruch wieder zusammen. Im Inneren vieler Knochen entsteht auch Blut.
+  - type: section
+    id: geschichte
+    title: Ein Blick in die Geschichte
+    blocks:
+      - type: figure
+        image: images/vesalius-skelett.jpg
+        alt: Ein alter Holzschnitt. Ein Skelett steht von vorn und stützt einen Arm auf einen Spaten, dahinter ist eine Berglandschaft.
+        caption: Schon 1543 zeichnete der Arzt Andreas Vesalius das Skelett genau. Du erkennst Schädel, Rippen, Wirbelsäule und Becken.
+        source: Andreas Vesalius, De humani corporis fabrica, 1543, Seite 163 (Wikimedia Commons, File:Vesalius_Fabrica_p163.jpg), verkleinert
+        licence: gemeinfrei
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: teile-benennen
+        text: Ordne jedem Knochenteil im Bild seinen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/koerper-skelett-mit-umriss.svg
+            alt: "Das Skelett im Körperumriss von vorn. 1 Schädel, 2 Brustkorb, 3 Wirbelsäule, 4 Becken, 5 Oberschenkelknochen."
+            caption: Das Skelett mit fünf nummerierten Teilen.
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 8.3, text: Schädel }
+              - { marker: "2", x: 58.8, y: 27.8, text: Brustkorb }
+              - { marker: "3", x: 50, y: 42.2, text: Wirbelsäule }
+              - { marker: "4", x: 60, y: 46.1, text: Becken }
+              - { marker: "5", x: 59.5, y: 61.1, text: Oberschenkelknochen }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        distractors: [Oberarmknochen]
+        explanation: Die Teile liegen von oben nach unten übereinander. Der Schädel sitzt am Kopf, der Brustkorb in der Brust, die Wirbelsäule in der Mitte des Rückens, das Becken unten am Rumpf und der Oberschenkelknochen im Bein.
+      - type: matching
+        id: schutz-zuordnen
+        text: Welche Aufgabe hat jeder Teil des Skeletts?
+        pairs:
+          - left: Schädel
+            right: schützt das Gehirn
+          - left: Brustkorb
+            right: schützt Herz und Lunge
+          - left: Wirbelsäule
+            right: hält den Körper aufrecht und trägt den Kopf
+        distractors: [pumpt das Blut durch den Körper]
+        explanation: Das Skelett schützt und stützt. Das Blut pumpt das Herz, nicht ein Knochen.
+      - type: multiple-choice
+        id: aufgaben-skelett
+        text: Was leistet dein Skelett?
+        options:
+          - text: Es gibt dem Körper Halt.
+            correct: true
+            info: Richtig. Ohne Knochen würde der Körper in sich zusammensinken.
+          - text: Es schützt empfindliche Organe.
+            correct: true
+            info: Richtig. Der Schädel umgibt das Gehirn, der Brustkorb Herz und Lunge.
+          - text: Es verdaut die Nahrung.
+            correct: false
+            info: Das tun der Magen und der Darm. Die Verdauungsorgane lernst du in Kapitel 2 kennen.
+          - text: Es lässt den Körper von selbst bewegen, auch ohne Muskeln.
+            correct: false
+            info: Knochen bewegen sich nicht von allein. Muskeln ziehen an ihnen, erst dadurch entsteht Bewegung.
+        explanation: Das Skelett stützt, schützt und ist die Grundlage der Bewegung.
+      - type: true-false
+        id: knochen-tot
+        text: Knochen sind tot. Sie wachsen nicht und bauen sich nie um.
+        answer: false
+        explanation: Knochen leben. Sie wachsen, werden ständig umgebaut und heilen nach einem Bruch.
+      - type: number
+        id: knochen-anzahl
+        text: Wie viele Knochen hat ein Erwachsener ungefähr? Bis zu 10 daneben zählt noch als richtig.
+        answer: 206
+        tolerance: 10
+        unit: Knochen
+        mistakes:
+          - answer: 650
+            message: Das ist ungefähr die Zahl der Muskeln, nicht der Knochen. Ein Erwachsener hat etwa 206 Knochen.
+          - answer: 33
+            message: Das ist etwa die Zahl der Wirbel, aus denen die Wirbelsäule besteht, nicht das ganze Skelett.
+        hint: Ein Erwachsener hat weniger als ein Neugeborenes, weil viele Knochen zusammenwachsen.
+        explanation: Ein Erwachsener hat etwa 206 Knochen. Die Zahl schwankt ein wenig von Mensch zu Mensch.

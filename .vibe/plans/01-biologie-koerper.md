@@ -32,6 +32,7 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - Archetyp `explainer`: Seiten erklären mit Bildern, dazwischen Übungen; `quiz` hätte keine Erklärung, `interactive` ist für ein eigenes Spielmodell. Interaktive Teile (Arm-Modell, Nachweise, Reise des Nährstoff-Teilchens) sind Vue-Komponenten im Explainer. (Vorgabe des Issues #410.)
 - Strang `biologie/mensch`, nur Welle 1 (Stufe 5-6), Branch `work`. Nie Push auf `main`.
 - Nur Deutsch, keine Sprachausgabe (Regeln 2).
+- `scope` ja: die App hat eine `open-task` (Pausenkiosk), das Tutor-Urteil braucht den Umfang; `scope` steht dann in `src/app.yaml` und auf jeder Seite.
 
 ## Notes
 
@@ -227,13 +228,13 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Körperumriss: Fable-Agent zeichnet die Silhouette mit Ebenen Skelett, Muskeln, Verdauung (SVG, viewBox, Farben, Muster zusätzlich zur Farbe) nach src/images/; Nachweis; Meldung an den Orchestrator mit Dateiname, viewBox, Farben, Ebenen.
+- [x] Körperumriss: Fable-Agent zeichnet die Silhouette mit Ebenen Skelett, Muskeln, Verdauung (SVG, viewBox, Farben, Muster zusätzlich zur Farbe) nach src/images/; Nachweis; Meldung an den Orchestrator mit Dateiname, viewBox, Farben, Ebenen.
 - [ ] Musterseite bewegung/skelett komplett: Komponente Koerperumriss mit Test, Seite mit Ertast-Versuch, labelled-figure, Bildern mit Nachweis (Vesalius, Tierskelett), vier Übungen mit eigenem info je Fehler; app.yaml, chapter.yaml, LICENSE, LICENSE-CONTENT.md, README. Danach lernapps check und Lernenden-Prüfung.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix

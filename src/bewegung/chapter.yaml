@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Knochen, Gelenke und Muskeln
+summary: |
+  Beim Sporttag der Klasse 6b rennen, springen und werfen alle. Was trägt den Körper dabei, wo knickt er ab, und was
+  zieht ihn in Bewegung? In diesem Kapitel zeichnen wir das Skelett in den Körperumriss, schauen uns Gelenke an und
+  bauen ein Armmodell mit Beuger und Strecker.
+pages: [skelett]

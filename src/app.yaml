@@ -1,10 +1,26 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/mensch
+title: "Mein Körper: Bewegung, Ernährung und Verdauung"
+intro: |
+  Wie bewegt sich dein Körper? Was steckt in deinem Essen? Und wohin geht es, wenn du es gegessen hast? Diese App
+  begleitet die Klasse 6b beim Sporttag: Jona, Selin, Mia und ihre Lehrerin Frau Berg. Du erkundest dein Skelett, deine
+  Muskeln, die Nährstoffe und die Verdauungsorgane. Ein Körperumriss wächst mit: In ihn zeichnen wir Seite für Seite ein
+  weiteres Organsystem ein. Für die Klassen 5 und 6.
 languages: [de]
-chapters: [thema]
+chapters: [bewegung]
+sources:
+  - title: Klexikon, Skelett
+    url: https://klexikon.zum.de/wiki/Skelett
+scope:
+  text: |
+    Die App führt in den Bewegungsapparat, die Nährstoffe, die Verdauungsorgane und den Energiebedarf des Menschen ein.
+    Ein neutraler Körperumriss von vorn zeigt Schicht für Schicht das Skelett, die Muskeln und die Verdauungsorgane.
+    Eine Klasse 6b mit Jona, Selin, Mia und Frau Berg erlebt einen Sporttag und trägt die Geschichte. Die Seiten
+    gehen vom Sehen und Ausprobieren (Knochen ertasten, Nährstoffe nachweisen) zum Erklären und Üben. Wo
+    ein Urteil gefragt ist, zählen die Gründe: Was ist ein Fakt, was eine Wertung, was spricht dafür und dagegen.
+  out:
+    - "Atmung, Blut, Herz und Kreislauf"
+    - "was in der Zelle mit den Stoffen geschieht und die Enzyme der Verdauung"
+    - "Sinne, Nerven und Hormone"
+    - "Krankheiten und medizinische Behandlung"
