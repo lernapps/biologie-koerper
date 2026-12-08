@@ -1,74 +1,60 @@
 # Lebensmittel für den Tagesteller (erfundene Portionen). group: die Lebensmittelgruppe (getreide: Getreide und Kartoffeln,
 # gemuese, obst, eiweiss: Eiweißlieferanten wie Ei, Hülsenfrüchte, Fisch, milch: Milch und Milchprodukte,
-# fett: Fette und Öle, getraenk: Getränke). vegetarisch: ohne Fleisch und Fisch. kcal: Energie der Portion, gerundet.
+# fett: Fette und Öle, getraenk: Getränke). vegetarisch: ohne Fleisch und Fisch. Die Portionen sind erfunden.
 # Quellen der Gruppen: DGE (Ernährungskreis, Grundlagen), FKE optimiX; die Zahlen sind gerundet und nur ein Beispiel.
 - id: vollkornbrot
   label: Vollkornbrot, 2 Scheiben
   group: getreide
   vegetarisch: true
-  kcal: 200
 - id: nudeln
   label: Vollkornnudeln, 1 Teller
   group: getreide
   vegetarisch: true
-  kcal: 320
 - id: kartoffeln
   label: Kartoffeln, 3 Stück
   group: getreide
   vegetarisch: true
-  kcal: 180
 - id: gemuese
   label: Gemüsesticks, 1 Schälchen
   group: gemuese
   vegetarisch: true
-  kcal: 40
 - id: salat
   label: gemischter Salat, 1 Schüssel
   group: gemuese
   vegetarisch: true
-  kcal: 60
 - id: apfel
   label: Apfel, 1 Stück
   group: obst
   vegetarisch: true
-  kcal: 70
 - id: banane
   label: Banane, 1 Stück
   group: obst
   vegetarisch: true
-  kcal: 100
 - id: ei
   label: gekochtes Ei, 1 Stück
   group: eiweiss
   vegetarisch: true
-  kcal: 80
 - id: linsen
   label: Linsensuppe, 1 Teller
   group: eiweiss
   vegetarisch: true
-  kcal: 250
 - id: haehnchen
   label: Hähnchenbrust, 1 Stück
   group: eiweiss
   vegetarisch: false
-  kcal: 200
 - id: joghurt
   label: Naturjoghurt, 1 Becher
   group: milch
   vegetarisch: true
-  kcal: 100
 - id: oel
   label: Olivenöl, 1 Esslöffel
   group: fett
   vegetarisch: true
-  kcal: 90
 - id: wasser
   label: Wasser, 1 Glas
   group: getraenk
   vegetarisch: true
-  kcal: 0
 - id: saftschorle
   label: Saftschorle, 1 Glas
   group: getraenk
   vegetarisch: true
-  kcal: 60

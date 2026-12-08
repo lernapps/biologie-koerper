@@ -80,7 +80,7 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
   const bending = task.goal === "gebeugt";
   const right = bending ? answer.beuger : answer.strecker;
   const other = bending ? answer.strecker : answer.beuger;
-  if (answer.beuger === 0 && answer.strecker === 0) return messages.none;
+  if (answer.beuger <= LOOSE && answer.strecker <= LOOSE) return messages.none;
   if (answer.beuger >= 60 && answer.strecker >= 60) return messages.both;
   if (other > right) return bending ? messages.extensorForBending : messages.flexorForStraightening;
   if (other > LOOSE) return messages.opposite;

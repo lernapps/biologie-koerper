@@ -1,9 +1,9 @@
 # Die Verdauungsorgane in der Reihenfolge des Weges der Nahrung. size: wie groß das Nährstoff-Teilchen dort noch ist
 # (4 = Brotstück, 1 = kleinster Baustein). Quellen: Klexikon (Verdauung), Barmer, apotheken.de; eigene Auswahl.
 - id: start
-  label: Pausenbrot auf dem Teller
+  label: Pausenbrot in Jonas Hand
   size: 5
-  hereHappens: Hier liegt das Brot noch ganz.
+  hereHappens: Hier ist das Brot noch ganz.
 - id: mund
   label: Mund
   size: 4
@@ -23,4 +23,4 @@
 - id: dickdarm
   label: Dickdarm
   size: 1
-  hereHappens: Dem Rest wird Wasser entzogen, der Rest wird eingedickt.
+  hereHappens: Dem Rest wird Wasser entzogen, und der Rest wird eingedickt.

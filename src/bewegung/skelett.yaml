@@ -24,7 +24,8 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: text
         text: |
-          Beim Sporttag der Klasse 6b fragt Jona: „Was trägt mich eigentlich, wenn ich renne?“ Am Ende dieser Seite
+          Die Klasse 6b hat Sporttag auf dem Sportplatz ihrer Schule. Die Kinder Jona, Selin und Mia sind elf Jahre alt, Frau
+          Berg ist ihre Lehrerin. Jona fragt: „Was trägt mich eigentlich, wenn ich renne?“ Am Ende dieser Seite
           kannst du seine Frage beantworten. Du kannst dann die wichtigsten Teile des **Skeletts** nennen und sagen,
           wozu sie dienen.
   - type: section
@@ -83,7 +84,7 @@ blocks:
         licence: gemeinfrei
       - type: definition
         term: Skelett
-        explanation: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben mehr, weil viele Knochen später zusammenwachsen.
+        explanation: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben über 300 Knochen und Knorpelstücke, von denen viele später zusammenwachsen.
       - type: table
         caption: Drei Aufgaben des Skeletts
         header: [Aufgabe, Beispiel]
@@ -131,55 +132,60 @@ blocks:
         pairsFrom: material
         distractors: [Oberarmknochen]
         explanation: Die Teile liegen von oben nach unten übereinander. Der Schädel sitzt am Kopf, der Brustkorb in der Brust, die Wirbelsäule in der Mitte des Rückens, das Becken unten am Rumpf und der Oberschenkelknochen im Bein.
+      - type: single-choice
+        id: kopf-sturz
+        text: Jona stürzt beim Rennen und schlägt mit dem Kopf auf den Boden. Er hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
+        options:
+          - text: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
+            correct: true
+            info: Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
+          - text: Das Gehirn ist so weich, dass ein Stoß ihm nichts ausmacht.
+            correct: false
+            info: Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz.
+          - text: Die Haare polstern den Stoß vollständig ab.
+            correct: false
+            info: Haare polstern kaum etwas ab. Der Schutz kommt vom Knochen des Schädels.
+        explanation: Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.
       - type: matching
         id: was-schuetzt-was
-        text: "Jona fragt: Welcher Teil des Skeletts gehört zu welcher Aufgabe? Ordne zu."
+        text: Wer schützt oder stützt in diesen Fällen? Ordne jedem Fall den Teil des Skeletts zu.
         pairs:
-          - left: Das Gehirn liegt geschützt in
-            right: dem Schädel
-          - left: Herz und Lunge liegen geschützt in
-            right: dem Brustkorb
-          - left: Den Körper aufrecht halten hilft vor allem
+          - left: Selin bekommt beim Ballspiel einen Ball gegen die Brust.
+            right: der Brustkorb
+          - left: Mia trägt einen schweren Rucksack auf dem Rücken.
             right: die Wirbelsäule
+          - left: Jona stößt sich beim Hochsprung am Kopf.
+            right: der Schädel
         distractors: [der Oberarmknochen]
-        explanation: Der Schädel umgibt das Gehirn wie ein Helm, der Brustkorb umgibt Herz und Lunge wie ein Käfig, und die Wirbelsäule trägt den Oberkörper und den Kopf.
-      - type: multiple-choice
-        id: aufgaben-skelett
-        text: Was leistet dein Skelett?
+        explanation: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und der Schädel schützt das Gehirn.
+      - type: single-choice
+        id: bruch-heilt
+        text: Jona bricht sich beim Sturz den Arm. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
         options:
-          - text: Es gibt dem Körper Halt.
+          - text: Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist.
             correct: true
-            info: Richtig. Ohne Knochen würde der Körper in sich zusammensinken.
-          - text: Es schützt empfindliche Organe.
+            info: Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen.
+          - text: Der Gips hat die beiden Teile zusammengeklebt.
+            correct: false
+            info: Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst.
+          - text: Ein Knochen ist tot und wird im Gips nur wieder fest gedrückt.
+            correct: false
+            info: Knochen sind nicht tot. Sie bestehen aus lebendem Gewebe, das wachsen und heilen kann.
+        explanation: Dass ein Bruch heilt, zeigt, dass Knochen leben und sich umbauen.
+      - type: single-choice
+        id: knochen-baby
+        text: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, Jona nur etwa 206 Knochen. Wie kommt das?
+        options:
+          - text: Viele Knochen wachsen mit der Zeit zusammen.
             correct: true
-            info: Richtig. Der Schädel umgibt das Gehirn, der Brustkorb Herz und Lunge.
-          - text: Es verdaut die Nahrung.
+            info: Richtig. Aus mehreren kleinen Teilen werden mit dem Wachsen größere Knochen.
+          - text: Mit der Zeit gehen Knochen verloren, weil man sie abnutzt.
             correct: false
-            info: Das tun der Magen und der Darm. Die Verdauungsorgane lernst du später in dieser App kennen.
-          - text: Es bewegt den Körper allein.
+            info: Knochen gehen nicht verloren. Sie wachsen zusammen und werden stabiler.
+          - text: Ein Baby hat größere Knochen als ein Kind.
             correct: false
-            info: Knochen bewegen sich nicht von allein. Muskeln ziehen an ihnen, erst dadurch entsteht Bewegung.
-        explanation: Das Skelett stützt und schützt, und es ist die Grundlage der Bewegung. Zwei der Aussagen treffen zu.
-      - type: true-false
-        id: knochen-bruch
-        text: Weil Knochen tot sind, kann ein gebrochener Knochen nicht wieder zusammenwachsen.
-        answer: false
-        explanation: Knochen sind lebendig. Der Körper baut sie ständig um, darum heilt ein gebrochener Knochen und wächst wieder zusammen.
-      - type: number
-        id: knochen-anzahl
-        text: Wie viele Knochen hat ein Erwachsener ungefähr? Bis zu 10 daneben zählt noch als richtig.
-        answer: 206
-        tolerance: 10
-        unit: Knochen
-        mistakes:
-          - answer: 650
-            message: Das ist ungefähr die Zahl der Muskeln, nicht der Knochen. Lies noch einmal bei „Skelett“ nach.
-          - answer: 33
-            message: Das ist etwa die Zahl der Wirbel, aus denen die Wirbelsäule besteht, nicht das ganze Skelett.
-          - answer: 300
-            message: Über 300 Knochen und Knorpelstücke haben Neugeborene. Bei Erwachsenen sind viele davon zusammengewachsen, darum sind es weniger.
-        hint: Die Zahl steht bei der Erklärung des Wortes „Skelett“.
-        explanation: Ein Erwachsener hat etwa 206 Knochen. Die Zahl schwankt ein wenig von Mensch zu Mensch.
+            info: Babys sind kleiner, ihre Knochen auch. Es sind nur mehr einzelne Teile.
+        explanation: Die Zahl wird kleiner, weil Knochen zusammenwachsen, nicht weil welche fehlen.
   - type: section
     id: ausblick
     title: Jonas Antwort und der nächste Schritt

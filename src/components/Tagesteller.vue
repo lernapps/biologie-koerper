@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // A plate that the learner fills with foods for an invented person. The foods come from the data file; the plate shows
-// which food groups it covers and the energy of the foods as information. It is the input of a task (Tagesteller.ts):
+// which food groups it covers. It is the input of a task (Tagesteller.ts):
 // it emits the foods on the plate. Own work, CC BY-SA 4.0, Oliver Jägle.
 import { computed, ref } from "vue";
 import { generate, groupsOf, type Group } from "./Tagesteller.ts";
@@ -18,7 +18,6 @@ const props = defineProps<{
     label: string;
     group: "getreide" | "gemuese" | "obst" | "eiweiss" | "milch" | "fett" | "getraenk";
     vegetarisch: boolean;
-    kcal: number;
   }[];
   /** The names of the food groups. */
   groups: {
@@ -38,8 +37,6 @@ const props = defineProps<{
   /** The sentence about the groups on the plate, with {groups}, and the word for none. */
   covers: string;
   none: string;
-  /** The sentence about the energy, with {kcal} and {kj}. */
-  energy: string;
   /** The task number, which the explainer gives. */
   seed: number;
   /** Whether the explainer checked the answer the plate gives now. */
@@ -55,8 +52,6 @@ const offered = computed(() => props.foods.filter((f) => !task.value.vegetarian 
 const plateFoods = computed(() =>
   onPlate.value.map((id) => props.foods.find((f) => f.id === id)).filter((f) => f !== undefined),
 );
-const kcal = computed(() => plateFoods.value.reduce((sum, f) => sum + f.kcal, 0));
-const kj = computed(() => Math.round((kcal.value * 4.184) / 10) * 10);
 const coveredGroups = computed(() =>
   groupsOf({ foods: onPlate.value }, props.foods)
     .map((g: Group) => props.groups[g])
@@ -79,7 +74,6 @@ function toggle(id: string): void {
           <li v-for="f in offered" :key="f.id">
             <button type="button" class="teller-knopf" :aria-pressed="onPlate.includes(f.id)" @click="toggle(f.id)">
               <span>{{ f.label }}</span>
-              <span class="teller-kcal">{{ f.kcal }} kcal</span>
             </button>
           </li>
         </ul>
@@ -91,7 +85,6 @@ function toggle(id: string): void {
         </ul>
         <p v-else class="teller-leer">{{ none }}</p>
         <p class="teller-info">{{ covers.replace("{groups}", coveredGroups || none) }}</p>
-        <p class="teller-info">{{ energy.replace("{kcal}", String(kcal)).replace("{kj}", String(kj)) }}</p>
       </div>
     </div>
   </div>
@@ -150,11 +143,6 @@ function toggle(id: string): void {
   border-color: var(--page-accent);
   background: var(--page-surface);
   font-weight: 700;
-}
-
-.teller-kcal {
-  flex: none;
-  color: var(--page-muted);
 }
 
 .teller-platte {

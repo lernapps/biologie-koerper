@@ -5,9 +5,11 @@ title: "Mein Körper: Bewegung, Ernährung und Verdauung"
 intro: |
   Wie bewegt sich dein Körper? Was steckt in deinem Essen? Und wohin geht es, wenn du es gegessen hast? Diese App
   begleitet die Klasse 6b beim Sporttag: Jona, Selin, Mia und ihre Lehrerin Frau Berg. Du erkundest dein Skelett, deine
-  Muskeln, die Nährstoffe und die Verdauungsorgane. Ein Körperumriss wächst mit: Seite für Seite zeichnen wir weitere Teile
-  deines Körpers hinein. Für die Klassen 5 und 6.
+  Muskeln, die Nährstoffe und die Verdauungsorgane. Ein Körperumriss zeigt dir, wo im Körper die Knochen, die Muskeln und die
+  Verdauungsorgane liegen. Für die Klassen 5 und 6.
 languages: [de]
+tasks:
+  start: first
 chapters: [bewegung, essen-und-verdauung, energie-und-ernaehrung]
 tutor:
   rules: |
@@ -15,6 +17,12 @@ tutor:
 sources:
   - title: Klexikon, Skelett
     url: https://klexikon.zum.de/wiki/Skelett
+  - title: Klexikon, Verdauung
+    url: https://klexikon.zum.de/wiki/Verdauung
+  - title: Klexikon, Muskel
+    url: https://klexikon.zum.de/wiki/Muskel
+  - title: Deutsche Gesellschaft für Ernährung, Referenzwerte für die Nährstoffzufuhr
+    url: https://www.dge.de/wissenschaft/referenzwerte/
 scope:
   text: |
     Die App führt in den Bewegungsapparat, die Nährstoffe, die Verdauungsorgane und den Energiebedarf des Menschen ein.

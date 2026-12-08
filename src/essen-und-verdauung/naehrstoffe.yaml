@@ -43,22 +43,27 @@ blocks:
     blocks:
       - type: text
         text: |
-          Essen besteht aus **Nährstoffen**. Dein Körper braucht sie zum Wachsen, für Kraft und damit alles im Körper
-          funktioniert. Es gibt drei große Gruppen und drei kleine, die der Körper nur in kleinen Mengen braucht.
+          Essen besteht aus **Nährstoffen**. Dein Körper braucht sie zum Wachsen, für **Energie** (die Kraft, mit der du
+          dich bewegst und warm bleibst) und damit alles im Körper funktioniert. Wir unterscheiden sechs Gruppen. Vitamine
+          und Mineralstoffe braucht der Körper nur in kleinen Mengen.
       - type: table
         caption: Die Nährstoffe und was sie tun
         header: [Nährstoff, Aufgabe, Beispiele]
         rowHeaders: true
         rows:
-          - [Kohlenhydrate, "liefern schnell Energie", "Brot, Nudeln, Kartoffeln, Reis"]
+          - [
+              Kohlenhydrate,
+              "liefern schnell Energie, zum Beispiel Stärke (in Brot und Kartoffeln) und Zucker",
+              "Brot, Nudeln, Kartoffeln, Reis",
+            ]
           - [Fette, "speichern viel Energie", "Butter, Öl, Nüsse"]
-          - [Eiweiße, "sind Baustoffe, zum Beispiel für Muskeln", "Ei, Milch, Hülsenfrüchte"]
+          - [Eiweiße, "bauen den Körper auf, zum Beispiel die Muskeln", "Ei, Milch, Hülsenfrüchte"]
           - [Vitamine, "schützen und regeln, liefern keine Energie", "Paprika, Obst, Gemüse"]
-          - [Mineralstoffe, "sind Baustoffe, zum Beispiel für Knochen und Zähne", "Milch, Käse, Gemüse"]
+          - [Mineralstoffe, "bauen mit und regeln, zum Beispiel Calcium für Knochen und Zähne", "Milch, Käse, Gemüse"]
           - [Ballaststoffe, "sind schwer verdaulich und halten die Verdauung in Gang", "Vollkornbrot, Haferflocken"]
       - type: definition
         term: Nährstoffe
-        explanation: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht.
+        explanation: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
       - type: note
         title: Merke
         blocks:
@@ -93,53 +98,70 @@ blocks:
           - left: hält die Verdauung in Gang
             right: Ballaststoffe
         explanation: Kohlenhydrate, Fette und Eiweiße liefern Energie oder Baustoffe. Vitamine und Mineralstoffe braucht der Körper nur in kleinen Mengen, und Ballaststoffe helfen dem Darm.
-      - type: multiple-choice
-        id: kohlenhydrate-lebensmittel
-        text: Welche Lebensmittel enthalten besonders viele Kohlenhydrate?
-        options:
-          - text: Nudeln
-            correct: true
-            info: Richtig. Nudeln bestehen zum großen Teil aus Stärke, einem Kohlenhydrat.
-          - text: Kartoffeln
-            correct: true
-            info: Richtig. Auch Kartoffeln enthalten viel Stärke.
-          - text: Olivenöl
-            correct: false
-            info: Öl besteht fast nur aus Fett. Es liefert viel Energie, aber kaum Kohlenhydrate.
-          - text: Butter
-            correct: false
-            info: Butter besteht zum großen Teil aus Fett, nicht aus Kohlenhydraten.
-        explanation: Brot, Nudeln, Kartoffeln und Reis sind reich an Kohlenhydraten. Öl und Butter sind reich an Fett.
-      - type: true-false
-        id: vitamine-energie
-        text: Vitamine liefern dem Körper Energie.
-        answer: false
-        explanation: Vitamine liefern keine Energie. Sie schützen und regeln den Körper. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen.
-      - type: number
-        id: fett-energie
-        text: Wie viel Energie liefert 1 g Fett ungefähr? Bis zu 3 kJ daneben zählt noch als richtig.
-        answer: 37
-        tolerance: 3
-        unit: kJ
+      - type: matching
+        id: packungen-deuten
+        text: Mia vergleicht drei Packungen. Welche gehört zu welchem Lebensmittel? Lies die Werte je 100 g.
+        material:
+          - type: table
+            caption: Die Werte der drei Packungen, je 100 g (gerundet, als Beispiel)
+            header: [Packung, Fett, Kohlenhydrate, Eiweiß]
+            rowHeaders: true
+            rows:
+              - [A, "1 g", "70 g", "12 g"]
+              - [B, "99 g", "0 g", "0 g"]
+              - [C, "0,2 g", "4 g", "12 g"]
+        pairs:
+          - left: Packung A
+            right: Nudeln
+          - left: Packung B
+            right: Olivenöl
+          - left: Packung C
+            right: Magerquark
+        distractors: [Marmelade]
+        explanation: Nudeln bestehen vor allem aus Kohlenhydraten, Öl fast nur aus Fett, und Magerquark hat kaum Fett, aber viel Eiweiß. Marmelade hätte viele Kohlenhydrate, aber kaum Eiweiß.
+      - type: generated
+        id: fett-kj
+        given:
+          fett: { oneOf: [5, 10, 15, 20, 30] }
+        task:
+          text: "Jonas Pausenbrot hat {{fett}} g Fett. Ein Gramm Fett liefert etwa 37 kJ. Wie viel Energie in kJ liefert das Fett im Brot?"
+        answer: { value: "fett * 37", compare: { number: { format: integer } } }
         mistakes:
-          - answer: 17
-            message: Das ist der Wert für ein Gramm Kohlenhydrate oder Eiweiß. Fett liefert mehr als doppelt so viel Energie.
-        hint: Die Tabelle „Wie viel Energie ein Gramm liefert“ hilft dir.
-        explanation: Fett liefert je Gramm etwa 37 Kilojoule, mehr als doppelt so viel wie Kohlenhydrate oder Eiweiße.
+          - value: "fett * 17"
+            message: Du hast mit 17 kJ gerechnet. Das gilt für ein Gramm Kohlenhydrate oder Eiweiß. Fett liefert mehr, nämlich etwa 37 kJ je Gramm.
+          - value: "fett"
+            message: Du hast die Zahl der Gramm nicht mit der Energie je Gramm malgenommen.
+        hint: Rechne die Gramm Fett mal 37 kJ je Gramm.
+        steps:
+          - "$\\text{{{fett}} g} \\cdot 37\\,\\frac{\\text{kJ}}{\\text{g}} = {{answer}}\\text{ kJ}$, also {{answer}} kJ."
       - type: single-choice
-        id: ballaststoffe
-        text: Selin sagt, Ballaststoffe seien unnütz, weil der Körper sie kaum verwerten kann. Was stimmt?
+        id: vitamine-tablette
+        text: Mia nimmt eine Vitamintablette und ist danach trotzdem müde und hungrig. Selin sagt, Vitamine müssten ihr doch Kraft geben. Was stimmt?
+        options:
+          - text: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
+            correct: true
+            info: Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
+          - text: Vitamine geben erst nach einer Stunde Kraft.
+            correct: false
+            info: Auch später geben Vitamine keine Energie. Sie helfen dem Körper nur bei seinen Aufgaben.
+          - text: Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit.
+            correct: false
+            info: Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
+        explanation: Energie liefern nur Kohlenhydrate, Fette und Eiweiße.
+      - type: single-choice
+        id: ballaststoffe-urteil
+        text: Selin sagt, Ballaststoffe seien überflüssig, weil der Körper aus ihnen keine Energie gewinnt. Was stimmt?
         options:
           - text: Sie sind wichtig, weil sie die Verdauung in Gang halten.
             correct: true
-            info: Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung.
-          - text: Sie sind gefährlich und man sollte sie meiden.
+            info: Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung, auch ohne Energie zu liefern.
+          - text: Sie sind nur Füllstoffe ohne jede Wirkung.
             correct: false
-            info: Ballaststoffe sind nicht gefährlich. Vollkornbrot und Haferflocken enthalten viele davon.
-          - text: Sie liefern von allen Nährstoffen die meiste Energie.
+            info: Sie wirken im Darm. Vollkornbrot und Haferflocken enthalten viele davon und helfen der Verdauung.
+          - text: Sie sind schädlich und man sollte sie meiden.
             correct: false
-            info: Die meiste Energie liefern Fette. Ballaststoffe kann der Körper kaum verwerten.
-        explanation: "Dass der Körper Ballaststoffe kaum verwertet, ist gerade ihre Aufgabe: Sie halten die Verdauung in Gang."
+            info: Ballaststoffe sind nicht schädlich. Sie gehören zu einer ausgewogenen Ernährung.
+        explanation: "Dass sie kaum Energie liefern, ändert nichts an ihrer Aufgabe: Sie halten die Verdauung in Gang."
   - type: section
     id: ausblick
     title: Jonas Brot und der nächste Schritt

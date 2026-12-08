@@ -18,11 +18,11 @@ import {
 } from "./Tagesteller.ts";
 
 const foods: Food[] = [
-  { id: "brot", label: "Brot", group: "getreide", vegetarisch: true, kcal: 200 },
-  { id: "gemuese", label: "Gemüse", group: "gemuese", vegetarisch: true, kcal: 40 },
-  { id: "ei", label: "Ei", group: "eiweiss", vegetarisch: true, kcal: 80 },
-  { id: "huhn", label: "Hähnchen", group: "eiweiss", vegetarisch: false, kcal: 200 },
-  { id: "wasser", label: "Wasser", group: "getraenk", vegetarisch: true, kcal: 0 },
+  { id: "brot", label: "Brot", group: "getreide", vegetarisch: true },
+  { id: "gemuese", label: "Gemüse", group: "gemuese", vegetarisch: true },
+  { id: "ei", label: "Ei", group: "eiweiss", vegetarisch: true },
+  { id: "huhn", label: "Hähnchen", group: "eiweiss", vegetarisch: false },
+  { id: "wasser", label: "Wasser", group: "getraenk", vegetarisch: true },
 ];
 const props: Props = {
   tasks: [
@@ -57,6 +57,15 @@ test("other right plates count: more foods, as long as every group is there", ()
   expect(check(task, { foods: ["brot", "gemuese", "huhn", "wasser"] }, props)).toBe(true);
   expect(groupsOf({ foods: ["brot", "wasser"] }, foods).sort()).toEqual(["getraenk", "getreide"]);
   expect(missing(task, { foods: ["brot"] }, foods)).toEqual(["gemuese", "eiweiss"]);
+});
+
+test("milk products count as protein", () => {
+  const task = generate(1, props);
+  const milk: Food = { id: "joghurt", label: "Joghurt", group: "milch", vegetarisch: true };
+  const more = { ...props, foods: [...foods, milk] };
+  const t = generate(1, more);
+  expect(check(t, { foods: ["brot", "gemuese", "joghurt"] }, more)).toBe(true);
+  expect(task.needs).toContain("eiweiss");
 });
 
 test("a vegetarian plate may not have meat", () => {

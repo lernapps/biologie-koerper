@@ -26,22 +26,28 @@ blocks:
     title: Erst planen, dann testen
     blocks:
       - type: table
-        caption: Ein Experiment hat vier Schritte
+        caption: Ein Experiment hat vier Schritte und einen Schluss
         header: [Schritt, Frage, Beispiel von Mia]
         rowHeaders: true
         rows:
-          - [Vermutung, "Was glaubst du?", "Im Brot ist Stärke."]
-          - [Variable, "Was änderst du?", "Das Lebensmittel: Brot oder Butter."]
+          - [Vermutung, "Was glaubst du, bevor du es prüfst?", "Im Brot ist Stärke."]
+          - [
+              Variable,
+              "Was änderst du von Test zu Test? Alles andere bleibt gleich.",
+              "Das Lebensmittel: Brot oder Butter.",
+            ]
           - [Kontrolle, "Womit vergleichst du?", "Mit Wasser, in dem keine Stärke ist."]
           - [Ergebnis, "Was siehst du?", "Das Brot färbt sich blauviolett, das Wasser bleibt gelbbraun."]
+          - [Schluss, "Was heißt das?", "Im Brot ist Stärke."]
       - type: note
         title: Zum Mitmachen mit der Lehrkraft
         blocks:
           - type: text
             text: |
               **Stärke mit Iodlösung:** Das darf nur die Lehrkraft vorbereiten, du trägst eine Schutzbrille. Iodlösung ist
-              braun und färbt Haut und Kleidung. Gelangt etwas auf die Haut, spüle es sofort mit klarem Wasser ab. Entsorgt
-              wird nach Anweisung der Lehrkraft. Tropfe wenige Tropfen auf eine Probe: Mit Stärke wird sie blauviolett.
+              braun und färbt Haut und Kleidung. Gelangt etwas auf die Haut, spüle es sofort mit klarem Wasser ab, und gelangt etwas in
+              die Augen, spüle lange mit Wasser und sage der Lehrkraft sofort Bescheid. Probiere nichts davon, wasche danach
+              die Hände, und entsorgt wird nach Anweisung der Lehrkraft. Tropfe wenige Tropfen auf eine Probe: Mit Stärke wird sie blauviolett.
       - type: note
         title: Zum Mitmachen, in der Klasse oder zu Hause
         blocks:
@@ -59,12 +65,16 @@ blocks:
         header: [Nährstoff, Nachweis, Ergebnis]
         rowHeaders: true
         rows:
-          - [Stärke, "Iodlösung", "blauviolett, sonst gelbbraun"]
+          - ["Stärke (ein Kohlenhydrat)", "Iodlösung", "blauviolett, sonst gelbbraun"]
           - [Fett, "Fettfleckprobe", "durchscheinender Fleck"]
-          - [Traubenzucker, "Teststreifen", "der Streifen färbt sich"]
+          - ["Traubenzucker (ein Kohlenhydrat)", "Teststreifen", "der Streifen färbt sich"]
+      - type: text
+        text: |
+          Der **Teststreifen** für Traubenzucker ist ein kleiner Papierstreifen aus dem Fachhandel. Du hältst ihn kurz in
+          die Flüssigkeit. Ist Traubenzucker darin, färbt er sich. Das macht die Lehrkraft vor oder ihr nutzt es nur mit ihr.
       - type: definition
         term: Kontrolle
-        explanation: Die Kontrolle ist ein Ansatz, bei dem du weißt, was herauskommen muss. Mit Wasser siehst du, wie ein Test ohne den Nährstoff aussieht.
+        explanation: Die Kontrolle ist ein zweiter Test zum Vergleichen, bei dem du schon weißt, was herauskommt. Mit Wasser siehst du, wie ein Test ohne den Nährstoff aussieht.
       - type: note
         title: Merke
         blocks:
@@ -146,41 +156,52 @@ blocks:
         explanation: Zuerst überlegst du, was du glaubst (Vermutung). Dann legst du fest, was du änderst (Variable) und womit du vergleichst (Kontrolle). Am Ende hältst du fest, was du siehst (Ergebnis).
       - type: single-choice
         id: kontrolle-wasser
-        text: Warum macht Mia beim Stärkenachweis auch einen Test mit Wasser?
+        text: Mia testet Brot mit Iodlösung und macht zusätzlich einen Test mit Wasser. Warum?
         options:
-          - text: Damit sie sieht, wie die Lösung ohne Stärke aussieht.
+          - text: Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann.
             correct: true
-            info: Richtig. Mit Wasser weiß sie, was ohne Stärke herauskommt, und kann das Brot damit vergleichen.
-          - text: Weil Wasser auch Stärke enthält.
+            info: Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
+          - text: Das Wasser verdünnt die Iodlösung, sonst wirkt sie nicht.
             correct: false
-            info: Wasser enthält keine Stärke. Darum ist es eine gute Kontrolle.
-          - text: Weil man die Iodlösung mit Wasser verdünnen muss, um sie zu sehen.
+            info: Die Kontrolle ist ein eigener Test zum Vergleichen. Sie wird nicht in den anderen Test gegossen.
+          - text: Im Brot steckt viel Wasser, das muss mitgetestet werden.
             correct: false
-            info: Die Kontrolle ist ein eigener Ansatz zum Vergleichen, kein Verdünnen.
+            info: Dass im Brot Wasser steckt, ist für den Stärkenachweis nicht wichtig. Das reine Wasser dient nur zum Vergleichen.
         explanation: Die Kontrolle zeigt, wie das Ergebnis ohne den Nährstoff aussieht.
-      - type: matching
-        id: nachweis-ergebnis
-        text: Welches Ergebnis zeigt welcher Nachweis?
-        pairs:
-          - left: Iodlösung auf Stärke
-            right: färbt sich blauviolett
-          - left: Fettfleckprobe auf Fett
-            right: durchscheinender Fleck im Papier
-          - left: Teststreifen in Traubenzuckerlösung
-            right: der Streifen färbt sich
-        distractors: [Wasser kocht]
-        explanation: Jeder Nachweis hat sein eigenes Ergebnis. Ohne den Nährstoff bleibt Iodlösung gelbbraun, das Papier hat keinen Fleck und der Streifen bleibt hell.
-      - type: true-false
-        id: iod-alles-blau
-        text: Iodlösung färbt jedes Lebensmittel blau.
-        answer: false
-        explanation: Iodlösung wird nur blauviolett, wenn Stärke da ist. Bei Butter oder Wasser bleibt sie gelbbraun.
+      - type: single-choice
+        id: ergebnis-deuten
+        text: Mia tropft Iodlösung auf eine Kartoffelscheibe, auf Apfelsaft und auf Wasser. Nur die Kartoffel wird blauviolett. Was weiß Mia jetzt?
+        options:
+          - text: In der Kartoffel ist Stärke, im Apfelsaft und im Wasser nicht.
+            correct: true
+            info: Richtig. Blauviolett zeigt Stärke. Gelbbraun heißt, dass keine Stärke da ist.
+          - text: Apfelsaft und Wasser enthalten überhaupt keine Nährstoffe.
+            correct: false
+            info: Der Test zeigt nur Stärke. Apfelsaft enthält zum Beispiel Zucker, den Iodlösung nicht anzeigt.
+          - text: Iod färbt alles Feste blau, Flüssigkeiten nie.
+            correct: false
+            info: Es kommt nicht darauf an, ob etwas fest oder flüssig ist. Iod wird nur mit Stärke blauviolett.
+        explanation: Jeder Nachweis zeigt nur seinen eigenen Nährstoff.
+      - type: single-choice
+        id: fehlschluss
+        text: Selin macht die Fettfleckprobe mit Nudeln. Es bleibt kein Fleck auf dem Papier. Selin sagt, in Nudeln seien keine Nährstoffe. Was ist falsch daran?
+        options:
+          - text: Die Probe zeigt nur Fett. Nudeln können trotzdem andere Nährstoffe enthalten, zum Beispiel Stärke.
+            correct: true
+            info: Richtig. Dass kein Fett nachgewiesen wurde, sagt nichts über die anderen Nährstoffe. Nudeln enthalten viel Stärke.
+          - text: Die Probe war zu kurz, nach einer Stunde wäre ein Fleck da.
+            correct: false
+            info: Nudeln enthalten kaum Fett. Auch eine längere Wartezeit würde keinen Fleck zeigen.
+          - text: Ohne Kontrolle kann man gar nichts aus dem Ergebnis schließen.
+            correct: false
+            info: "Eine Kontrolle hilft beim Deuten. Aber der Fehler liegt hier im Schluss: Ein Test zeigt nur einen Nährstoff."
+        explanation: "Aus einem negativen Ergebnis folgt nur: Dieser eine Nährstoff ist nicht da."
   - type: section
     id: ausblick
     title: Mias Ergebnis und der nächste Schritt
     blocks:
       - type: text
         text: |
-          Mias Ergebnis: Das Brot wird blauviolett, das Wasser bleibt gelbbraun. Im Brot ist also Stärke. Und was passiert mit
+          Mias Ergebnis: Das Brot wird blauviolett, das Wasser bleibt gelbbraun. Ihr Schluss: Im Brot ist Stärke. Und was passiert mit
           dieser Stärke, wenn Jona sein Brot isst? Darauf antwortet die nächste Seite: Das Nährstoff-Teilchen macht sich auf
           den Weg durch den Körper.

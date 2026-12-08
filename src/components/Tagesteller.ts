@@ -1,8 +1,7 @@
 // The logic of Tagesteller.vue, a plate that the learner fills for an invented person (Jona, Selin, Mia): pure
 // functions, which the build tests over fixed seeds. A task names a person and what the plate must cover. The foods are
 // the records of src/data/teller.yaml. A plate is balanced for the task when it has at least one food of each of the
-// groups the task asks for, and when it keeps to the person's wish (vegetarian). The plate shows the energy of the
-// foods in kilocalories as information; no task judges what a child should eat.
+// groups the task asks for, and when it keeps to the person's wish (vegetarian). No task judges what a child should eat.
 
 export type Group = "getreide" | "gemuese" | "obst" | "eiweiss" | "milch" | "fett" | "getraenk";
 
@@ -12,7 +11,6 @@ export interface Food {
   label: string;
   group: Group;
   vegetarisch: boolean;
-  kcal: number;
 }
 
 /** The props the logic needs. */
@@ -64,11 +62,13 @@ export function groupsOf(answer: Answer, foods: readonly Food[]): Group[] {
   for (const id of answer.foods) {
     const food = foods.find((f) => f.id === id);
     if (food) set.add(food.group);
+    // milk products give protein too, as the table of the page says
+    if (food?.group === "milch") set.add("eiweiss");
   }
   return [...set];
 }
 
-/** The groups the task needs that the plate does not have yet; a plate also counts eggs, pulses and milk together as protein. */
+/** The groups the task needs that the plate does not have yet; a plate counts milk products as protein too. */
 export function missing(task: Task, answer: Answer, foods: readonly Food[]): Group[] {
   const have = new Set(groupsOf(answer, foods));
   return task.needs.filter((group) => !have.has(group));
@@ -87,14 +87,14 @@ export function check(task: Task, answer: Answer, _props?: Props): boolean {
 
 /** A small set of foods for the logic when the props are not at hand (the build's tests give them). */
 const REFERENCE: readonly Food[] = [
-  { id: "vollkornbrot", label: "Vollkornbrot", group: "getreide", vegetarisch: true, kcal: 200 },
-  { id: "gemuese", label: "Gemüse", group: "gemuese", vegetarisch: true, kcal: 40 },
-  { id: "apfel", label: "Apfel", group: "obst", vegetarisch: true, kcal: 70 },
-  { id: "ei", label: "Ei", group: "eiweiss", vegetarisch: true, kcal: 80 },
-  { id: "joghurt", label: "Joghurt", group: "milch", vegetarisch: true, kcal: 100 },
-  { id: "oel", label: "Öl", group: "fett", vegetarisch: true, kcal: 90 },
-  { id: "wasser", label: "Wasser", group: "getraenk", vegetarisch: true, kcal: 0 },
-  { id: "haehnchen", label: "Hähnchen", group: "eiweiss", vegetarisch: false, kcal: 200 },
+  { id: "vollkornbrot", label: "Vollkornbrot", group: "getreide", vegetarisch: true },
+  { id: "gemuese", label: "Gemüse", group: "gemuese", vegetarisch: true },
+  { id: "apfel", label: "Apfel", group: "obst", vegetarisch: true },
+  { id: "ei", label: "Ei", group: "eiweiss", vegetarisch: true },
+  { id: "joghurt", label: "Joghurt", group: "milch", vegetarisch: true },
+  { id: "oel", label: "Öl", group: "fett", vegetarisch: true },
+  { id: "wasser", label: "Wasser", group: "getraenk", vegetarisch: true },
+  { id: "haehnchen", label: "Hähnchen", group: "eiweiss", vegetarisch: false },
 ];
 
 /** The ids of one food for each group the task needs, vegetarian ones. */
@@ -153,7 +153,7 @@ export function mistakes(task: Task, props?: Props): (Answer | undefined)[] {
 
 /** What the exercise is, for a tutor. */
 export const about = {
-  task: "Ein Teller, den das Kind für eine erfundene Person füllt: Es legt Lebensmittel aus einer Liste auf den Teller. Die Aufgabe nennt, welche Lebensmittelgruppen auf dem Teller vorkommen sollen (zum Beispiel Getreide, Gemüse und Eiweiß), manchmal ohne Fleisch und Fisch. Der Teller zeigt zu jedem Lebensmittel die Energie in Kilokalorien.",
+  task: "Ein Teller, den das Kind für eine erfundene Person füllt: Es legt Lebensmittel aus einer Liste auf den Teller. Die Aufgabe nennt, welche Lebensmittelgruppen auf dem Teller vorkommen sollen (zum Beispiel Getreide, Gemüse und Eiweiß), manchmal ohne Fleisch und Fisch.",
   answer: "Die Lebensmittel auf dem Teller.",
   correct:
     "Richtig, wenn von jeder verlangten Gruppe etwas auf dem Teller liegt und, wo verlangt, kein Fleisch oder Fisch.",

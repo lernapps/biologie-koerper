@@ -42,7 +42,7 @@ blocks:
     title: Was ausgewogen heißt
     blocks:
       - type: table
-        caption: Die Gruppen der Lebensmittel
+        caption: Die Gruppen der Lebensmittel, wie sie die Deutsche Gesellschaft für Ernährung im Ernährungskreis zeigt
         header: [Gruppe, Was sie liefert, Beispiele]
         rowHeaders: true
         rows:
@@ -105,7 +105,6 @@ blocks:
           plateHeading: Auf dem Teller
           covers: "Der Teller hat etwas aus: {groups}."
           none: noch nichts
-          energy: "Die Energie der Lebensmittel auf dem Teller: {kcal} kcal, das sind etwa {kj} kJ."
         examples:
           accepted:
             - answer: { foods: [vollkornbrot, gemuese, ei] }
@@ -121,24 +120,37 @@ blocks:
               seed: 2
             - answer: { foods: [] }
               seed: 1
-      - type: matching
-        id: gruppen-aufgaben
-        text: Welche Lebensmittelgruppe passt zu welcher Aufgabe im Körper?
-        pairs:
-          - left: Getreide und Kartoffeln
-            right: liefern Kohlenhydrate und damit Energie
-          - left: Gemüse und Obst
-            right: liefern Vitamine und Ballaststoffe
-          - left: Milch und Milchprodukte
-            right: liefern Calcium für Knochen und Zähne
-          - left: Eier und Hülsenfrüchte
-            right: liefern Eiweiß für die Muskeln
-        explanation: Jede Gruppe liefert etwas anderes. Darum ist eine Mischung aus mehreren Gruppen ausgewogen.
-      - type: true-false
-        id: suesses-weg
-        text: Wer ausgewogen isst, muss Süßes ganz weglassen.
-        answer: false
-        explanation: Auch Süßes kann zu einer ausgewogenen Ernährung gehören, in kleinen Mengen. Wichtig ist, dass der Rest abwechslungsreich ist.
+      - type: single-choice
+        id: nur-nudeln
+        text: Mia isst jeden Tag fast nur Nudeln mit Soße. Ist das ausgewogen?
+        options:
+          - text: Nein. Es fehlen Gruppen, zum Beispiel Gemüse und Obst, und damit Vitamine und Ballaststoffe.
+            correct: true
+            info: Richtig. Nudeln liefern Kohlenhydrate. Aber ausgewogen ist es erst, wenn mehrere Gruppen dabei sind.
+          - text: Ja. Nudeln liefern Energie, das reicht.
+            correct: false
+            info: Energie ist nur ein Teil. Der Körper braucht auch Eiweiß, Vitamine und Mineralstoffe aus anderen Gruppen.
+          - text: Nein, weil Nudeln ein schlechtes Lebensmittel sind.
+            correct: false
+            info: Kein Lebensmittel ist für sich allein schlecht. Es fehlt die Mischung mit anderen Gruppen.
+        explanation: Ausgewogen heißt abwechslungsreich, nicht ein einzelnes Lebensmittel.
+      - type: multiple-choice
+        id: fakt-oder-wertung
+        text: Frau Berg sammelt Sätze zum Pausenkiosk. Welche sind Fakten, also Sätze, die man prüfen kann?
+        options:
+          - text: Ein Apfel enthält Vitamine und Ballaststoffe.
+            correct: true
+            info: Richtig. Das kann man nachschauen oder nachweisen. Es ist ein Fakt.
+          - text: Brezeln liefern Kohlenhydrate und damit Energie.
+            correct: true
+            info: Richtig. Auch das lässt sich prüfen und ist ein Fakt.
+          - text: Äpfel schmecken am besten.
+            correct: false
+            info: Das ist eine Meinung, also eine Wertung. Anderen schmecken Brezeln besser.
+          - text: Süßes gehört nicht auf den Kiosk.
+            correct: false
+            info: Das ist eine Forderung, also eine Wertung. Man kann sie begründen, aber nicht wie einen Fakt prüfen.
+        explanation: Ein Fakt lässt sich prüfen. Eine Wertung sagt, was jemand gut oder richtig findet.
       - type: single-choice
         id: warum-ausgewogen
         text: "Selin hat Nudeln, Salat und Linsen auf dem Teller. Ihre Begründung: „Der Teller ist ausgewogen.“ Welcher Grund passt?"
