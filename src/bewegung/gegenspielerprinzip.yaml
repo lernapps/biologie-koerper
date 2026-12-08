@@ -70,12 +70,6 @@ blocks:
           Ein **Muskel** kann sich zusammenziehen. Dann wird er kürzer und dicker und zieht. Er kann nicht drücken. Für
           jede Richtung braucht ein Gelenk darum einen eigenen Muskel. Die zwei Muskeln arbeiten **gegeneinander**:
           Sie sind **Gegenspieler**.
-      - type: definition
-        term: Gegenspieler
-        explanation: Zwei Muskeln, die ein Gelenk in entgegengesetzte Richtungen bewegen. Wenn der eine zieht, lässt der andere locker.
-      - type: definition
-        term: Sehne
-        explanation: Eine Sehne ist ein fester Strang. Sie verbindet einen Muskel mit einem Knochen und überträgt den Zug des Muskels auf den Knochen.
       - type: table
         caption: Das Zusammenspiel am Ellbogen
         header: [Teil, Was er tut]
@@ -85,6 +79,12 @@ blocks:
           - [Strecker (Trizeps), "Liegt hinten am Oberarm. Er zieht sich zusammen und streckt den Arm wieder gerade."]
           - [Sehne, "Verbindet jeden Muskel mit dem Unterarmknochen."]
           - [Ellbogengelenk, "Lässt den Unterarm sich drehen wie ein Scharnier."]
+      - type: definition
+        term: Gegenspieler
+        explanation: Zwei Muskeln, die ein Gelenk in entgegengesetzte Richtungen bewegen. Wenn der eine zieht, lässt der andere locker.
+      - type: definition
+        term: Sehne
+        explanation: Eine Sehne ist ein fester Strang. Sie verbindet einen Muskel mit einem Knochen und überträgt den Zug des Muskels auf den Knochen.
       - type: note
         title: Merke
         blocks:
