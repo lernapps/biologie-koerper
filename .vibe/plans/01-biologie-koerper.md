@@ -33,6 +33,7 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - Strang `biologie/mensch`, nur Welle 1 (Stufe 5-6), Branch `work`. Nie Push auf `main`.
 - Nur Deutsch, keine Sprachausgabe (Regeln 2).
 - Zeichnungen: Vorhandenes vor Neuem (Nachtrag 3 der Regeln). Skelett: `Human skeleton front en.svg` (LadyofHats, gemeinfrei, Beschriftung entfernt) statt eigener Zeichnung. Verdauung: `Digestive system without labels.svg` (Mariana Ruiz, gemeinfrei). Eigen gezeichnet (Fable) bleibt: Körperumriss mit Ebenen als Übersicht „wo liegt was“ (von Menschen freigegeben; geprüft: keine freie Silhouette mit Ebenen gefunden, Servier „body outline“ 0 Treffer), Kugel- und Scharnier-Modell (Bewegungspfeile gibt es nicht), Figuren der Klasse 6b, Arm-Modell. Gelenk-Bau (Schnitt): `Joint ca.svg` (CC BY-SA 3.0, Jmarchn, Text änderbar) wird geholt und umbeschriftet; bis dahin die Fable-Zeichnung `gelenk-bau.svg`. Muskeln: keine freie Antagonisten-Zeichnung gefunden (Gray, Anatomography, OpenStax geprüft), darum ArmModell als eigene Komponente.
+- **Entscheidung des Menschen (über den Orchestrator, 2026-12-08):** „Nimm BodyParts3D für #410, erst mit 3D veröffentlichen.“ 3D-Skelett (Seite skelett) und zwei Gelenkmodelle (Schulter als Kugelgelenk, Ellbogen als Scharniergelenk, Seite gelenke) als `labelled-figure` mit `model`. Quelle BodyParts3D (DBCLS, CC BY-SA 2.1 JP, Bearbeitung unter CC BY-SA 4.0) oder Z-Anatomy (CC BY-SA 4.0). Der Merge wartet, bis 3D drin und geprüft ist. Grenzen: unter 1,5 MB je Modell, kein Draco/meshopt/KTX2, keine Weichteile, keine Geschlechtsorgane.
 - `scope` ja: die App hat eine `open-task` (Pausenkiosk), das Tutor-Urteil braucht den Umfang; `scope` steht dann in `src/app.yaml` und auf jeder Seite.
 
 ## Notes
@@ -278,6 +279,10 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+- [ ] 3D prüfen: Playwright mit CPU-Drosselung, vier Drehungen je Modell, Screenshots ansehen, jeder Marker an mindestens einer Ansicht am richtigen Teil, Teile ein- und ausblenden; dann Lernenden- und Fachprüfer über die beiden Seiten; Checkpoint Veröffentlichen neu an den Orchestrator mit Pfaden und Größen.
+- [ ] 3D-Modelle gelenke: Schultergelenk (Kugelgelenk) und Ellbogen (Scharniergelenk) als zwei kleine GLB mit Nachweis; labelled-figure mit model auf der Seite bewegung/gelenke.
+- [ ] 3D-Modell skelett: Teile holen, zusammenführen, vereinfachen, als GLB unter 1,5 MB nach src/models/skelett.glb mit Nachweis src/models/skelett.yaml; labelled-figure mit model und node je Marker auf der Seite bewegung/skelett; three@0.187.0 als devDependency.
+- [ ] 3D-Quelle prüfen (BodyParts3D, DBCLS, Z-Anatomy): Lizenz und Download-Seite selbst öffnen, Teile (FMA-Namen) für Skelett, Schultergelenk und Ellbogen auswählen, Nachweis klären.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
 - [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.

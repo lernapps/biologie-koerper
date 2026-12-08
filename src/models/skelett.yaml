@@ -1,0 +1,4 @@
+title: "Skelett des Menschen (3D, nur Knochen)"
+source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/ (Download: partof_BP3D_4.0_obj_99.zip, FMA-Konzepte); CC BY 4.0; Bearbeitung: nur die genannten Knochen ausgewählt, jede Gruppe zu einem Teil verbunden, Dreiecke verringert, Achsen gedreht, einfarbig gemacht, Knochen ohne Weichteile"
+author: "DBCLS, BodyParts3D"
+licence: CC-BY-4.0
