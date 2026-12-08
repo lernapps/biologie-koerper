@@ -94,4 +94,12 @@ Jede Übung steht auch in der Selbsteinschätzung und auf der Tutor-Seite: verst
 
 ## Rules learned from mistakes
 
-None yet.
+- Eine Seite beginnt mit dem Bild und dem Ertasten **nach** dem Ansehen: Wer Namen ertasten soll, hat sie vorher im Bild gesehen. (Lernenden-Prüfung der Seite `skelett`.)
+- Ein Schalter oder eine Komponente bekommt vor dem Bild einen Satz, was das Bild zeigt (hier: Umriss eines Menschen von vorn), und danach einen Satz, was man sehen soll.
+- Marker-Nummern sind in Erklärung und Übung **dieselben** für dasselbe Bild; Übungen nehmen eine Auswahl der Nummern, nie neue.
+- Eine Übung wiederholt keinen Satz aus Tabelle oder Merke-Kasten wörtlich: sie wendet an (umgekehrte Frage, Fall, andere Zahl). Der Merke-Kasten nennt nicht die Antwort einer Übung.
+- Kein Trick in falschen Optionen („auch ohne …“); falsche Optionen sind echte, glaubhafte Irrtümer.
+- Jede Seite beantwortet am Ende die Frage, mit der sie begann, und nennt den nächsten Schritt.
+- Rückmeldung zu Zahlen: typische falsche Zahlen (Zahl der Muskeln, der Wirbel, der Neugeborenen) mit eigener Nachricht; keine Rückmeldung, die eine nicht gelesene Tatsache einführt.
+- Wörter wie „Kapitel“ und „Organsystem“ sprechen Lernende nicht an: „diese App“, „später“, „Teile des Körpers“.
+- Mit `lernapps screenshots` und Playwright bei 360 und 1280 px prüfen; auf 360 px stehen alle Abschnitte untereinander, auf 1280 px sind sie mit „Weiter“ getrennt.
