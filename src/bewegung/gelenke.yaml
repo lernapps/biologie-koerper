@@ -67,7 +67,7 @@ blocks:
           Knochen mit Knochen. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen.
       - type: text
         text: |
-          Zwei Gelenke kannst du auch in 3D ansehen. Drück auf den Knopf unter dem Bild, dann kannst du die Knochen drehen.
+          Zwei Gelenke kannst du auch in 3D ansehen. Drück auf den Knopf im Bild, dann lädt das Modell. Zieh mit dem Finger oder der Maus, um die Knochen zu drehen. Tipp auf das Auge in der Liste, dann verschwindet ein Knochen.
           Das **Schultergelenk** ist ein Kugelgelenk. Der Kopf des Oberarmknochens liegt in einer flachen Pfanne am Schulterblatt.
       - type: labelled-figure
         image: images/modell-schulter.png
