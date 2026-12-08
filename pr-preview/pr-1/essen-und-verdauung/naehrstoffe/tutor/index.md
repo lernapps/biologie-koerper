@@ -64,7 +64,7 @@ Suche eine Verpackung von etwas, das du isst. Auf vielen steht eine Tabelle mit 
 ### Sechs Gruppen von Nährstoffen
 
 Essen besteht aus **Nährstoffen**. Dein Körper braucht sie zum Wachsen, für **Energie** (die Kraft, mit der du
-dich bewegst und warm bleibst) und damit alles im Körper funktioniert. Wir unterscheiden sechs Gruppen. Vitamine
+dich bewegst und warm bleibst) und damit alles im Körper funktioniert. Energie misst man in Kilojoule, kurz kJ: Je mehr kJ, desto mehr Energie. Wir unterscheiden sechs Gruppen. Vitamine
 und Mineralstoffe braucht der Körper nur in kleinen Mengen.
 
 Die Nährstoffe und was sie tun:
@@ -90,6 +90,10 @@ länger.
   über das Skelett.
 - **Ballaststoffe** stecken in Pflanzen und sind faserig. Der Körper kann sie kaum verwerten, sie wandern fast
   unverdaut durch den Darm. Darum füllen sie ihn und halten die Verdauung in Gang.
+
+- **Kohlenhydrate**: Kohlenhydrate sind Nährstoffe, die vor allem Energie liefern. Sie stecken zum Beispiel in Brot, Nudeln, Kartoffeln und Zucker.
+
+- **Eiweiße**: Eiweiße sind Nährstoffe, aus denen der Körper zum Beispiel Muskeln, Haut und Haare aufbaut. Sie stecken in Ei, Milch, Fleisch und Hülsenfrüchten.
 
 - **Nährstoffe**: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
 

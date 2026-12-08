@@ -69,8 +69,7 @@ Schalte die Muskeln ein. Welche Muskeln liegen über den Knochen von Arm und Bei
 **Merke: Ein Armmodell bauen (Pappe und Gummibänder)**
 
 Du brauchst zwei Pappstreifen als Knochen, eine Musterbeutelklammer (eine kleine Bastelklammer mit zwei Zinken, die
-Spitzen umbiegen) als Gelenk und zwei Gummibänder als Muskeln. Verbinde die Streifen mit der Klammer. Spanne ein Gummiband oben vom Oberarm zum Unterarm und
-eins unten, von den Pappstreifen aus gesehen. Ziehe an einem Band: Der Arm bewegt sich. Lasse das Band los und ziehe am anderen.
+Spitzen umbiegen) als Gelenk und zwei Gummibänder als Muskeln. Verbinde die Streifen mit der Klammer. Spanne ein Gummiband an der Vorderseite vom Oberarm-Streifen zum Unterarm-Streifen und ein zweites an der Rückseite. Ziehe an einem Band: Der Arm bewegt sich. Lasse das Band los und ziehe am anderen.
 
 ### Wer zieht, wer lässt los?
 

@@ -76,7 +76,7 @@ Die Gruppen der Lebensmittel, angelehnt an den Ernährungskreis der Deutschen Ge
 Kein einzelnes Lebensmittel liefert alles. Die Knochen und Zähne brauchen Calcium, das steckt zum Beispiel in
 Milch und Käse. Die Muskeln brauchen Eiweiß zum Aufbauen und Energie zum Arbeiten, das steckt in Linsen, Eiern
 und Brot. Der Darm braucht Ballaststoffe, damit die Verdauung in Gang bleibt, die stecken in Vollkornbrot, Gemüse
-und Obst. Darum ist eine Mischung aus mehreren Gruppen ausgewogen: Sie versorgt alle Teile des Körpers.
+und Obst. Fette und Öle brauchst du nur in kleinen Mengen, weil sie sehr viel Energie enthalten: Schon wenig reicht. Wasser brauchst du jeden Tag reichlich, denn der Körper besteht zu einem großen Teil aus Wasser, und du verlierst es zum Beispiel beim Schwitzen. Darum ist eine Mischung aus mehreren Gruppen ausgewogen: Sie versorgt alle Teile des Körpers.
 
 - **ausgewogen**: Eine Mahlzeit ist ausgewogen, wenn sie abwechslungsreich ist und von mehreren Lebensmittelgruppen etwas hat.
 

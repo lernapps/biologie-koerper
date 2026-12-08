@@ -79,7 +79,7 @@ Muskeln viel mehr arbeiten. Eine Kilokalorie ist etwa 4,2 Kilojoule. Wie viel En
 ungefähr brauchen, ist verschieden: Der Richtwert liegt zwischen etwa 1700 und 2400 Kilokalorien am Tag (etwa 7100
 bis 10 000 Kilojoule), je nachdem, wie viel sie sich bewegen und wie schnell sie wachsen.
 
-**Warum Energie nötig ist.** Jede Arbeit im Körper braucht Energie. Ein Muskel besteht aus Fasern, die sich
+**Warum Energie nötig ist.** Die Energie kommt aus dem Essen: aus den Kohlenhydraten, Fetten und Eiweißen, deren kJ du auf der Seite Nährstoffe kennengelernt hast. Jede Arbeit im Körper braucht Energie. Ein Muskel besteht aus Fasern, die sich
 zusammenziehen. Dieses Zusammenziehen braucht Energie. Je mehr Muskeln arbeiten, desto mehr Energie braucht der
 Körper. Dabei entsteht Wärme: Die arbeitenden Muskeln und Organe geben sie ab, und sie hält den Körper warm.
 Darum wird dir nach einem Lauf warm. Frierst du, zittern die Muskeln schnell hin und her. Das erzeugt zusätzliche

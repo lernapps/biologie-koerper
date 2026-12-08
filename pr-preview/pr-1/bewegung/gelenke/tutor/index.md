@@ -101,6 +101,10 @@ sie drehen. Darum kannst du die Handfläche nach oben und nach unten drehen.
 
 Bild: Die Knochen des rechten Ellbogens von vorn. 1 Oberarmknochen, der dicke Knochen oben. 2 Elle, der Unterarmknochen rechts. 3 Speiche, der Unterarmknochen links. Bildunterschrift: Das Ellbogengelenk, ein Scharniergelenk. Die Knochen sind oben und unten gekürzt. Beschriftungen: 1 Oberarmknochen, 2 Elle, 3 Speiche
 
+- **Gelenkknorpel**: Der Gelenkknorpel ist eine glatte, federnde Schicht auf den Knochenenden im Gelenk. Er lässt die Knochen leicht gleiten.
+
+- **Band**: Ein Band ist ein fester Strang, der im Gelenk einen Knochen mit einem Knochen verbindet.
+
 - **Gelenk**: Ein Gelenk verbindet zwei Knochen so, dass sie sich bewegen lassen.
 
 - **Kugelgelenk**: Ein Kugelgelenk hat einen runden Gelenkkopf in einer Pfanne. Es lässt sich in alle Richtungen bewegen und drehen, zum Beispiel die Schulter.

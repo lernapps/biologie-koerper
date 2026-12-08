@@ -103,6 +103,10 @@ Papier durchscheinend, Wasser dagegen trocknet wieder weg. Darum zeigt ein bleib
 Kontrolle mit Wasser zeigt dir, wie der Test ohne den Nährstoff aussieht. Erst dann kannst du dein Ergebnis
 deuten.
 
+- **Vermutung**: Eine Vermutung ist das, was du glaubst, bevor du es prüfst. Der Versuch zeigt, ob sie stimmt.
+
+- **Variable**: Die Variable ist das, was du von Test zu Test änderst. Alles andere bleibt gleich.
+
 - **Kontrolle**: Die Kontrolle ist ein zweiter Test zum Vergleichen, bei dem du schon weißt, was herauskommt. Mit Wasser siehst du, wie ein Test ohne den Nährstoff aussieht.
 
 **Merke: Merke**

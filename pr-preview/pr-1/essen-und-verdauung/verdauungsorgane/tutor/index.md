@@ -65,7 +65,7 @@ Es schmeckt nach einer Weile süßlich. Schon im Mund wird ein Teil der Stärke 
 
 ### Der Weg durch den Körper
 
-Bild: Die Verdauungsorgane im Körper von vorn. 1 Mund am Kopf, 2 Speiseröhre als langer Schlauch im Hals und in der Brust, 3 Magen im Bauch, im Bild rechts, 4 Leber im Bauch, im Bild links, 5 Dünndarm in Schlingen in der Bauchmitte, 6 Dickdarm als Rahmen um den Dünndarm, 7 Enddarm ganz unten. Bildunterschrift: Die Verdauungsorgane in der Reihenfolge des Weges, von oben nach unten. Die Leber hilft dem Dünndarm, die Nahrung kommt nicht durch sie hindurch. Beschriftungen: 1 Mund, 2 Speiseröhre, 3 Magen, 4 Leber, 5 Dünndarm, 6 Dickdarm, 7 Enddarm
+Bild: Die Verdauungsorgane im Körper von vorn. 1 Mund am Kopf, 2 Speiseröhre als langer Schlauch im Hals und in der Brust, 3 Magen im Bauch, im Bild rechts, 4 Leber im Bauch, im Bild links, 5 Dünndarm in Schlingen in der Bauchmitte, 6 Dickdarm als Rahmen um den Dünndarm, 7 Enddarm ganz unten. Bildunterschrift: Die Verdauungsorgane, von oben nach unten. Die Leber hilft dem Dünndarm, die Nahrung kommt nicht durch sie hindurch. Beschriftungen: 1 Mund, 2 Speiseröhre, 3 Magen, 4 Leber, 5 Dünndarm, 6 Dickdarm, 7 Enddarm
 
 Was in jedem Organ geschieht:
 - Organ | Was geschieht
@@ -82,7 +82,8 @@ Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, 
 **Warum die Organe so gebaut sind.** Jedes Organ hat den Bau, den seine Aufgabe braucht:
 
 - Die **Zähne** haben verschiedene Formen. Die flachen **Schneidezähne** vorn beißen ab, die spitzen **Eckzähne**
-  halten und reißen, und die breiten **Backenzähne** hinten mahlen. Darum wird das Essen schon im Mund zu kleinen
+  halten und reißen, und die breiten **Backenzähne** hinten mahlen. Auch bei Tieren passt die Zahnform zur
+  Nahrung: Fleischfresser haben große spitze Eckzähne, Grasfresser breite Backenzähne zum Mahlen. Darum wird das Essen schon im Mund zu kleinen
   Stücken. Kleine Stücke kann der Körper später leichter zerlegen. Außen sind die Zähne von hartem Zahnschmelz
   überzogen. Darum halten sie das Kauen aus.
 - Die **Speiseröhre** ist ein Schlauch mit Muskeln in der Wand. Die Muskeln ziehen sich wellenartig zusammen.
@@ -91,12 +92,15 @@ Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, 
   es durch. Der Magensaft ist sauer. Er tötet Keime ab und fängt an, Eiweiß zu zerlegen. Eine Schicht Schleim an der Magenwand schützt den Magen
   selbst vor der Säure.
 - Der **Dünndarm** ist ein sehr langer Schlauch, innen gefaltet und mit winzigen Zotten besetzt. Das ist wie ein
-  Handtuch mit vielen Schlingen: Es hat viel mehr Fläche als ein glattes Tuch. Darum können viele Bausteine aus dem
+  Handtuch mit vielen Schlingen: Es hat viel mehr Fläche als ein glattes Tuch. Je länger der Darm und je mehr Falten und Zotten, desto mehr Fläche. Darum können viele Bausteine aus dem
   Brei gleichzeitig durch die dünne Darmwand ins Blut gehen. Dicht unter der Wand liegen feine Blutgefäße, die sie
   abtransportieren. Der Vergleich passt nur zum Teil: Ein Handtuch saugt auf, der Darm nimmt gezielt Bausteine in
   das Blut auf.
+- **Leber** und **Bauchspeicheldrüse** liegen neben dem Dünndarm. Sie geben ihm durch kleine Gänge Säfte. Darum
+  wirken diese Säfte genau dort, wo der Brei in Bausteine zerlegt wird. Die Nahrung selbst geht nicht durch sie
+  hindurch. Mit „Bausteinen“ sind die winzig kleinen Teile der Nährstoffe gemeint, die der Körper aufnehmen kann.
 - Der **Dickdarm** ist kürzer, aber dicker als der Dünndarm. Er entzieht dem Rest das Wasser. Darum wird der Rest
-  fest.
+  fest. Der Enddarm sammelt ihn, bis er ausgeschieden wird.
 
 - **Organ**: Ein Organ ist ein Körperteil mit einer festen Aufgabe, zum Beispiel der Magen. Organe, die zusammenarbeiten, bilden ein Organsystem, hier das Verdauungssystem.
 
