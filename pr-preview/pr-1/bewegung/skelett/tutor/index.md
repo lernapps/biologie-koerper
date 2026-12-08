@@ -121,10 +121,10 @@ Seite.
 - Aufgabe: Selin stolpert beim Rennen und schlägt mit dem Kopf auf den Boden. Sie hat nur eine Beule und es ist nichts Schlimmes passiert. Was erklärt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Haut am Kopf ist so dick, dass sie jeden Stoß abfängt. – Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab.
-  - ✓ Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt. – Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
-  - ✗ Das Gehirn kann bei einem Sturz gar nicht verletzt werden. – Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden.
-- Lösung: Der Schädel ist ein fester Knochen, der das Gehirn wie ein Helm umgibt.
+  - ✗ Die Haut am Kopf ist so dick, dass sie den Stoß fast ganz abfängt. – Die Haut ist dünn. Den Stoß fängt der Knochen des Schädels ab.
+  - ✓ Der Schädel ist ein fester Knochen und umgibt das Gehirn wie ein Helm. – Richtig. Der Schädel nimmt den Schlag auf und schützt das Gehirn darunter.
+  - ✗ Das Gehirn ist so gut gepolstert, dass es nie verletzt werden kann. – Das Gehirn ist weich und empfindlich. Gerade darum braucht es den harten Schädel als Schutz, und trotzdem kann ein starker Schlag schaden.
+- Lösung: Der Schädel ist ein fester Knochen und umgibt das Gehirn wie ein Helm.
 - Erklärung: Weiche, empfindliche Organe wie das Gehirn liegen hinter festen Knochen.
 - Link: [../?via=tutor#kopf-sturz](../?via=tutor#kopf-sturz)
 
@@ -141,7 +141,7 @@ Seite.
 - Aufgabe: Ein Kind aus der Nachbarklasse hat sich den Arm gebrochen. Nach acht Wochen im Gips ist der Knochen wieder fest. Was ist im Knochen passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Gips hat die beiden Teile zusammengeklebt. – Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst.
+  - ✗ Der Gips hat die beiden Knochenteile wieder zusammengeklebt. – Der Gips hält den Knochen nur ruhig. Zusammenwachsen muss der Knochen selbst.
   - ✗ Ein Knochen ist tot und wird im Gips nur wieder fest gedrückt. – Knochen sind nicht tot. Sie bestehen aus lebendem Gewebe, das wachsen und heilen kann.
   - ✓ Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist. – Richtig. Knochen sind lebendig und bauen sich um. So wächst auch ein Bruch wieder zusammen.
 - Lösung: Der Knochen hat sich selbst neu aufgebaut, weil er lebendig ist.
@@ -153,9 +153,9 @@ Seite.
 - Aufgabe: Ein Neugeborenes hat über 300 Knochen und Knorpelstücke, ein Erwachsener nur etwa 206 Knochen. Wie kommt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele Knochen wachsen mit der Zeit zusammen. – Richtig. Aus mehreren kleinen Teilen werden mit dem Wachsen größere Knochen.
+  - ✓ Viele kleine Knochenteile wachsen mit der Zeit zusammen. – Richtig. Aus mehreren kleinen Teilen werden mit dem Wachsen größere Knochen.
   - ✗ Mit der Zeit gehen Knochen verloren, weil man sie abnutzt. – Knochen gehen nicht verloren. Sie wachsen zusammen und werden stabiler.
-  - ✗ Ein Baby hat größere Knochen als ein Kind. – Babys sind kleiner, ihre Knochen auch. Es sind nur mehr einzelne Teile.
-- Lösung: Viele Knochen wachsen mit der Zeit zusammen.
+  - ✗ Mit dem Alter lösen sich Knochen auf, weil der Körper sie nicht mehr braucht. – Knochen lösen sich nicht auf. Aus mehreren kleinen Teilen werden größere Knochen.
+- Lösung: Viele kleine Knochenteile wachsen mit der Zeit zusammen.
 - Erklärung: Die Zahl wird kleiner, weil Knochen zusammenwachsen, nicht weil welche fehlen.
 - Link: [../?via=tutor#knochen-baby](../?via=tutor#knochen-baby)

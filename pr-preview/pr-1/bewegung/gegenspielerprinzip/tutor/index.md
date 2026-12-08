@@ -139,9 +139,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Jona klettert an der Stange und zieht sich hoch. Dabei werden seine Ellbogen immer stärker gebeugt. Welcher Muskel zieht, und was macht sein Gegenspieler?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Strecker zieht, der Beuger lässt locker. – Der Strecker streckt den Arm. Zum Beugen muss der Beuger ziehen.
+  - ✗ Der Strecker zieht, und der Beuger lässt dabei locker. – Der Strecker streckt den Arm. Zum Beugen muss der Beuger ziehen.
   - ✓ Der Beuger zieht, der Strecker lässt locker und wird gedehnt. – Richtig. Zum Beugen zieht der Beuger. Der Strecker gibt nach, sonst bliebe der Arm steif.
-  - ✗ Beide ziehen gleich stark. – Dann würden sie gegeneinander ziehen und der Arm bliebe steif. Zum Bewegen lässt der Gegenspieler locker.
+  - ✗ Beide Muskeln ziehen gleich stark gegeneinander. – Dann würden sie gegeneinander ziehen und der Arm bliebe steif. Zum Bewegen lässt der Gegenspieler locker.
 - Lösung: Der Beuger zieht, der Strecker lässt locker und wird gedehnt.
 - Erklärung: Bei jeder Bewegung zieht ein Muskel, und sein Gegenspieler lässt locker.
 - Link: [../?via=tutor#klettern](../?via=tutor#klettern)
@@ -152,7 +152,7 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Arm streckt sich ganz von allein, dafür braucht man keinen Muskel. – Wenn der Arm hängt, zieht er von allein nach unten. Gegen einen Widerstand, zum Beispiel beim Werfen, muss der Strecker ziehen.
-  - ✗ Der Beuger ist dafür zu schwach. – Es liegt nicht an der Kraft. Ein Muskel kann nie drücken, auch ein starker nicht.
+  - ✗ Der Beuger ist für das Strecken zu schwach. – Es liegt nicht an der Kraft. Ein Muskel kann nie drücken, auch ein starker nicht.
   - ✓ Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker. – Richtig. Muskeln ziehen sich zusammen, drücken können sie nicht. Darum braucht jede Richtung ihren eigenen Muskel.
 - Lösung: Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker.
 - Erklärung: Muskeln können nur ziehen. Für das Gegenteil braucht der Körper den Gegenspieler.

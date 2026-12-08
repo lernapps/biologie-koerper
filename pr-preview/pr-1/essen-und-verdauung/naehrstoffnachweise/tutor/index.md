@@ -56,12 +56,15 @@ festhalten. Dabei planst du wie in der Forschung: mit Vermutung, Variable, Kontr
 ### Erst planen, dann testen
 
 Ein Experiment hat vier Schritte und einen Schluss:
-- Schritt | Frage | Beispiel von Mia
-- Vermutung | Was glaubst du, bevor du es prüfst? | Im Brot ist Stärke.
-- Variable | Was änderst du von Test zu Test? Alles andere bleibt gleich. | Das Lebensmittel: Brot oder Butter.
-- Kontrolle | Womit vergleichst du? | Mit Wasser, in dem keine Stärke ist.
-- Ergebnis | Was siehst du? | Das Brot färbt sich blauviolett, das Wasser bleibt gelbbraun.
-- Schluss | Was heißt das? | Im Brot ist Stärke.
+- Schritt | Frage und Beispiel
+- Vermutung | Was glaubst du? Im Brot ist Stärke.
+- Variable | Was änderst du? Das Lebensmittel.
+- Kontrolle | Womit vergleichst du? Mit Wasser.
+- Ergebnis | Was siehst du? Das Brot wird blauviolett.
+- Schluss | Was heißt das? Im Brot ist Stärke.
+
+Die **Variable** ist das, was du von Test zu Test änderst. Alles andere bleibt gleich. Die **Vermutung** ist das,
+was du glaubst, bevor du es prüfst.
 
 **Merke: Zum Mitmachen mit der Lehrkraft**
 
@@ -85,9 +88,11 @@ Wasserfleck verschwindet wieder.
 
 Drei Nachweise:
 - Nährstoff | Nachweis | Ergebnis
-- Stärke (ein Kohlenhydrat) | Iodlösung | blauviolett, sonst gelbbraun
-- Fett | Fettfleckprobe | durchscheinender Fleck
-- Traubenzucker (ein Kohlenhydrat) | Teststreifen | der Streifen färbt sich
+- Stärke | Iodlösung | blauviolett
+- Fett | Fettfleck | heller Fleck
+- Zucker | Teststreifen | färbt sich
+
+Stärke und Zucker (Traubenzucker) gehören zu den Kohlenhydraten. Ohne den Nährstoff bleibt Iodlösung gelbbraun, das Papier hat keinen Fleck, und der Streifen bleibt hell.
 
 Der **Teststreifen** für Traubenzucker ist ein kleiner Papierstreifen aus dem Fachhandel. Du hältst ihn kurz in
 die Flüssigkeit. Ist Traubenzucker darin, färbt er sich. Das macht die Lehrkraft vor oder ihr nutzt es nur mit ihr.
@@ -150,9 +155,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das Wasser verdünnt die Iodlösung, sonst wirkt sie nicht. – Die Kontrolle ist ein eigener Test zum Vergleichen. Sie wird nicht in den anderen Test gegossen.
-  - ✓ Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann. – Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
+  - ✓ Damit sie vergleichen kann, wie die Lösung ohne Stärke aussieht. – Richtig. Das Wasser ist die Kontrolle. Sie zeigt, wie der Test ohne Stärke aussieht.
   - ✗ Im Brot steckt viel Wasser, das muss mitgetestet werden. – Dass im Brot Wasser steckt, ist für den Stärkenachweis nicht wichtig. Das reine Wasser dient nur zum Vergleichen.
-- Lösung: Damit sie sieht, wie die Lösung ohne Stärke aussieht, und beides vergleichen kann.
+- Lösung: Damit sie vergleichen kann, wie die Lösung ohne Stärke aussieht.
 - Erklärung: Die Kontrolle zeigt, wie das Ergebnis ohne den Nährstoff aussieht.
 - Link: [../?via=tutor#kontrolle-wasser](../?via=tutor#kontrolle-wasser)
 
@@ -173,9 +178,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Aufgabe: Selin macht die Fettfleckprobe mit Nudeln. Es bleibt kein Fleck auf dem Papier. Selin sagt, in Nudeln seien keine Nährstoffe. Was ist falsch daran?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Probe zeigt nur Fett. Nudeln können trotzdem andere Nährstoffe enthalten, zum Beispiel Stärke. – Richtig. Dass kein Fett nachgewiesen wurde, sagt nichts über die anderen Nährstoffe. Nudeln enthalten viel Stärke.
+  - ✓ Die Probe zeigt nur Fett. Nudeln können andere Nährstoffe enthalten. – Richtig. Dass kein Fett nachgewiesen wurde, sagt nichts über die anderen Nährstoffe. Nudeln enthalten viel Stärke.
   - ✗ Die Probe war zu kurz, nach einer Stunde wäre ein Fleck da. – Nudeln enthalten kaum Fett. Auch eine längere Wartezeit würde keinen Fleck zeigen.
   - ✗ Ohne Kontrolle kann man gar nichts aus dem Ergebnis schließen. – Eine Kontrolle hilft beim Deuten. Aber der Fehler liegt hier im Schluss: Ein Test zeigt nur einen Nährstoff.
-- Lösung: Die Probe zeigt nur Fett. Nudeln können trotzdem andere Nährstoffe enthalten, zum Beispiel Stärke.
+- Lösung: Die Probe zeigt nur Fett. Nudeln können andere Nährstoffe enthalten.
 - Erklärung: Aus einem negativen Ergebnis folgt nur: Dieser eine Nährstoff ist nicht da.
 - Link: [../?via=tutor#fehlschluss](../?via=tutor#fehlschluss)

@@ -68,13 +68,16 @@ dich bewegst und warm bleibst) und damit alles im Körper funktioniert. Wir unte
 und Mineralstoffe braucht der Körper nur in kleinen Mengen.
 
 Die Nährstoffe und was sie tun:
-- Nährstoff | Aufgabe | Beispiele
-- Kohlenhydrate | liefern Energie: Zucker schnell, Stärke (in Brot und Kartoffeln) länger | Brot, Nudeln, Kartoffeln, Reis
-- Fette | speichern viel Energie | Butter, Öl, Nüsse
-- Eiweiße | bauen den Körper auf, zum Beispiel die Muskeln | Ei, Milch, Hülsenfrüchte
-- Vitamine | schützen und regeln, liefern keine Energie | Paprika, Obst, Gemüse
-- Mineralstoffe | bauen mit und regeln, zum Beispiel Calcium für Knochen und Zähne | Milch, Käse, Gemüse
-- Ballaststoffe | sind schwer verdaulich und halten die Verdauung in Gang | Vollkornbrot, Haferflocken
+- Nährstoff | Aufgabe
+- Kohlenhydrate (Brot, Nudeln) | liefern Energie
+- Fette (Butter, Öl) | speichern viel Energie
+- Eiweiße (Ei, Quark) | bauen den Körper auf, zum Beispiel Muskeln
+- Vitamine (Obst, Gemüse) | schützen und regeln, keine Energie
+- Mineralstoffe (Milch, Käse) | bauen mit und regeln, zum Beispiel Calcium für Knochen und Zähne
+- Ballaststoffe (Vollkornbrot) | halten die Verdauung in Gang
+
+Bei den Kohlenhydraten liefert Zucker schnell Energie. Stärke, die in Brot und Kartoffeln steckt, liefert sie
+länger.
 
 - **Nährstoffe**: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
 
@@ -148,9 +151,9 @@ Nr. | fett | Lösung | F1 | F2
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft. – Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
-  - ✓ Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
+  - ✓ Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen. – Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Mia braucht etwas zu essen.
   - ✗ Die Tablette war zu klein, mit mehr Vitaminen wäre Mia fit. – Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
-- Lösung: Vitamine liefern keine Energie. Die kommt aus Kohlenhydraten, Fetten und Eiweißen.
+- Lösung: Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen.
 - Erklärung: Energie liefern nur Kohlenhydrate, Fette und Eiweiße.
 - Link: [../?via=tutor#vitamine-tablette](../?via=tutor#vitamine-tablette)
 
@@ -159,7 +162,7 @@ Nr. | fett | Lösung | F1 | F2
 - Aufgabe: Selin sagt, Ballaststoffe seien überflüssig, weil der Körper aus ihnen keine Energie gewinnt. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie sind nur Füllstoffe ohne jede Wirkung. – Sie wirken im Darm. Vollkornbrot und Haferflocken enthalten viele davon und helfen der Verdauung.
+  - ✗ Sie sind nur Füllstoffe ohne Wirkung im Darm. – Sie wirken im Darm. Vollkornbrot und Haferflocken enthalten viele davon und helfen der Verdauung.
   - ✗ Sie sind schädlich und man sollte sie meiden. – Ballaststoffe sind nicht schädlich. Sie gehören zu einer ausgewogenen Ernährung.
   - ✓ Sie sind wichtig, weil sie die Verdauung in Gang halten. – Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung, auch ohne Energie zu liefern.
 - Lösung: Sie sind wichtig, weil sie die Verdauung in Gang halten.

@@ -78,10 +78,10 @@ Knochen mit Knochen. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen
 
 - **Scharniergelenk**: Ein Scharniergelenk lässt sich nur in einer Ebene bewegen, wie eine Tür auf und zu, zum Beispiel das Knie.
 
-Die zwei Gelenkarten dieser Seite:
-- Gelenkart | Beispiele | Bewegung
-- Kugelgelenk | Schulter, Hüfte | in alle Richtungen und drehen
-- Scharniergelenk | Ellbogen, Knie, Gelenke zwischen den Fingergliedern | vor allem auf und zu: beugen und strecken
+Zwei Gelenkarten:
+- Gelenkart | Beispiele und Bewegung
+- Kugelgelenk | Schulter, Hüfte: in alle Richtungen
+- Scharniergelenk | Ellbogen, Knie: auf und zu
 
 **Merke: Merke**
 
@@ -128,7 +128,7 @@ drankommen.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im Ellbogen fehlt die Gelenkschmiere. – Jedes bewegliche Gelenk hat Gelenkschmiere. Sie sagt nichts darüber, in welche Richtungen sich das Gelenk bewegt.
   - ✓ Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk. – Richtig. Der runde Kopf der Schulter dreht sich in der Pfanne in alle Richtungen. Das Scharnier im Ellbogen lässt nur auf und zu zu.
-  - ✗ Der Ellbogen ist kein Gelenk, sondern ein Knochen. – Im Ellbogen treffen Knochen zusammen. Dort sitzt ein Gelenk.
+  - ✗ Der Ellbogen ist weniger fest mit dem Körper verbunden als die Schulter. – Beide Gelenke sind fest und gut verbunden. Der Unterschied liegt in der Form des Gelenks.
 - Lösung: Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk.
 - Erklärung: Die Form des Gelenks bestimmt, wie es sich bewegt.
 - Link: [../?via=tutor#schulter-ellbogen](../?via=tutor#schulter-ellbogen)
@@ -151,9 +151,9 @@ drankommen.
 - Aufgabe: Mia stellt sich vor, in ihrem Knie gäbe es keine Gelenkschmiere und keinen Knorpel. Was würde passieren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Knie ließe sich noch leichter bewegen. – Ohne Schmiere und Knorpel wäre die Reibung groß. Das Knie ließe sich schwerer bewegen.
-  - ✗ Nichts, Knochen sind hart genug, um aufeinander zu reiben. – Auch harte Knochen nutzen sich ab, wenn sie aufeinander reiben. Der Knorpel schützt sie davor.
-  - ✓ Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab. – Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
-- Lösung: Die Knochen würden aufeinander reiben, das täte weh und nutzte sie ab.
+  - ✗ Das Knie ließe sich noch leichter bewegen, weil nichts mehr im Weg ist. – Ohne Schmiere und Knorpel wäre die Reibung groß. Das Knie ließe sich schwerer bewegen.
+  - ✗ Nichts, denn Knochen sind hart genug und nutzen sich nicht ab. – Auch harte Knochen nutzen sich ab, wenn sie aufeinander reiben. Der Knorpel schützt sie davor.
+  - ✓ Die Knochen würden aufeinander reiben, das täte weh. – Richtig. Knorpel und Schmiere sorgen dafür, dass die Knochenenden leicht aneinander vorbeigleiten.
+- Lösung: Die Knochen würden aufeinander reiben, das täte weh.
 - Erklärung: Knorpel und Schmiere machen die Bewegung leicht und schützen die Knochen.
 - Link: [../?via=tutor#gelenk-trocken](../?via=tutor#gelenk-trocken)

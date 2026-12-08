@@ -68,14 +68,16 @@ Es schmeckt nach einer Weile süßlich. Schon im Mund wird ein Teil der Stärke 
 Bild: Die Verdauungsorgane im Körper von vorn. 1 Mund am Kopf, 2 Speiseröhre als langer Schlauch im Hals und in der Brust, 3 Magen im Bauch, im Bild rechts, 4 Leber im Bauch, im Bild links, 5 Dünndarm in Schlingen in der Bauchmitte, 6 Dickdarm als Rahmen um den Dünndarm, 7 Enddarm ganz unten. Bildunterschrift: Die Verdauungsorgane in der Reihenfolge des Weges, von oben nach unten. Die Leber hilft dem Dünndarm, die Nahrung kommt nicht durch sie hindurch. Beschriftungen: 1 Mund, 2 Speiseröhre, 3 Magen, 4 Leber, 5 Dünndarm, 6 Dickdarm, 7 Enddarm
 
 Was in jedem Organ geschieht:
-- Organ | Was geschieht | Das Teilchen
-- Mund | Die Zähne zerkleinern das Brot, der Speichel macht es feucht und zerlegt schon etwas Stärke in Zucker. | ein Bissen
-- Speiseröhre | Muskeln drücken den Bissen nach unten. | ein Bissen
-- Magen | Der Magensaft ist sauer und tötet viele Keime ab. Der Magen knetet den Bissen zu Brei. | ein Brei
-- Dünndarm | Der Brei wird in kleinste Bausteine zerlegt. Sie gehen durch die Darmwand ins Blut. | kleinste Bausteine
-- Leber und Bauchspeicheldrüse | Sie geben Säfte in den Dünndarm, die beim Zerlegen helfen. Die Nahrung geht nicht durch sie hindurch. | (nicht auf dem Weg)
-- Dickdarm | Dem Rest wird Wasser entzogen. | ein Rest
-- Enddarm | Der Rest, auch die Ballaststoffe, wird ausgeschieden. | wird ausgeschieden
+- Organ | Was geschieht
+- Mund | Die Zähne zerkleinern das Brot. Der Speichel macht es feucht und zerlegt schon etwas Stärke in Zucker.
+- Speiseröhre | Muskeln drücken den Bissen nach unten.
+- Magen | Der Magensaft ist sauer und tötet viele Keime ab. Der Magen knetet den Bissen zu Brei.
+- Dünndarm | Der Brei wird in kleinste Bausteine zerlegt. Sie gehen durch die Darmwand ins Blut.
+- Leber | Sie und die Bauchspeicheldrüse geben Säfte in den Dünndarm, die beim Zerlegen helfen. Die Nahrung geht nicht durch sie hindurch.
+- Dickdarm | Dem Rest wird Wasser entzogen.
+- Enddarm | Der Rest, auch die Ballaststoffe, wird ausgeschieden.
+
+Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, dann ein Brei, am Ende sind es kleinste Bausteine.
 
 - **Organ**: Ein Organ ist ein Körperteil mit einer festen Aufgabe, zum Beispiel der Magen. Organe, die zusammenarbeiten, bilden ein Organsystem, hier das Verdauungssystem.
 
@@ -146,9 +148,9 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im Magen verschwindet das Essen, weil der Körper es sofort braucht. – Essen verschwindet nicht. Es wird Schritt für Schritt zerlegt und geht erst im Dünndarm ins Blut.
-  - ✓ Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut. – Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
+  - ✓ Im Magen wird nur geknetet. Erst im Dünndarm gehen Bausteine ins Blut. – Richtig. Der Magen mischt und knetet. Die Aufnahme ins Blut passiert erst im Dünndarm.
   - ✗ Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter. – Im Dickdarm wird dem Rest vor allem Wasser entzogen. Die Bausteine werden schon im Dünndarm aufgenommen.
-- Lösung: Im Magen wird der Bissen nur zu Brei geknetet. Erst im Dünndarm gehen die Bausteine ins Blut.
+- Lösung: Im Magen wird nur geknetet. Erst im Dünndarm gehen Bausteine ins Blut.
 - Erklärung: Der Magen knetet, der Dünndarm nimmt auf.
 - Link: [../?via=tutor#magen-fall](../?via=tutor#magen-fall)
 
@@ -159,7 +161,7 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nichts, der Magen nimmt die restlichen Nährstoffe auf. – Der Magen nimmt kaum Nährstoffe auf. Er knetet nur den Brei.
   - ✗ Das Essen würde schneller verdaut, und es ginge trotzdem alles ins Blut. – Schneller heißt nicht besser. Mit weniger Darmwand bleibt weniger Zeit und Platz zum Aufnehmen.
-  - ✓ Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist. – Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
-- Lösung: Es könnten weniger Bausteine aus dem Brei ins Blut gehen, weil die Darmwand kürzer ist.
+  - ✓ Es gingen weniger Bausteine ins Blut, weil die Darmwand kürzer ist. – Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
+- Lösung: Es gingen weniger Bausteine ins Blut, weil die Darmwand kürzer ist.
 - Erklärung: Die lange Darmwand des Dünndarms gibt viel Platz, damit viele Bausteine ins Blut gehen können.
 - Link: [../?via=tutor#duenndarm-kurz](../?via=tutor#duenndarm-kurz)

@@ -53,9 +53,9 @@ Die Bausteine aus Jonas Brot sind im Körper angekommen. Wofür braucht er sie? 
 wofür der Körper **Energie** braucht und warum der Bedarf bei Anstrengung steigt.
 
 Zwei Tage von Selin:
-- Tag | Was Selin macht | Energiebedarf
-- Ruhiger Schultag | sitzen, schreiben, kurz gehen | weniger
-- Sporttag | laufen, springen, werfen | mehr
+- Tag | Selin macht | Bedarf
+- Schultag | sitzen, schreiben | weniger
+- Sporttag | laufen, springen | mehr
 
 ### Wohin geht die Energie?
 
@@ -106,9 +106,9 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie hat zu wenig Vitamine, darum fehlt ihr die Energie. – Vitamine liefern keine Energie. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen.
-  - ✓ Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht. – Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
+  - ✓ Ihre Muskeln haben beim Laufen viel Energie verbraucht. – Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
   - ✗ Sport macht immer müde, mit dem Essen hat das nichts zu tun. – Die Müdigkeit hat einen Grund. Die Muskeln haben Energie verbraucht, die aus dem Essen wieder aufgefüllt wird.
-- Lösung: Ihre Muskeln haben beim Laufen viel Energie verbraucht, die sie jetzt wieder braucht.
+- Lösung: Ihre Muskeln haben beim Laufen viel Energie verbraucht.
 - Erklärung: Bewegung verbraucht Energie, die der Körper aus Nährstoffen gewinnt.
 - Link: [../?via=tutor#mia-muede](../?via=tutor#mia-muede)
 
@@ -119,8 +119,8 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im Schlaf wird nur Energie gespeichert und nie verbraucht. – Auch im Schlaf wird Energie verbraucht, nur weniger als bei Bewegung.
   - ✗ Im Schlaf braucht man weniger Energie, also gar keine. – Weniger heißt nicht keine. Die Organe und die Körperwärme brauchen immer Energie.
-  - ✓ Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie. – Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
-- Lösung: Auch im Schlaf arbeiten die Organe weiter und der Körper bleibt warm, das braucht Energie.
+  - ✓ Auch im Schlaf arbeiten die Organe weiter, das braucht Energie. – Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
+- Lösung: Auch im Schlaf arbeiten die Organe weiter, das braucht Energie.
 - Erklärung: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt.
 - Link: [../?via=tutor#schlaf-energie](../?via=tutor#schlaf-energie)
 
@@ -129,10 +129,10 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 - Aufgabe: Ein Kind sitzt den ganzen Tag. Ein anderes spielt viel Fußball und wächst gerade schnell. Wer braucht wahrscheinlich mehr Energie, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Kind mit dem Fußball, weil Bewegung und Wachstum zusätzlich Energie brauchen. – Richtig. Bewegung und Wachsen brauchen beide Energie, zusätzlich zu dem, was der Körper in Ruhe braucht.
+  - ✓ Das Fußballkind, denn Bewegung und Wachstum brauchen Energie. – Richtig. Bewegung und Wachsen brauchen beide Energie, zusätzlich zu dem, was der Körper in Ruhe braucht.
   - ✗ Beide brauchen gleich viel, denn der Bedarf hängt nur vom Alter ab. – Das Alter spielt eine Rolle. Aber auch Bewegung und Wachstum ändern den Bedarf.
   - ✗ Das Kind, das sitzt, weil Denken die meiste Energie braucht. – Auch Denken braucht Energie, aber viel weniger als lange Bewegung.
-- Lösung: Das Kind mit dem Fußball, weil Bewegung und Wachstum zusätzlich Energie brauchen.
+- Lösung: Das Fußballkind, denn Bewegung und Wachstum brauchen Energie.
 - Erklärung: Wer sich viel bewegt und wächst, braucht mehr Energie.
 - Link: [../?via=tutor#zwei-kinder](../?via=tutor#zwei-kinder)
 
