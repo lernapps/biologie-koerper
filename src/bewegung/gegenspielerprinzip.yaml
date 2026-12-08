@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Muskeln als Gegenspieler
+description: "Erklären, wie Beuger und Strecker als Gegenspieler zusammen mit Sehnen und Gelenken eine Bewegung möglich machen."
+competencies: [gegenspielerprinzip]
+scope: |
+  Ein Muskel kann sich nur zusammenziehen (verkürzen) und so ziehen, er kann nie drücken. Darum arbeiten Muskeln
+  paarweise als Gegenspieler: Am Oberarm beugt der Beuger (Bizeps) den Unterarm, der Strecker (Trizeps) streckt ihn
+  wieder. Wenn der eine Muskel zieht, lässt sein Gegenspieler locker und wird gedehnt. Eine Sehne verbindet den Muskel
+  mit dem Knochen und überträgt den Zug, das Gelenk lässt den Knochen sich drehen. Zusammen mit dem Skelett (Knochen
+  als Hebel) entsteht so eine Bewegung. Ein Armmodell aus Pappe und Gummibändern zeigt das Prinzip. Spannen beide
+  Muskeln gleichzeitig, bleibt der Arm steif.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Selin wirft beim Sporttag den Ball. Sie beugt den Arm, holt aus und streckt ihn dann wieder. Nach dieser Seite
+          kannst du erklären, wie ihre Muskeln das machen: Jeder Muskel kann nur ziehen. Wie kommt der Arm dann hin und
+          wieder zurück?
+  - type: section
+    id: einstieg
+    title: Erst fühlen, dann bauen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Lege eine Hand auf die Vorderseite deines Oberarms. Beuge den Arm, als wolltest du Muskeln zeigen: Was
+              wird hart? Strecke den Arm nun wieder gerade und taste die Rückseite des Oberarms ab: Was wird hart?
+              Dein Oberarm hat vorn und hinten einen Muskel.
+      - type: note
+        title: Ein Armmodell bauen (Pappe und Gummibänder)
+        blocks:
+          - type: text
+            text: |
+              Du brauchst zwei Pappstreifen als Knochen, eine Musterbeutelklammer als Gelenk und zwei Gummibänder als
+              Muskeln. Verbinde die Streifen mit der Klammer. Spanne ein Gummiband oben vom Oberarm zum Unterarm und
+              eins unten. Ziehe an einem Band: Der Arm bewegt sich. Lasse das Band los und ziehe am anderen.
+  - type: section
+    id: erklaerung
+    title: Wer zieht, wer lässt los?
+    blocks:
+      - type: text
+        text: |
+          Ein **Muskel** kann sich zusammenziehen. Dann wird er kürzer und dicker und zieht. Er kann nicht drücken. Für
+          jede Richtung braucht ein Gelenk darum einen eigenen Muskel. Die zwei Muskeln arbeiten **gegeneinander**:
+          Sie sind **Gegenspieler**.
+      - type: definition
+        term: Gegenspieler
+        explanation: Zwei Muskeln, die ein Gelenk in entgegengesetzte Richtungen bewegen. Wenn der eine zieht, lässt der andere locker.
+      - type: definition
+        term: Sehne
+        explanation: Eine Sehne ist ein fester Strang. Sie verbindet einen Muskel mit einem Knochen und überträgt den Zug des Muskels auf den Knochen.
+      - type: table
+        caption: Das Zusammenspiel am Ellbogen
+        header: [Teil, Was er tut]
+        rowHeaders: true
+        rows:
+          - [Beuger (Bizeps), "Liegt vorn am Oberarm. Er zieht sich zusammen und beugt den Unterarm nach oben."]
+          - [Strecker (Trizeps), "Liegt hinten am Oberarm. Er zieht sich zusammen und streckt den Arm wieder gerade."]
+          - [Sehne, "Verbindet jeden Muskel mit dem Unterarmknochen."]
+          - [Ellbogengelenk, "Lässt den Unterarm sich drehen wie ein Scharnier."]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Muskeln können nur ziehen, nie drücken. Darum braucht jede Richtung ihren eigenen Muskel.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: vue-component
+        id: armmodell
+        component: ArmModell
+        props:
+          alt: "Ein Arm von der Seite. Der Oberarm liegt waagerecht, der Unterarm dreht sich im Ellbogen. Oben am Arm liegt der Beuger, unten der Strecker. Je stärker ein Muskel zieht, desto dicker wird er."
+          flexor: Beuger
+          extensor: Strecker
+          joint: Ellbogengelenk
+          slider: "Wie stark zieht der {muscle}?"
+          state: "Der Ellbogen ist {angle} Grad gebeugt. 0 Grad ist ein gestreckter Arm."
+          tasks:
+            - text: "Selin holt mit dem Arm aus, um den Ball zu werfen. Bringe den Unterarm nach oben, so weit es geht."
+              goal: gebeugt
+            - text: "Selin wirft den Ball und streckt den Arm nach vorn. Bringe den Arm ganz gerade."
+              goal: gestreckt
+            - text: "Jona zieht den Ball zur Schulter. Beuge den Arm."
+              goal: gebeugt
+            - text: "Mia streckt den Arm, um den Ball zu fangen. Strecke den Arm."
+              goal: gestreckt
+          messages:
+            both: "Beide Muskeln ziehen gleich stark gegeneinander. Dann bleibt der Arm steif in der Mitte. Ein Muskel muss locker lassen."
+            extensorForBending: "Der Strecker zieht den Arm gerade, nicht nach oben. Zum Beugen muss der andere Muskel ziehen."
+            flexorForStraightening: "Der Beuger zieht den Unterarm nach oben, nicht gerade. Zum Strecken muss der andere Muskel ziehen."
+            tooLittle: "Der richtige Muskel zieht, aber noch zu schwach, der Arm ist noch nicht in der Stellung. Ziehe stärker."
+            opposite: "Der richtige Muskel zieht, aber sein Gegenspieler hält noch dagegen. Lass ihn locker."
+            none: "Beide Muskeln sind locker. Dann hängt der Arm einfach. Ein Muskel muss ziehen."
+        examples:
+          accepted:
+            - answer: { beuger: 100, strecker: 0 }
+              seed: 1
+            - answer: { beuger: 85, strecker: 5 }
+              seed: 1
+            - answer: { beuger: 0, strecker: 100 }
+              seed: 2
+          rejected:
+            - answer: { beuger: 0, strecker: 100 }
+              seed: 1
+            - answer: { beuger: 100, strecker: 100 }
+              seed: 1
+            - answer: { beuger: 100, strecker: 0 }
+              seed: 2
+      - type: single-choice
+        id: wer-streckt
+        text: Selin wirft den Ball nach vorn und streckt dabei den Arm. Welcher Teil zieht dabei den Arm gerade?
+        options:
+          - text: der Strecker
+            correct: true
+            info: Richtig. Der Strecker liegt hinten am Oberarm. Er zieht sich zusammen und streckt den Arm.
+          - text: der Beuger
+            correct: false
+            info: Der Beuger liegt vorn am Oberarm und beugt den Arm. Beim Strecken lässt er locker.
+          - text: die Sehne
+            correct: false
+            info: Die Sehne überträgt den Zug des Muskels auf den Knochen. Sie zieht nicht selbst.
+          - text: der Oberarmknochen
+            correct: false
+            info: Knochen bewegen sich nicht von allein. Erst der Zug eines Muskels bewegt sie.
+        explanation: Zum Strecken zieht der Strecker, und sein Gegenspieler, der Beuger, lässt locker.
+      - type: true-false
+        id: muskel-drueckt
+        text: Wenn der Beuger den Arm gebeugt hat, drückt er ihn danach wieder gerade.
+        answer: false
+        explanation: Muskeln können nur ziehen. Den Arm wieder gerade macht sein Gegenspieler, der Strecker.
+      - type: matching
+        id: teile-zuordnen
+        text: Welche Aufgabe hat jeder Teil am Ellbogen?
+        pairs:
+          - left: Beuger
+            right: zieht den Unterarm nach oben
+          - left: Strecker
+            right: macht den Arm wieder gerade
+          - left: Sehne
+            right: verbindet Muskel und Knochen
+          - left: Ellbogengelenk
+            right: lässt den Unterarm sich drehen
+        distractors: [schützt das Gehirn]
+        explanation: Der Beuger und der Strecker ziehen. Die Sehne überträgt den Zug auf den Knochen, und das Gelenk lässt den Knochen sich drehen.
+      - type: ordering
+        id: beugen-schritte
+        text: "Du beugst den Arm. Bringe die Schritte in die Reihenfolge, in der sie passieren."
+        items:
+          - Der Beuger zieht sich zusammen und wird kürzer.
+          - Die Sehne überträgt den Zug auf den Unterarmknochen.
+          - Der Unterarm dreht sich im Ellbogengelenk nach oben.
+          - Der Strecker wird gedehnt, weil er locker lässt.
+        explanation: Erst zieht der Muskel, dann überträgt die Sehne den Zug, dann dreht sich der Knochen im Gelenk. Gleichzeitig lässt der Gegenspieler locker und wird gedehnt.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Selins Wurf besteht aus Zug und Gegenzug: Zuerst zieht der Beuger, dann der Strecker. Du kennst jetzt die drei
+          Teile, die Bewegung möglich machen: **Knochen** als Hebel, **Gelenke** als Drehpunkte und **Muskeln** als
+          Gegenspieler, die über Sehnen ziehen. Als Nächstes geht es um das, was die Muskeln antreibt: das Essen.

@@ -73,7 +73,7 @@
   Körperumriss, Netz oder Kreislauf, Steckbrief mit Vergleichstabelle, Zeitleiste). Wer ein Bild zuerst baut, das
   andere Explainer auch zeigen, legt Name, Farben und Aussehen fest und meldet es dem Orchestrator. Gemeinsam sind:
   - **Körperumriss** (zuerst #410; dann #411, #412, #413, #414): derselbe neutrale Umriss, Organsysteme werden
-    eingezeichnet.
+    eingezeichnet. Die Organsysteme selbst kommen, wo möglich, aus vorhandenen freien Zeichnungen (Nachtrag 3).
   - **Zoom mit Größenleiste** (zuerst #403; dann #404, #405).
   - **Steckbrief mit Vergleichstabelle** (zuerst #406; dann #407, #415, #416).
   - **Kreislauf- und Netzpfeile** (zuerst #405 Stoffbilanz und #415 Nahrungsnetz; abstimmen über den Orchestrator).
@@ -119,6 +119,7 @@ Recherche mit.
   Genehmigung“, unklare Lizenz, Bilder aus Suchmaschinen ohne Lizenzseite. Prüf die Lizenz auf der Seite der
   einzelnen Datei, nicht auf der Startseite der Sammlung.
 - **Gute Quellen** (Lizenz je Datei prüfen):
+  - Klexikon (https://klexikon.zum.de): Texte CC BY-SA 4.0, Bilder mit Lizenz je Dateiseite (Nachtrag 2);
   - Wikimedia Commons, besonders „Featured“/„Quality images“ und die Kategorien zu Mikroskopie und Arten;
   - Biodiversity Heritage Library und historische Lehrtafeln (meist gemeinfrei);
   - Servier Medical Art (CC BY 4.0, Zellen, Organe, Anatomie als Zeichnung);
@@ -141,8 +142,14 @@ Recherche mit.
 
 ### Selbst zeichnen und 3D: mit einem Fable-Agenten
 
-- **Was du selbst zeichnen lässt:** Schemata, Modelle, Prozesse, Kreisläufe, Zoom-Stufen, Körperumriss,
-  Vergleichsbilder, also alles, was ein Foto nicht zeigt oder vereinfachen muss.
+- **Vorhandenes vor Neuem (Mensch, 2026-12-08):** Auch für Schemata, Anatomie und Körperbilder suchst du zuerst
+  eine gute, frei lizenzierte Zeichnung (Klexikon, Commons, Servier, NIH BioArt, die gemeinfreien Schemata von
+  LadyofHats/Mariana Ruiz Villarreal). Gibt es eine, nimmst du sie, auch wenn sie nicht genau im Stil deiner anderen
+  Bilder ist. Beschriftung setzt du auf Deutsch über Marker und Legende (`labelled-figure`), nicht im Bild.
+- **Was du selbst zeichnen lässt:** nur, was es in brauchbarer Qualität und Lizenz nicht gibt: eigene Modelle und
+  Simulationen, Prozesse und Kreisläufe deiner Geschichte, Zoom-Stufen, Vergleichsbilder. Bearbeite lieber eine
+  vorhandene Vorlage (Farben, Ausschnitt, Ebenen), als neu zu zeichnen. Schreib im Plan unter „Key decisions“ zu jeder
+  neuen Zeichnung, welche Vorlagen du geprüft hast und warum keine passte.
 - **Zeichnen, Illustrieren und 3D gibst du einem Agenten mit dem Modell Fable** (Werkzeug `Agent` mit
   `model: "fable"`). Du zeichnest nicht selbst. Gib ihm einen vollständigen Auftrag: Zweck und Aussage des Bildes,
   Zielgruppe (Alter), Format (SVG, Größe, viewBox), festgelegte Farben und Formen aus diesen Regeln, Beschriftung über
@@ -203,4 +210,27 @@ Recherche mit.
 
 ## Nachträge
 
-(noch keine)
+**1 · 2026-12-08 · Neue Bausteine in app-templates (Orchestrator)**
+- Es entstehen der Block `model-3d` (3D-Betrachter für GLB, lädt auf Klick, eigenes Budget) und ein Ausbau von
+  `ordering` (Ziehen und Tastatur, Einträge mit Bild, `layout: list | timeline | cycle`, Gruppen `{ group: [ … ] }`,
+  `mistakes` mit falschen Folgen). Bis zur Veröffentlichung: heutiges `ordering`, im Plan „ordering+“ vermerken;
+  3D wie in Abschnitt 5. Der Orchestrator meldet die Version.
+
+**2 · 2026-12-08 · Klexikon als Quelle (Mensch)**
+- Das **Klexikon** (https://klexikon.zum.de) und das MiniKlexikon sind eine gute Quelle für Kinder von 5 bis 15
+  Jahren: Fakten, Sprachniveau und Bilder.
+- **Texte** stehen unter CC BY-SA 4.0, wie unsere Inhalte. Schreib trotzdem eigene Sätze für deine Seite. Übernimmst
+  oder bearbeitest du einen Satz oder Absatz, nenne Artikel, Link und Lizenz in der Medienübersicht bzw. im Nachweis
+  der Seite.
+- **Bilder** haben jedes eine eigene Lizenz: Öffne die Dateiseite (`/wiki/Datei:…`) und prüf sie dort, wie in
+  Abschnitt 5. Die meisten kommen von Wikimedia Commons; nenne dann die Commons-Seite und den Urheber als Quelle.
+
+**3 · 2026-12-08 · Vorhandene Bilder vor neuen Zeichnungen (Mensch)**
+- „Wir sollten nichts neu erfinden, wo es schon gute Quellen gibt.“ Abschnitt 5 ist angepasst: Erst eine gute, frei
+  lizenzierte Zeichnung suchen und nehmen (Klexikon, Commons, Servier, NIH BioArt, LadyofHats). Nur was es nicht
+  gibt, lässt du von Fable zeichnen, und dann am besten als Bearbeitung einer Vorlage.
+- Beispiel: Für das Skelett gibt es `Human bones.svg` (Klexikon „Skelett“, CC BY-SA 3.0, Kazukiokumura) und
+  `Human skeleton front en.svg` (gemeinfrei, LadyofHats). Beide sind besser als eine neue Zeichnung.
+- CC BY-SA 3.0 und 2.x darfst du übernehmen und bearbeiten. Die Bearbeitung steht dann unter CC BY-SA 4.0, wie
+  unsere Inhalte. Nenne Urheber, ursprüngliche Lizenz und Bearbeitung im Nachweis.
+- Prüf deine schon gebauten Seiten: Jede selbst gezeichnete Abbildung, für die es eine gute Vorlage gibt, ersetzt du.

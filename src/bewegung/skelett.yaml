@@ -66,21 +66,21 @@ blocks:
     title: Die wichtigsten Teile
     blocks:
       - type: labelled-figure
-        image: images/koerper-skelett-quer.svg
-        alt: "Das Skelett im Körperumriss von vorn. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel."
-        caption: "Die Teile des Skeletts, von oben nach unten. Die Zahlen führen zur Liste unter dem Bild. Marker sind nur auf einer Körperseite gesetzt, die andere Seite hat dieselben Knochen."
+        image: images/skelett-vorne.svg
+        alt: "Das Skelett eines Menschen von vorn. 1 Schädel am Kopf, 2 Schlüsselbein an der Schulter, 3 Brustkorb mit den Rippen, 4 Oberarmknochen, 5 Wirbelsäule in der Körpermitte, 6 Becken unten am Rumpf, 7 Oberschenkelknochen im Bein, 8 Schienbein im Unterschenkel."
+        caption: "Die Teile des Skeletts, von oben nach unten. Die Zahlen führen zur Liste unter dem Bild. Du hast alle Knochen doppelt, links und rechts. Die Marker stehen nur an einer Stelle."
         legend: true
         labels:
-          - { marker: "1", x: 50.0, y: 8.3, text: Schädel }
-          - { marker: "2", x: 56.0, y: 22.2, text: Schlüsselbein }
-          - { marker: "3", x: 55.9, y: 27.8, text: Brustkorb (Rippen und Brustbein) }
-          - { marker: "4", x: 66.9, y: 34.2, text: Oberarmknochen }
-          - { marker: "5", x: 50.0, y: 42.2, text: Wirbelsäule }
-          - { marker: "6", x: 56.7, y: 46.1, text: Becken }
-          - { marker: "7", x: 56.3, y: 61.1, text: Oberschenkelknochen }
-          - { marker: "8", x: 56.2, y: 82.2, text: Schienbein }
-        source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+          - { marker: "1", x: 47.3, y: 6.7, text: Schädel }
+          - { marker: "2", x: 55.8, y: 17.8, text: Schlüsselbein }
+          - { marker: "3", x: 52.9, y: 26.7, text: Brustkorb (Rippen und Brustbein) }
+          - { marker: "4", x: 31.3, y: 27.8, text: Oberarmknochen }
+          - { marker: "5", x: 47.3, y: 37.2, text: Wirbelsäule }
+          - { marker: "6", x: 52.9, y: 41.3, text: Becken }
+          - { marker: "7", x: 54.7, y: 53.3, text: Oberschenkelknochen }
+          - { marker: "8", x: 50.3, y: 80, text: Schienbein }
+        source: "Human skeleton front en.svg von LadyofHats (Mariana Ruiz Villarreal), Wikimedia Commons (File:Human_skeleton_front_en.svg); Beschriftung und Hintergrund entfernt, Zahlen gerundet, auf breitere Fläche gesetzt"
+        licence: gemeinfrei
       - type: definition
         term: Skelett
         explanation: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben mehr, weil viele Knochen später zusammenwachsen.
@@ -116,18 +116,18 @@ blocks:
         text: Ordne jedem Knochenteil im Bild seinen Namen zu.
         material:
           - type: labelled-figure
-            image: images/koerper-skelett-quer.svg
-            alt: "Das Skelett im Körperumriss von vorn. 1 Schädel, 3 Brustkorb, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen."
+            image: images/skelett-vorne.svg
+            alt: "Das Skelett eines Menschen von vorn. 1 Schädel, 3 Brustkorb, 5 Wirbelsäule, 6 Becken, 7 Oberschenkelknochen."
             caption: Das Skelett mit fünf nummerierten Teilen. Die Nummern sind dieselben wie oben.
             legend: false
             labels:
-              - { marker: "1", x: 50.0, y: 8.3, text: Schädel }
-              - { marker: "3", x: 55.9, y: 27.8, text: Brustkorb }
-              - { marker: "5", x: 50.0, y: 42.2, text: Wirbelsäule }
-              - { marker: "6", x: 56.7, y: 46.1, text: Becken }
-              - { marker: "7", x: 56.3, y: 61.1, text: Oberschenkelknochen }
-            source: eigene Zeichnung
-            licence: CC-BY-SA-4.0
+              - { marker: "1", x: 47.3, y: 6.7, text: Schädel }
+              - { marker: "3", x: 52.9, y: 26.7, text: Brustkorb }
+              - { marker: "5", x: 47.3, y: 37.2, text: Wirbelsäule }
+              - { marker: "6", x: 52.9, y: 41.3, text: Becken }
+              - { marker: "7", x: 54.7, y: 53.3, text: Oberschenkelknochen }
+            source: "Human skeleton front en.svg von LadyofHats (Mariana Ruiz Villarreal), Wikimedia Commons (File:Human_skeleton_front_en.svg); Beschriftung und Hintergrund entfernt, Zahlen gerundet, auf breitere Fläche gesetzt"
+            licence: gemeinfrei
         pairsFrom: material
         distractors: [Oberarmknochen]
         explanation: Die Teile liegen von oben nach unten übereinander. Der Schädel sitzt am Kopf, der Brustkorb in der Brust, die Wirbelsäule in der Mitte des Rückens, das Becken unten am Rumpf und der Oberschenkelknochen im Bein.
