@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -59,6 +59,8 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 **Quellen (geöffnet, Details und Links in `.vibe/research/fakten.md`):** Klexikon (Skelett, Gelenk, Muskel, Verdauung), Barmer, gesundheit.gv.at, apotheken.de, DGE (FAQ Energie, Richtwerte, Ernährungskreis, Regeln), FKE optimiX (Ernährungs Umschau 3/2008 und 9/2025), Schweizer Nährwertdatenbank V 7.1, WHO 2015 (freie Zucker), KMK-Bildungsstandards Biologie 2024 (MSA, Klasse 10), NRW-Kernlehrplan Realschule Biologie 2011 (Kernbegriffe 5/6). Bilder: `.vibe/research/bilderliste.md`.
 
 **Nachsuche Bilder (Antwort auf Orchestrator):** Gefunden (je Dateiseite noch prüfen, Marken und Personen im Bild ungeprüft): Iod-Stärke-Test an Äpfeln (CC BY-SA 4.0, Mezhenskyj), Kartoffel (CC0), Nudeln (CC BY-SA 4.0), Ei (CC0/gemeinfrei), Brezel (CC0), Hülsenfrüchte (CC0), Gemüse und Salat, Traubenzucker (gemeinfrei, 1000 px), gekochte Rindermarkknochen (CC BY-SA 3.0, Rainer Zenz; kein sauberes Präparat), Sehnen-Mikrofoto (CC BY-SA 4.0). Lücken: Fettfleckprobe, Glucose-Streifen für Lebensmittel, Reis, Butter, Öl, Käse, Banane, Vollkornbrot, Schokoriegel, Pausenbrot, Saftschorle, Kuhmilch, sauberer Tierknochen-Schnitt: dort Fable-Zeichnung oder Simulation mit Farbfeldern. Volltext `.vibe/research/bilderliste.md`.
+
+**Auflagen des Orchestrators (Plan-Checkpoint):** Figuren aus `lernapps-exercise-patterns/references/story-characters.svg` (Stil: Kopf, runder Körper, kein Hals), auf der ersten Seite kurz vorgestellt; der Körperumriss bleibt neutral und ohne Figur. Körperumriss-Quelle als SVG zusätzlich in `src/images/` (für #411 bis #414). Kapitel 3: keine Übung rechnet oder bewertet den eigenen Bedarf, das eigene Essen oder Gewicht; kein Körpergewicht, kein BMI, keine Wörter „Diät“, „dick“, „dünn“; kein Essen „verboten“ oder „schlecht“; Tagesteller und Pausenkiosk über Figuren und erfundene Tage; Richtwerte als Spanne für „Kinder in deinem Alter“ mit Hinweis, dass der Bedarf verschieden ist.
 
 **Ungeprüft / Lücken:** Zahlen zu Schädel, Brustkorb, Rippen, Becken; Energie einzelner Aktivitäten; Fettfleckprobe und Glucose-Test (keine Schulanleitung gefunden); Eiweißnachweis (nicht im Lehrplan 5/6, ausgelassen); Sicherheit Iodlösung (nur Suchtreffer: Schutzbrille, Handschuhe, Haut mit Wasser abspülen, Lehrkraft); Länderlehrpläne außer NRW; Fehlvorstellungen sind Lehrererfahrung (nur sekundär belegt); Bundeslebensmittelschlüssel/USDA nicht geöffnet.
 
@@ -140,10 +142,11 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Plan bestätigt. Sporttag der 6b mit Figuren aus story-characters.svg; Körperumriss neutral ohne Figur und sofort starten, Quelle zusätzlich als SVG in src/images/; Kapitel 3 ohne Bewertung des eigenen Bedarfs, Essens oder Gewichts (kein BMI, kein Diät, dick, dünn; kein Essen verboten oder schlecht); Richtwerte als Spanne für Kinder in deinem Alter.
 
 ### Content method
 
@@ -219,7 +222,7 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
