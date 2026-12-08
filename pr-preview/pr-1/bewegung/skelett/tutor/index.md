@@ -81,6 +81,31 @@ Bild: Zeichnung des Skeletts eines Menschen von vorn, ohne Beschriftung. Bildunt
 
 - **Skelett**: Das Skelett besteht aus allen Knochen des Körpers. Bei Erwachsenen sind es etwa 206. Neugeborene haben über 300 Knochen und Knorpelstücke, von denen viele später zusammenwachsen.
 
+**Wie ein Knochen gebaut ist.** Ein Knochen ist außen hart und fest. Innen ist er nicht ganz voll: Dort liegt ein
+Gerüst aus feinen Stäbchen mit vielen kleinen Hohlräumen, und in der Mitte vieler Knochen sitzt das weiche
+Knochenmark. Das hat einen Grund: Die harte Hülle macht den Knochen stabil, und die Hohlräume machen ihn leicht.
+Wäre er innen ganz voll, wäre dein Skelett so schwer, dass Rennen und Springen viel mühsamer wären. Ähnlich ist ein
+Fahrradrahmen aus Rohren gebaut: stabil und doch leicht. Der Vergleich passt nur zum Teil: Ein Knochen ist lebendig
+und wächst, ein Rohr nicht. Im Knochenmark entsteht außerdem Blut.
+
+**Warum die Teile so gebaut sind.** Jeder Teil des Skeletts hat die Form, die zu seiner Aufgabe passt:
+
+- Der **Schädel** ist eine runde, feste Kapsel aus Knochenplatten, die miteinander verwachsen sind. Die runde Form
+  lässt einen Schlag abgleiten und verteilt ihn. Darum schützt der Schädel das weiche Gehirn wie ein Helm.
+- Die **Wirbelsäule** ist kein einzelner langer Knochen, sondern eine Reihe vieler kleiner Wirbel. Zwischen ihnen
+  liegen federnde Scheiben, die Bandscheiben. Darum kannst du dich bücken und drehen, und die Wirbelsäule federt
+  Stöße beim Springen ab. Ein einziger langer Knochen wäre steif. In einem Kanal durch die Wirbel liegt außerdem
+  geschützt das Rückenmark, ein dicker Strang von Nerven.
+- Die **Rippen** bilden mit dem Brustbein einen Käfig um Herz und Lunge. Zwischen den Rippen sind Lücken, und die
+  Rippen sind vorn mit biegsamem Knorpel am Brustbein befestigt. Darum schützt der Brustkorb und gibt beim
+  Einatmen doch nach: Er weitet sich, und die Lunge hat Platz. Eine feste Platte würde schützen, aber das Atmen
+  verhindern.
+- Das **Becken** ist eine breite Schale aus Knochen. Sie trägt den Oberkörper, und die Beine sitzen fest daran.
+  Darum kann der Oberkörper auf den Beinen ruhen. In der Schale liegen und sind geschützt Organe des Bauchraums.
+- Die **Beinknochen** sind lang und besonders dick, denn sie tragen das ganze Körpergewicht. Der
+  Oberschenkelknochen ist der längste und stärkste Knochen im Körper. Je mehr ein Knochen tragen muss, desto
+  dicker und stärker ist er gebaut. Darum sind die Knochen der Arme und Finger dünner.
+
 Drei Aufgaben des Skeletts:
 - Aufgabe | Beispiel
 - Stütze | Die Wirbelsäule und die Beinknochen halten den Körper aufrecht.
@@ -98,6 +123,8 @@ Knochen sind lebendig. Sie wachsen mit dir und werden im Körper ständig umgeba
 - Aufgabe `kopf-sturz` (unten)
 
 - Aufgabe `was-schuetzt-was` (unten)
+
+- Aufgabe `knochen-dick` (unten)
 
 - Aufgabe `bruch-heilt` (unten)
 
@@ -137,6 +164,18 @@ Seite.
 - Lösung: Selin bekommt beim Ballspiel einen Ball gegen die Brust. – der Brustkorb; Mia trägt einen schweren Rucksack auf dem Rücken. – die Wirbelsäule; Jona springt vom Kasten und landet auf den Füßen. – die Beinknochen
 - Erklärung: Der Brustkorb schützt Herz und Lunge, die Wirbelsäule trägt Last und hält den Körper aufrecht, und die Beinknochen tragen beim Landen das Körpergewicht.
 - Link: [../?via=tutor#was-schuetzt-was](../?via=tutor#was-schuetzt-was)
+
+### Aufgabe knochen-dick
+
+- Aufgabe: Die Knochen in Jonas kleinem Finger sind viel dünner als sein Oberschenkelknochen. Was ist der Grund?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Oberschenkelknochen trägt das ganze Körpergewicht, ein Fingerknochen trägt fast nichts. – Richtig. Ein Knochen ist so stark gebaut, wie er tragen muss.
+  - ✗ Finger bestehen aus einem anderen, weicheren Stoff als der Oberschenkel. – Alle Knochen sind aus dem gleichen Stoff gebaut. Sie unterscheiden sich in Form und Dicke.
+  - ✗ Der Oberschenkelknochen ist älter und hatte mehr Zeit zum Wachsen. – Alle Knochen wachsen gleichzeitig mit dem Körper. Die Dicke hängt davon ab, wie viel der Knochen tragen muss.
+- Lösung: Der Oberschenkelknochen trägt das ganze Körpergewicht, ein Fingerknochen trägt fast nichts.
+- Erklärung: Wer viel tragen muss, ist dick und stark gebaut. Das gilt auch bei Bauwerken, zum Beispiel bei Brückenpfeilern.
+- Link: [../?via=tutor#knochen-dick](../?via=tutor#knochen-dick)
 
 ### Aufgabe bruch-heilt
 

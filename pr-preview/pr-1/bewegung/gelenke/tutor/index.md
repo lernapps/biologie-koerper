@@ -68,9 +68,27 @@ Bild: Zwei Knochenstücke sind an einem Bolzen verbunden. Ein gebogener Doppelpf
 
 Bild: Schnitt durch ein Kugelgelenk. 1 Gelenkkopf, ein runder Knochenkopf links. 2 Gelenkpfanne, der Knochen rechts mit der Mulde. 3 Gelenkknorpel, die blaue Schicht auf beiden Knochen. 4 Gelenkschmiere, der gelbe Spalt dazwischen. 5 Gelenkkapsel, die rosa Hülle um das ganze Gelenk. 6 Band, der dicke braune Bogen außen, der Knochen mit Knochen verbindet. Bildunterschrift: Ein Gelenk im Schnitt: Der Kopf liegt in der Pfanne, dazwischen liegen Knorpel und Schmiere, außen die Kapsel und die Bänder. Beschriftungen: 1 Gelenkkopf, 2 Gelenkpfanne, 3 Gelenkknorpel, 4 Gelenkschmiere, 5 Gelenkkapsel, 6 Band
 
-Der **Gelenkknorpel** ist eine glatte, federnde Schicht auf beiden Knochenenden. Die **Gelenkschmiere** ist eine
-Flüssigkeit im Spalt, sie wirkt wie Öl. Die **Gelenkkapsel** schließt das Gelenk ein, und **Bänder** verbinden
-Knochen mit Knochen. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen.
+**Warum ein Gelenk so gebaut ist.** Zwei Knochen, die fest verwachsen sind, bewegen sich nicht. Zwei Knochen, die nur
+lose nebeneinander liegen, halten nicht zusammen. Ein Gelenk kann beides: Die Knochen bleiben verbunden und
+lassen sich doch bewegen. Dafür hat jeder Teil seine Form:
+
+- Die Knochenenden passen ineinander: Der **Gelenkkopf** liegt in der **Gelenkpfanne**. Darum rutscht der Knochen
+  beim Bewegen nicht weg.
+- Der **Gelenkknorpel** ist eine glatte, federnde Schicht auf beiden Knochenenden, glatt wie Eis. Darum gleiten
+  die Knochen leicht aneinander vorbei und stoßen nicht hart zusammen.
+- Im Spalt liegt die **Gelenkschmiere**, eine Flüssigkeit, die wirkt wie Öl. Darum reibt es noch weniger.
+- Die **Gelenkkapsel** umschließt das Gelenk wie ein Sack. Darum bleibt die Schmiere im Gelenk und die Knochen
+  bleiben zusammen.
+- **Bänder** sind feste Stränge außen an der Kapsel. Sie verbinden Knochen mit Knochen. Darum kann das Gelenk nicht
+  zu weit nachgeben. Eine Sehne verbindet dagegen einen Muskel mit einem Knochen.
+
+Der Vergleich mit Eis passt nur zum Teil: Eis ist hart, Knorpel ist glatt und gibt etwas nach.
+
+**Warum es verschiedene Gelenke gibt.** Die Form der Knochenenden bestimmt, wie sich ein Gelenk bewegt. Im
+**Kugelgelenk** liegt eine Kugel in einer Pfanne, wie ein Ball in einer Mulde. Darum lässt sich der Knochen in
+alle Richtungen bewegen und drehen. Das brauchst du in der Schulter und der Hüfte. Im **Scharniergelenk** laufen
+die Knochenenden wie bei einer Tür in einer Führung. Darum klappt es nur in einer Ebene auf und zu. Das reicht im
+Knie und im Ellbogen, und es hält dort gut zusammen.
 
 Zwei Gelenke kannst du auch in 3D ansehen. Drück auf den Knopf im Bild, dann lädt das Modell. Zieh mit dem Finger oder der Maus, um die Knochen zu drehen. Tipp auf das Auge in der Liste, dann verschwindet ein Knochen.
 Das **Schultergelenk** ist ein Kugelgelenk. Der Kopf des Oberarmknochens liegt in einer flachen Pfanne am Schulterblatt.
@@ -105,6 +123,8 @@ Im Gelenk reiben die Knochen nicht aufeinander. Knorpel und Schmiere liegen dazw
 - Aufgabe `gelenkteile-aufgaben` (unten)
 
 - Aufgabe `schulter-ellbogen` (unten)
+
+- Aufgabe `lampe-gelenk` (unten)
 
 - Aufgabe `scharniergelenke` (unten)
 
@@ -143,6 +163,18 @@ drankommen.
 - Lösung: Die Schulter ist ein Kugelgelenk, der Ellbogen ein Scharniergelenk.
 - Erklärung: Die Form des Gelenks bestimmt, wie es sich bewegt.
 - Link: [../?via=tutor#schulter-ellbogen](../?via=tutor#schulter-ellbogen)
+
+### Aufgabe lampe-gelenk
+
+- Aufgabe: Eine Schreibtischlampe lässt sich mit einem Gelenk aus Kugel und Pfanne in alle Richtungen drehen. Welches Gelenk im Körper ist ähnlich gebaut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ das Kniegelenk, weil es sich beugen lässt – Das Knie ist ein Scharniergelenk. Es klappt nur auf und zu und kann nicht kreisen.
+  - ✓ das Hüftgelenk, weil auch dort eine Kugel in einer Pfanne liegt – Richtig. Ein Kugelgelenk lässt sich wie die Lampe in alle Richtungen bewegen.
+  - ✗ das Gelenk in der Mitte des Fingers, weil es sich bewegt – Die Gelenke zwischen den Fingergliedern sind Scharniergelenke. Sie klappen nur auf und zu.
+- Lösung: das Hüftgelenk, weil auch dort eine Kugel in einer Pfanne liegt
+- Erklärung: Wer einen Kugelkopf in einer Pfanne sieht, kann auf Beweglichkeit in alle Richtungen schließen.
+- Link: [../?via=tutor#lampe-gelenk](../?via=tutor#lampe-gelenk)
 
 ### Aufgabe scharniergelenke
 

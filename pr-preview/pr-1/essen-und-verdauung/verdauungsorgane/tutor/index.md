@@ -79,6 +79,25 @@ Was in jedem Organ geschieht:
 
 Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, dann ein Brei, am Ende sind es kleinste Bausteine.
 
+**Warum die Organe so gebaut sind.** Jedes Organ hat den Bau, den seine Aufgabe braucht:
+
+- Die **Zähne** haben verschiedene Formen. Die flachen **Schneidezähne** vorn beißen ab, die spitzen **Eckzähne**
+  halten und reißen, und die breiten **Backenzähne** hinten mahlen. Darum wird das Essen schon im Mund zu kleinen
+  Stücken. Kleine Stücke kann der Körper später leichter zerlegen. Außen sind die Zähne von hartem Zahnschmelz
+  überzogen. Darum halten sie das Kauen aus.
+- Die **Speiseröhre** ist ein Schlauch mit Muskeln in der Wand. Die Muskeln ziehen sich wellenartig zusammen.
+  Darum wird der Bissen auch im Liegen in den Magen geschoben.
+- Der **Magen** ist ein dehnbarer Sack mit einer starken Muskelwand. Darum nimmt er viel Essen auf und knetet
+  es durch. Der Magensaft ist sauer. Er tötet Keime ab. Eine Schicht Schleim an der Magenwand schützt den Magen
+  selbst vor der Säure.
+- Der **Dünndarm** ist ein sehr langer Schlauch, innen gefaltet und mit winzigen Zotten besetzt. Das ist wie ein
+  Handtuch mit vielen Schlingen: Es hat viel mehr Fläche als ein glattes Tuch. Darum können viele Bausteine aus dem
+  Brei gleichzeitig durch die dünne Darmwand ins Blut gehen. Dicht unter der Wand liegen feine Blutgefäße, die sie
+  abtransportieren. Der Vergleich passt nur zum Teil: Ein Handtuch saugt auf, der Darm nimmt gezielt Bausteine in
+  das Blut auf.
+- Der **Dickdarm** ist kürzer, aber dicker als der Dünndarm. Er entzieht dem Rest das Wasser. Darum wird der Rest
+  fest.
+
 - **Organ**: Ein Organ ist ein Körperteil mit einer festen Aufgabe, zum Beispiel der Magen. Organe, die zusammenarbeiten, bilden ein Organsystem, hier das Verdauungssystem.
 
 - **Verdauung**: Verdauung heißt, dass die Nahrung auf ihrem Weg durch den Körper in kleine Bausteine zerlegt wird, die der Körper aufnehmen kann.
@@ -94,6 +113,8 @@ Der Dünndarm ist 3 bis 5 Meter lang, der Dickdarm etwa 1,5 Meter. Der ganze Weg
 - Aufgabe `teilchenreise` (unten)
 
 - Aufgabe `weg-ordnen` (unten)
+
+- Aufgabe `katze-kuh` (unten)
 
 - Aufgabe `magen-fall` (unten)
 
@@ -141,6 +162,18 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Lösung: 1. Mund, 2. Speiseröhre, 3. Magen, 4. Dünndarm, 5. Dickdarm
 - Erklärung: Der Weg beginnt im Mund, geht durch die Speiseröhre in den Magen, dann durch den langen Dünndarm und zuletzt durch den Dickdarm.
 - Link: [../?via=tutor#weg-ordnen](../?via=tutor#weg-ordnen)
+
+### Aufgabe katze-kuh
+
+- Aufgabe: Eine Katze hat im Mund spitze Zähne zum Festhalten und Reißen. Eine Kuh hat hinten im Mund breite, flache Zähne. Was ist der Grund für den Unterschied?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Katze reißt Fleisch, die Kuh mahlt Gras. Die Zahnform passt zur Nahrung. – Richtig. Die Form eines Zahns passt zu dem, was er tun muss.
+  - ✗ Die Zähne der Kuh sind kleiner, weil Kühe weniger essen als Katzen. – Kühe fressen sehr viel. Die breiten Zähne brauchen sie zum Mahlen von Gras.
+  - ✗ Alle Zähne haben die gleiche Form, der Unterschied kommt nur von der Größe des Tiers. – Zähne haben verschiedene Formen, auch bei dir. Vorn schneiden sie, hinten mahlen sie.
+- Lösung: Die Katze reißt Fleisch, die Kuh mahlt Gras. Die Zahnform passt zur Nahrung.
+- Erklärung: Vom Bau des Zahns kannst du auf seine Aufgabe schließen, auch bei Tieren.
+- Link: [../?via=tutor#katze-kuh](../?via=tutor#katze-kuh)
 
 ### Aufgabe magen-fall
 

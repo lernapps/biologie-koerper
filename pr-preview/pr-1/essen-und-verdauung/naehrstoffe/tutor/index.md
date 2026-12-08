@@ -79,6 +79,18 @@ Die Nährstoffe und was sie tun:
 Bei den Kohlenhydraten liefert Zucker schnell Energie. Stärke, die in Brot und Kartoffeln steckt, liefert sie
 länger.
 
+**Warum der Körper sie braucht.** Jeder Nährstoff hat im Körper einen Platz, an dem er gebraucht wird:
+
+- **Eiweiße** sind die Bausteine für Muskeln, Haut und Haare. Weil ein Muskel zu einem großen Teil aus Eiweiß
+  besteht, braucht dein Körper Eiweiß zum Wachsen und zum Reparieren.
+- **Fette** enthalten auf kleinem Platz viel Energie, mehr als doppelt so viel wie die gleiche Menge Kohlenhydrate.
+  Darum legt der Körper Vorrat als Fett an.
+- **Kohlenhydrate** sind der Treibstoff, den Muskeln und Gehirn schnell nutzen können.
+- **Calcium**, ein Mineralstoff, macht Knochen und Zähne hart. Darum sind Knochen fest. Das kennst du von der Seite
+  über das Skelett.
+- **Ballaststoffe** stecken in Pflanzen und sind faserig. Der Körper kann sie kaum verwerten, sie bleiben im
+  Darm. Darum füllen sie den Darm und halten die Verdauung in Gang.
+
 - **Nährstoffe**: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
 
 **Merke: Merke**
@@ -98,6 +110,8 @@ Wie viel Energie ein Gramm liefert:
 - Aufgabe `packungen-deuten` (unten)
 
 - Aufgabe `fett-kj` (unten)
+
+- Aufgabe `rucksack-bergtour` (unten)
 
 - Aufgabe `vitamine-tablette` (unten)
 
@@ -144,6 +158,18 @@ Nr. | fett | Lösung | F1 | F2
 3 | 10 | 370 | 170 | 10
 4 | 12 | 444 | 204 | 12
 ```
+
+### Aufgabe rucksack-bergtour
+
+- Aufgabe: Frau Berg packt für eine Bergwanderung Proviant ein. Der Rucksack soll möglichst leicht sein und doch viel Energie enthalten. Was passt am besten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nüsse und Schokolade, weil Fett viel Energie auf kleinem Platz enthält – Richtig. Fett liefert je Gramm mehr als doppelt so viel Energie wie Kohlenhydrate oder Eiweiß. So bleibt der Rucksack leicht.
+  - ✗ Gurken und Äpfel, weil Gemüse und Obst viele Vitamine haben – Vitamine liefern keine Energie. Gurken und Äpfel bestehen auch zum großen Teil aus Wasser und sind schwer im Verhältnis zur Energie.
+  - ✗ Möglichst viel Wasser, denn Wasser liefert die meiste Energie – Wasser liefert keine Energie, auch wenn der Körper es braucht.
+- Lösung: Nüsse und Schokolade, weil Fett viel Energie auf kleinem Platz enthält
+- Erklärung: Wer Energie sparsam transportieren will, nimmt Nährstoffe mit viel Energie je Gramm.
+- Link: [../?via=tutor#rucksack-bergtour](../?via=tutor#rucksack-bergtour)
 
 ### Aufgabe vitamine-tablette
 

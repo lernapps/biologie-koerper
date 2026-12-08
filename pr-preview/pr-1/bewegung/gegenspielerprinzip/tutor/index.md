@@ -50,8 +50,7 @@ Erklären, wie Beuger und Strecker als Gegenspieler zusammen mit Sehnen und Gele
 ### Was du hier lernst
 
 Selin wirft beim Sporttag den Ball. Sie beugt den Arm, holt aus und streckt ihn dann wieder. Nach dieser Seite
-kannst du erklären, wie ihre Muskeln das machen: Jeder Muskel kann nur ziehen. Wie kommt der Arm dann hin und
-wieder zurück?
+kannst du erklären, wie ihre Muskeln das machen und wie Muskeln, Sehnen und Knochen dabei zusammenarbeiten.
 
 ### Erst fühlen, dann bauen
 
@@ -79,6 +78,16 @@ Ein **Muskel** kann sich zusammenziehen. Dann wird er kürzer und dicker und zie
 jede Richtung braucht ein Gelenk darum einen eigenen Muskel. Die zwei Muskeln arbeiten **gegeneinander**:
 Sie sind **Gegenspieler**.
 
+**Wie ein Muskel gebaut ist.** Ein Muskel besteht aus sehr vielen feinen Fasern, die sich zusammenziehen können.
+Ziehen sie sich zusammen, wird der Muskel kürzer und dicker. Das ist die einzige Bewegung, die er kann: Er kann
+sich nicht von selbst wieder lang machen und schon gar nicht schieben. Darum braucht jede Richtung einen eigenen
+Muskel, und die zwei Muskeln sind Gegenspieler. Wenn der eine zieht, wird der andere wieder lang gezogen.
+
+**Wie eine Sehne gebaut ist.** Ein Muskel ist weich und gibt nach. Eine Sehne ist dagegen ein fester, kaum
+dehnbarer Strang. Darum geht der ganze Zug des Muskels auf den Knochen über und nichts geht verloren. Eine Sehne
+ist dünn. Darum kann ein Muskel weit vom Gelenk entfernt liegen: Die Muskeln, die deine Finger bewegen, sitzen
+zum großen Teil im Unterarm, und ihre Sehnen laufen bis zu den Fingern.
+
 Das Zusammenspiel am Ellbogen:
 - Teil | Was er tut
 - Beuger (Bizeps) | Liegt vorn am Oberarm. Er zieht sich zusammen und beugt den Unterarm nach oben.
@@ -103,6 +112,8 @@ Muskeln können nur ziehen, nie drücken. Darum braucht jede Richtung ihren eige
 - Aufgabe `klettern` (unten)
 
 - Aufgabe `beuger-drueckt` (unten)
+
+- Aufgabe `knie-gegenspieler` (unten)
 
 - Aufgabe `teile-zuordnen` (unten)
 
@@ -157,6 +168,18 @@ Nr. | Aufgabe | Lösung | F1 | F2
 - Lösung: Ein Muskel kann nur ziehen. Den Arm wieder gerade macht der Strecker.
 - Erklärung: Muskeln können nur ziehen. Für das Gegenteil braucht der Körper den Gegenspieler.
 - Link: [../?via=tutor#beuger-drueckt](../?via=tutor#beuger-drueckt)
+
+### Aufgabe knie-gegenspieler
+
+- Aufgabe: Selin kickt einen Ball. Ein Muskel an der Vorderseite ihres Oberschenkels zieht sich zusammen und streckt das Knie. Welcher Muskel bringt das Knie danach wieder zum Beugen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ ein Muskel an der Rückseite des Oberschenkels, denn er zieht in die andere Richtung – Richtig. Auch am Knie arbeiten zwei Muskeln gegeneinander, einer vorn und einer hinten.
+  - ✗ derselbe Muskel an der Vorderseite, er drückt das Knie zurück – Ein Muskel kann nur ziehen. Zum Beugen braucht das Knie einen anderen Muskel.
+  - ✗ keiner, denn das Knie beugt sich von allein – Ein Gelenk bewegt sich nicht von selbst. Jede Richtung braucht einen Muskel, der zieht.
+- Lösung: ein Muskel an der Rückseite des Oberschenkels, denn er zieht in die andere Richtung
+- Erklärung: Zu jedem Muskel gehört ein Gegenspieler, der in die andere Richtung zieht, auch am Knie.
+- Link: [../?via=tutor#knie-gegenspieler](../?via=tutor#knie-gegenspieler)
 
 ### Aufgabe teile-zuordnen
 

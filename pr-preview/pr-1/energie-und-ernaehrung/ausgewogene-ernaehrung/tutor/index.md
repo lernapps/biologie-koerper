@@ -72,6 +72,12 @@ Die Gruppen der Lebensmittel, angelehnt an den Ernährungskreis der Deutschen Ge
 - Fette, Öle (Öl, Butter) | Energie, in kleinen Mengen
 - Getränke (Wasser, Tee) | Flüssigkeit
 
+**Warum eine Mischung nötig ist.** Dein Körper besteht aus vielen Teilen, und jeder Teil braucht etwas anderes.
+Kein einzelnes Lebensmittel liefert alles. Die Knochen und Zähne brauchen Calcium, das steckt zum Beispiel in
+Milch und Käse. Die Muskeln brauchen Eiweiß zum Aufbauen und Energie zum Arbeiten, das steckt in Linsen, Eiern
+und Brot. Der Darm braucht Ballaststoffe, damit die Verdauung in Gang bleibt, die stecken in Vollkornbrot, Gemüse
+und Obst. Darum ist eine Mischung aus mehreren Gruppen ausgewogen: Sie versorgt alle Teile des Körpers.
+
 - **ausgewogen**: Eine Mahlzeit ist ausgewogen, wenn sie abwechslungsreich ist und von mehreren Lebensmittelgruppen etwas hat.
 
 **Merke: Merke**
@@ -86,6 +92,8 @@ am besten.“ Ein gutes Urteil nennt Gründe, die auf Fakten beruhen, und sagt, 
 ### Aufgaben
 
 - Aufgabe `tagesteller` (unten)
+
+- Aufgabe `calcium-kiosk` (unten)
 
 - Aufgabe `nur-nudeln` (unten)
 
@@ -120,6 +128,18 @@ Nr. | Aufgabe | Lösung | F1 | F2
 3 | Mia möchte nach dem Lauf einen Teller mit Milch, Obst und Getreide. Lege ihn zusammen. | Vollkornbrot, 2 Scheiben, Apfel, 1 Stück, Naturjoghurt, 1 Becher | Wasser, 1 Glas | Apfel, 1 Stück, Naturjoghurt, 1 Becher
 4 | Frau Berg will ein Mittagessen für die Klasse, das vegetarisch ist und Getreide, Gemüse und Eiweiß enthält. Lege einen Teller zusammen. | Vollkornbrot, 2 Scheiben, Gemüsesticks, 1 Schälchen, gekochtes Ei, 1 Stück | Wasser, 1 Glas | Gemüsesticks, 1 Schälchen, gekochtes Ei, 1 Stück
 ```
+
+### Aufgabe calcium-kiosk
+
+- Aufgabe: Der Kiosk bietet Käsebrote an. Für welchen Teil des Körpers ist das Calcium darin besonders wichtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ für die Knochen und Zähne, die durch Calcium hart und fest werden – Richtig. Calcium ist ein Baustoff für Knochen und Zähne.
+  - ✗ für die Muskeln, weil Calcium sie aufbaut – Muskeln bestehen vor allem aus Eiweiß. Calcium ist vor allem für Knochen und Zähne wichtig.
+  - ✗ für den Darm, weil Calcium Ballaststoffe enthält – Calcium ist kein Ballaststoff. Ballaststoffe stecken in Pflanzen wie Vollkornbrot und Gemüse.
+- Lösung: für die Knochen und Zähne, die durch Calcium hart und fest werden
+- Erklärung: Für jeden Teil des Körpers braucht es bestimmte Nährstoffe. Calcium gehört zu Knochen und Zähnen.
+- Link: [../?via=tutor#calcium-kiosk](../?via=tutor#calcium-kiosk)
 
 ### Aufgabe nur-nudeln
 

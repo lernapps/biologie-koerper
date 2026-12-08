@@ -79,6 +79,13 @@ Muskeln viel mehr arbeiten. Eine Kilokalorie ist etwa 4,2 Kilojoule. Wie viel En
 ungefähr brauchen, ist verschieden: Der Richtwert liegt zwischen etwa 1700 und 2400 Kilokalorien am Tag (etwa 7100
 bis 10 000 Kilojoule), je nachdem, wie viel sie sich bewegen und wie schnell sie wachsen.
 
+**Warum Energie nötig ist.** Jede Arbeit im Körper braucht Energie. Ein Muskel besteht aus Fasern, die sich
+zusammenziehen. Dieses Zusammenziehen braucht Energie. Je mehr Muskeln arbeiten, desto mehr Energie braucht der
+Körper. Dabei entsteht Wärme: Die arbeitenden Muskeln und Organe geben sie ab, und sie hält den Körper warm.
+Darum wird dir nach einem Lauf warm. Frierst du, zittern die Muskeln schnell hin und her. Das erzeugt zusätzliche
+Wärme. Auch das Herz ist ein Muskel, der nie Pause macht. Darum brauchst du auch in Ruhe Energie. Wachsen
+braucht Energie, weil dein Körper dabei neue Teile aufbaut.
+
 **Merke: Merke**
 
 Der Bedarf ist von Mensch zu Mensch verschieden. Zahlen wie diese sind nur Richtwerte.
@@ -86,6 +93,8 @@ Der Bedarf ist von Mensch zu Mensch verschieden. Zahlen wie diese sind nur Richt
 ### Aufgaben
 
 - Aufgabe `mia-muede` (unten)
+
+- Aufgabe `zittern-kalt` (unten)
 
 - Aufgabe `schlaf-energie` (unten)
 
@@ -111,6 +120,18 @@ der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der näc
 - Lösung: Ihre Muskeln haben beim Laufen viel Energie verbraucht.
 - Erklärung: Bewegung verbraucht Energie, die der Körper aus Nährstoffen gewinnt.
 - Link: [../?via=tutor#mia-muede](../?via=tutor#mia-muede)
+
+### Aufgabe zittern-kalt
+
+- Aufgabe: Mia friert nach dem Schwimmen und fängt an zu zittern. Wie hilft ihr das Zittern?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Beim Zittern arbeiten die Muskeln. Das erzeugt Wärme, die den Körper wärmt. – Richtig. Arbeitende Muskeln brauchen Energie und geben Wärme ab.
+  - ✗ Zittern verbrennt Kälte, sodass es draußen wärmer wird. – Zittern macht es nicht draußen wärmer. Es erzeugt Wärme im Körper.
+  - ✗ Beim Zittern ruhen sich die Muskeln aus und sparen Energie. – Beim Zittern arbeiten die Muskeln sogar. Sie brauchen dabei Energie.
+- Lösung: Beim Zittern arbeiten die Muskeln. Das erzeugt Wärme, die den Körper wärmt.
+- Erklärung: Muskeln erzeugen beim Arbeiten Wärme. Das nutzt der Körper, wenn ihm kalt ist.
+- Link: [../?via=tutor#zittern-kalt](../?via=tutor#zittern-kalt)
 
 ### Aufgabe schlaf-energie
 

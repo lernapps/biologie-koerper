@@ -97,6 +97,12 @@ Stärke und Zucker (Traubenzucker) gehören zu den Kohlenhydraten. Ohne den Näh
 Der **Teststreifen** für Traubenzucker ist ein kleiner Papierstreifen aus dem Fachhandel. Du hältst ihn kurz in
 die Flüssigkeit. Ist Traubenzucker darin, färbt er sich. Das macht die Lehrkraft vor oder ihr nutzt es nur mit ihr.
 
+**Warum ein Nachweis funktioniert.** Die Iodlösung verbindet sich nur mit Stärke, und dabei ändert sich ihre Farbe.
+Mit Fett, Zucker oder Eiweiß passiert das nicht. Darum ist blauviolett ein sicheres Zeichen für Stärke. Fett macht
+Papier durchscheinend, Wasser dagegen trocknet wieder weg. Darum zeigt ein bleibender heller Fleck Fett. Und die
+Kontrolle mit Wasser zeigt dir, wie der Test ohne den Nährstoff aussieht. Erst dann kannst du dein Ergebnis
+deuten.
+
 - **Kontrolle**: Die Kontrolle ist ein zweiter Test zum Vergleichen, bei dem du schon weißt, was herauskommt. Mit Wasser siehst du, wie ein Test ohne den Nährstoff aussieht.
 
 **Merke: Merke**
