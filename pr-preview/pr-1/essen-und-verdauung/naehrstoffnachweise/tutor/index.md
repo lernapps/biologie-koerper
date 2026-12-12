@@ -87,10 +87,10 @@ Wasserfleck verschwindet wieder.
 ### Was die Nachweise zeigen
 
 Drei Nachweise:
-- Nährstoff | Nachweis | Ergebnis
-- Stärke | Iodlösung | blauviolett
-- Fett | Fettfleck | heller Fleck
-- Zucker | Teststreifen | färbt sich
+- Nährstoff | Nachweis und Ergebnis
+- Stärke | Iodlösung wird blauviolett.
+- Fett | Fettfleck: heller Fleck im Papier.
+- Zucker | Teststreifen färbt sich.
 
 Stärke und Zucker (Traubenzucker) gehören zu den Kohlenhydraten. Ohne den Nährstoff bleibt Iodlösung gelbbraun, das Papier hat keinen Fleck, und der Streifen bleibt hell.
 
