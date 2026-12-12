@@ -1,0 +1,26 @@
+# Die Verdauungsorgane in der Reihenfolge des Weges der Nahrung. size: wie groß das Nährstoff-Teilchen dort noch ist
+# (4 = Brotstück, 1 = kleinster Baustein). Quellen: Klexikon (Verdauung), Barmer, apotheken.de; eigene Auswahl.
+- id: start
+  label: Pausenbrot in Jonas Hand
+  size: 5
+  hereHappens: Hier ist das Brot noch ganz.
+- id: mund
+  label: Mund
+  size: 4
+  hereHappens: Die Zähne zerkleinern das Brot, und der Speichel macht es feucht und rutschig.
+- id: speiseroehre
+  label: Speiseröhre
+  size: 4
+  hereHappens: Muskeln der Röhre drücken den Bissen nach unten in den Magen.
+- id: magen
+  label: Magen
+  size: 3
+  hereHappens: Der Magen knetet den Bissen mit Magensaft zu einem Brei.
+- id: duenndarm
+  label: Dünndarm
+  size: 1
+  hereHappens: Der Brei wird in kleinste Bausteine zerlegt, und diese gehen durch die Darmwand ins Blut.
+- id: dickdarm
+  label: Dickdarm
+  size: 1
+  hereHappens: Dem Rest wird Wasser entzogen, und der Rest wird eingedickt.

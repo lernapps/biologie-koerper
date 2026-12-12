@@ -1,0 +1,169 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wofür der Körper Energie braucht
+description: "An Beispielen erklären, wofür der Körper Energie braucht, und warum der Bedarf bei Anstrengung steigt."
+competencies: [energiebedarf]
+scope: |
+  Der Körper braucht Energie für Bewegung, für das Wachstum und für die Körperwärme. Auch in Ruhe braucht er Energie,
+  weil die Organe arbeiten und die Körpertemperatur von etwa 37 Grad gehalten wird. Bei Anstrengung, zum Beispiel beim
+  Sport, steigt der Bedarf, weil die Muskeln mehr arbeiten. Kinder und Jugendliche brauchen zusätzlich Energie zum
+  Wachsen. Energie misst man in Kilojoule (kJ) oder Kilokalorien (kcal). Eine Kilokalorie sind etwa 4,2 Kilojoule. Der
+  Energiebedarf ist von Mensch zu Mensch verschieden. Als Richtwert nennt die Deutsche Gesellschaft für Ernährung für
+  Kinder zwischen 10 und 12 Jahren, je nach Bewegung, etwa 1700 bis 2400 Kilokalorien am Tag (etwa 7100 bis 10 000
+  Kilojoule). Eine typische Fehlvorstellung ist, dass man ohne Bewegung keine Energie braucht.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Die Bausteine aus Jonas Brot sind im Körper angekommen. Wofür braucht er sie? Nach dem Lauf am Sporttag sagt Selin: „Ich habe riesigen Hunger!“ Nach dieser Seite kannst du an Beispielen erklären,
+          wofür der Körper **Energie** braucht und warum der Bedarf bei Anstrengung steigt.
+      - type: table
+        caption: Zwei Tage von Selin
+        header: [Tag, Selin macht, Bedarf]
+        rowHeaders: true
+        rows:
+          - ["Schultag", "sitzen, schreiben", "weniger"]
+          - ["Sporttag", "laufen, springen", "mehr"]
+  - type: section
+    id: einstieg
+    title: Wohin geht die Energie?
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Fühle nach einem Lauf mit dem Handrücken an deiner Wange oder Stirn. Spürst du, dass dir warm ist? Dein
+              Körper erzeugt Wärme, wenn die Muskeln arbeiten. Ein Teil der Energie wird dabei zu Wärme.
+  - type: section
+    id: erklaerung
+    title: Drei Dinge, für die der Körper Energie braucht
+    blocks:
+      - type: table
+        caption: Wofür der Körper Energie braucht
+        header: [Wofür, Beispiel]
+        rowHeaders: true
+        rows:
+          - [Bewegung, "Die Muskeln brauchen Energie beim Rennen, Springen und Werfen."]
+          - [Wachstum, "Kinder wachsen. Neue Knochen, Muskeln und Haut brauchen Energie und Baustoffe."]
+          - [Körperwärme, "Der Körper hält eine Temperatur von etwa 37 °C, auch wenn es draußen kalt ist."]
+      - type: definition
+        term: Energie
+        explanation: Energie braucht der Körper, damit er sich bewegen, wachsen und warm bleiben kann. Man misst sie in Kilojoule (kJ) oder Kilokalorien (kcal).
+      - type: text
+        text: |
+          Auch wer still sitzt, braucht Energie, denn die Organe arbeiten immer. Bei Anstrengung steigt der Bedarf, weil die
+          Muskeln viel mehr arbeiten. Eine Kilokalorie ist etwa 4,2 Kilojoule. Wie viel Energie Kinder in deinem Alter
+          ungefähr brauchen, ist verschieden: Der Richtwert liegt zwischen etwa 1700 und 2400 Kilokalorien am Tag (etwa 7100
+          bis 10 000 Kilojoule), je nachdem, wie viel sie sich bewegen und wie schnell sie wachsen.
+      - type: text
+        text: |
+          **Warum Energie nötig ist.** Die Energie kommt aus dem Essen: aus den Kohlenhydraten, Fetten und Eiweißen, deren kJ du auf der Seite Nährstoffe kennengelernt hast. Jede Arbeit im Körper braucht Energie. Ein Muskel besteht aus Fasern, die sich
+          zusammenziehen. Dieses Zusammenziehen braucht Energie. Je mehr Muskeln arbeiten, desto mehr Energie braucht der
+          Körper. Dabei entsteht Wärme: Die arbeitenden Muskeln und Organe geben sie ab, und sie hält den Körper warm.
+          Darum wird dir nach einem Lauf warm. Frierst du, zittern die Muskeln schnell hin und her. Das erzeugt zusätzliche
+          Wärme. Auch das Herz ist ein Muskel, der nie Pause macht. Darum brauchst du auch in Ruhe Energie. Wachsen
+          braucht Energie, weil dein Körper dabei neue Teile aufbaut.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Der Bedarf ist von Mensch zu Mensch verschieden. Zahlen wie diese sind nur Richtwerte.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: mia-muede
+        text: Mia ist nach dem Sporttag müde und hungrig. Welche Erklärung passt?
+        options:
+          - text: Sie hat zu wenig Vitamine, darum fehlt ihr die Energie.
+            correct: false
+            info: Vitamine liefern keine Energie. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen.
+          - text: Ihre Muskeln haben beim Laufen viel Energie verbraucht.
+            correct: true
+            info: Richtig. Bewegung braucht Energie, und die kommt aus dem Essen.
+          - text: Sport macht immer müde, mit dem Essen hat das nichts zu tun.
+            correct: false
+            info: Die Müdigkeit hat einen Grund. Die Muskeln haben Energie verbraucht, die aus dem Essen wieder aufgefüllt wird.
+        explanation: Bewegung verbraucht Energie, weil die Muskeln dabei arbeiten. Die Energie gewinnt der Körper aus Nährstoffen.
+      - type: single-choice
+        id: zittern-kalt
+        text: Jona hüpft an der kalten Bushaltestelle auf der Stelle. Nach einer Minute ist ihm wärmer. Warum?
+        options:
+          - text: Beim Hüpfen sparen die Muskeln Energie, und dann wird es ihm warm.
+            correct: false
+            info: Beim Hüpfen arbeiten die Muskeln sogar mehr. Sie brauchen dabei viel Energie.
+          - text: Die kalte Luft kann beim Bewegen nicht so gut an ihn heran.
+            correct: false
+            info: Die Luft bleibt kalt. Die Wärme entsteht im Körper.
+          - text: Die arbeitenden Muskeln erzeugen Wärme, und die wärmt den Körper.
+            correct: true
+            info: Richtig. Muskeln brauchen beim Arbeiten Energie und geben dabei Wärme ab.
+        explanation: Muskeln erzeugen beim Arbeiten Wärme. Darum wärmt Bewegung, auch das Zittern bei Kälte.
+      - type: single-choice
+        id: schlaf-energie
+        text: Selin schläft. Jona sagt, im Schlaf brauche der Körper keine Energie. Was kannst du antworten?
+        options:
+          - text: Im Schlaf wird nur Energie gespeichert und nie verbraucht.
+            correct: false
+            info: Auch im Schlaf wird Energie verbraucht, nur weniger als bei Bewegung.
+          - text: Im Schlaf braucht man weniger Energie, also gar keine.
+            correct: false
+            info: Weniger heißt nicht keine. Die Organe und die Körperwärme brauchen immer Energie.
+          - text: Auch im Schlaf arbeiten die Organe weiter, das braucht Energie.
+            correct: true
+            info: Richtig. Der Körper hat immer einen Grundbedarf an Energie, auch im Schlaf.
+        explanation: Der Körper braucht Energie für Organe und Wärme, auch wenn man sich nicht bewegt, weil das Herz und die anderen Organe immer arbeiten.
+      - type: single-choice
+        id: zwei-kinder
+        text: Ein Kind sitzt den ganzen Tag. Ein anderes spielt viel Fußball und wächst gerade schnell. Wer braucht wahrscheinlich mehr Energie, und warum?
+        options:
+          - text: Das Fußballkind, denn Bewegung und Wachstum brauchen Energie.
+            correct: true
+            info: Richtig. Bewegung und Wachsen brauchen beide Energie, zusätzlich zu dem, was der Körper in Ruhe braucht.
+          - text: Beide brauchen gleich viel, denn der Bedarf hängt nur vom Alter ab.
+            correct: false
+            info: Das Alter spielt eine Rolle. Aber auch Bewegung und Wachstum ändern den Bedarf.
+          - text: Das Kind, das sitzt, weil Denken die meiste Energie braucht.
+            correct: false
+            info: Auch Denken braucht Energie, aber viel weniger als lange Bewegung.
+        explanation: Wer sich viel bewegt und wächst, braucht mehr Energie, weil Muskelarbeit und das Aufbauen neuer Körperteile Energie kosten.
+      - type: number
+        id: riegel-vergleich
+        text: Riegel A hat 1000 kJ, Riegel B hat 250 kcal. Wie viele kJ hat Riegel B mehr als Riegel A? Rechne mit 1 kcal = 4,2 kJ. Schreibe nur die Zahl, ohne Einheit. Bis zu 10 kJ daneben zählt noch als richtig.
+        answer: 50
+        tolerance: 10
+        unit: kJ
+        mistakes:
+          - answer: 750
+            message: Du hast 1000 und 250 abgezogen, aber die Zahlen stehen in verschiedenen Einheiten. Rechne erst die kcal in kJ um.
+          - answer: 1050
+            message: 1050 kJ sind der ganze Riegel B. Gefragt ist, wie viel mehr er hat als Riegel A.
+        hint: Rechne erst 250 kcal in kJ um, dann ziehe 1000 kJ ab.
+        explanation: 250 kcal sind etwa 1050 kJ. Das sind etwa 50 kJ mehr als bei Riegel A.
+      - type: generated
+        id: kcal-in-kj
+        given:
+          kcal: { oneOf: [100, 150, 200, 250, 300, 400] }
+        task:
+          text: "Auf Mias Müsliriegel steht: {{kcal}} kcal. Wie viele Kilojoule (kJ) sind das ungefähr? Rechne mit 1 kcal ≈ 4,2 kJ. Schreibe nur die Zahl, ohne Einheit."
+        answer: { value: "kcal * 42 / 10", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "kcal"
+            message: Du hast die Zahl nicht umgerechnet. Eine Kilokalorie ist mehr als ein Kilojoule, nämlich etwa 4,2.
+          - value: "kcal * 10 / 42"
+            message: Du hast geteilt statt multipliziert. Kilojoule sind kleiner als Kilokalorien, darum ist die Zahl in kJ größer.
+        hint: Nimm die Zahl der Kilokalorien mal 4,2.
+        steps:
+          - "$\\text{{{kcal}} kcal} \\cdot 4{,}2 = {{answer}}\\text{ kJ}$, also etwa {{answer}} kJ."
+  - type: section
+    id: ausblick
+    title: Selins Hunger und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Selins Hunger nach dem Lauf hat einen Grund: Ihre Muskeln haben viel Energie gebraucht. Was gehört auf einen Teller,
+          der Kraft gibt und den Körper mit allem versorgt? Das erfährst du auf der nächsten Seite.

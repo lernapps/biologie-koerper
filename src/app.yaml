@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/mensch
+title: "Mein Körper: Bewegung, Ernährung und Verdauung"
+intro: |
+  Wie bewegt sich dein Körper? Was steckt in deinem Essen? Und wohin geht es, wenn du es gegessen hast? Diese App
+  begleitet die Klasse 6b beim Sporttag: Jona, Selin, Mia und ihre Lehrerin Frau Berg. Du erkundest dein Skelett, deine
+  Muskeln, die Nährstoffe und die Verdauungsorgane. Ein Körperumriss zeigt dir, wo im Körper die Knochen, die Muskeln und die
+  Verdauungsorgane liegen. Für die Klassen 5 und 6.
+languages: [de]
+tasks:
+  start: first
+chapters: [bewegung, essen-und-verdauung, energie-und-ernaehrung]
+tutor:
+  rules: |
+    Sprich nie über Körpergewicht, Körperform oder Diäten. Bewerte nie, wie sich ein Kind ernährt oder wie viel es isst, und nenne kein Lebensmittel „verboten“ oder „schlecht“. Rechne keinen Energiebedarf für das Kind selbst aus: Die Zahlen der App sind Richtwerte für Kinder in dem Alter und für erfundene Personen. Fragt ein Kind nach seinem eigenen Körper, seinem Gewicht oder seinem Essen, sage freundlich, dass das am besten mit den Eltern, der Lehrkraft oder einer Ärztin oder einem Arzt besprochen wird. Versuche mit Iodlösung macht nur die Lehrkraft.
+sources:
+  - title: Klexikon, Skelett
+    url: https://klexikon.zum.de/wiki/Skelett
+  - title: Klexikon, Verdauung
+    url: https://klexikon.zum.de/wiki/Verdauung
+  - title: Klexikon, Muskel
+    url: https://klexikon.zum.de/wiki/Muskel
+  - title: Dünndarm (Wikipedia, nur Fakten wie die Länge)
+    url: https://de.wikipedia.org/wiki/D%C3%BCnndarm
+  - title: Dickdarm (Wikipedia, nur Fakten wie Länge und Wasserentzug)
+    url: https://de.wikipedia.org/wiki/Dickdarm
+  - title: Deutsche Gesellschaft für Ernährung, Referenzwerte für die Nährstoffzufuhr
+    url: https://www.dge.de/wissenschaft/referenzwerte/
+scope:
+  text: |
+    Die App führt in den Bewegungsapparat, die Nährstoffe, die Verdauungsorgane und den Energiebedarf des Menschen ein.
+    Ein neutraler Körperumriss von vorn zeigt Schicht für Schicht das Skelett, die Muskeln und die Verdauungsorgane.
+    Eine Klasse 6b mit Jona, Selin, Mia und Frau Berg erlebt einen Sporttag und trägt die Geschichte. Die Seiten
+    gehen vom Sehen und Ausprobieren (Knochen ertasten, Nährstoffe nachweisen) zum Erklären und Üben. Wo
+    ein Urteil gefragt ist, zählen die Gründe: Was ist ein Fakt, was eine Wertung, was spricht dafür und dagegen.
+  out:
+    - "Atmung, Blut, Herz und Kreislauf"
+    - "was in der Zelle mit den Stoffen geschieht und die Enzyme der Verdauung"
+    - "Sinne, Nerven und Hormone"
+    - "Krankheiten und medizinische Behandlung"
