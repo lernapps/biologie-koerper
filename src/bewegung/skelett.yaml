@@ -21,6 +21,7 @@ blocks:
         alt: "Vier gezeichnete Figuren stehen auf einem Sportplatz vor einer Laufbahn. Von links: Frau Berg, die Lehrerin, mit grauen Haaren, Brille und Trillerpfeife; Jona mit kurzen blonden Haaren im grünen Shirt; Selin mit schwarzem Zopf im orangen Shirt; Mia mit roten Locken und Stirnband im gelben Shirt."
         caption: "Die Klasse 6b beim Sporttag, von links: Frau Berg, Jona, Selin und Mia."
         source: eigene Zeichnung
+        author: Oliver Jägle
         licence: CC-BY-SA-4.0
       - type: text
         text: |
@@ -82,6 +83,7 @@ blocks:
           - { marker: "7", x: 58.3, y: 53.1, text: Oberschenkelknochen, node: Oberschenkelknochen }
           - { marker: "8", x: 55.4, y: 79.8, text: Schienbein, node: Schienbein }
         source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/ (CC BY 4.0); Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
+        author: "DBCLS, BodyParts3D"
         licence: CC-BY-SA-4.0
       - type: definition
         term: Skelett
@@ -157,6 +159,7 @@ blocks:
               - { marker: "6", x: 52.9, y: 41.3, text: Becken }
               - { marker: "7", x: 54.7, y: 53.3, text: Oberschenkelknochen }
             source: "Human skeleton front en.svg von LadyofHats (Mariana Ruiz Villarreal), Wikimedia Commons (File:Human_skeleton_front_en.svg); Beschriftung und Hintergrund entfernt, Zahlen gerundet, auf breitere Fläche gesetzt"
+            author: Mariana Ruiz Villarreal (LadyofHats)
             licence: gemeinfrei
         pairsFrom: material
         distractors: [Oberarmknochen]

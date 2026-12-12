@@ -67,12 +67,12 @@ blocks:
     blocks:
       - type: table
         caption: Drei Nachweise
-        header: [Nährstoff, Nachweis, Ergebnis]
+        header: [Nährstoff, "Nachweis und Ergebnis"]
         rowHeaders: true
         rows:
-          - ["Stärke", "Iodlösung", "blauviolett"]
-          - ["Fett", "Fettfleck", "heller Fleck"]
-          - ["Zucker", "Teststreifen", "färbt sich"]
+          - ["Stärke", "Iodlösung wird blauviolett."]
+          - ["Fett", "Fettfleck: heller Fleck im Papier."]
+          - ["Zucker", "Teststreifen färbt sich."]
       - type: text
         text: Stärke und Zucker (Traubenzucker) gehören zu den Kohlenhydraten. Ohne den Nährstoff bleibt Iodlösung gelbbraun, das Papier hat keinen Fleck, und der Streifen bleibt hell.
       - type: text

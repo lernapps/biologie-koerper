@@ -35,12 +35,14 @@ blocks:
         alt: Eine Kugel sitzt in einer Pfanne. Vier Pfeile zeigen, dass sie sich in viele Richtungen bewegen und um sich selbst drehen lässt.
         caption: Ein Kugelgelenk kann sich in viele Richtungen bewegen und drehen, so wie deine Schulter.
         source: eigene Zeichnung
+        author: Oliver Jägle
         licence: CC-BY-SA-4.0
       - type: figure
         image: images/gelenk-scharnier.svg
         alt: Zwei Knochenstücke sind an einem Bolzen verbunden. Ein gebogener Doppelpfeil zeigt, dass sie sich nur auf und zu bewegen lassen.
         caption: Ein Scharniergelenk klappt nur auf und zu wie eine Tür. So bewegen sich Ellbogen und Knie.
         source: eigene Zeichnung
+        author: Oliver Jägle
         licence: CC-BY-SA-4.0
   - type: section
     id: erklaerung
@@ -59,6 +61,7 @@ blocks:
           - { marker: "5", x: 43.7, y: 12.5, text: Gelenkkapsel }
           - { marker: "6", x: 36, y: 5.5, text: Band }
         source: eigene Zeichnung
+        author: Oliver Jägle
         licence: CC-BY-SA-4.0
       - type: section
         id: gelenkbau
@@ -108,6 +111,7 @@ blocks:
           - { marker: "2", x: 56.2, y: 32.6, text: Schulterblatt, node: Schulterblatt }
           - { marker: "3", x: 28.4, y: 18.1, text: Oberarmknochen, node: Oberarmknochen }
         source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
+        author: "DBCLS, BodyParts3D"
         licence: CC-BY-SA-4.0
       - type: text
         text: |
@@ -125,6 +129,7 @@ blocks:
           - { marker: "2", x: 50.2, y: 72.3, text: Elle, node: Elle }
           - { marker: "3", x: 40.3, y: 70.9, text: Speiche, node: Speiche }
         source: "BodyParts3D, The Database Center for Life Science (DBCLS), https://lifesciencedb.jp/bp3d/; Bild aus dem 3D-Modell gerechnet, Modell bearbeitet (siehe Modell-Nachweis)"
+        author: "DBCLS, BodyParts3D"
         licence: CC-BY-SA-4.0
       - type: definition
         term: Gelenkknorpel
@@ -173,6 +178,7 @@ blocks:
               - { marker: "4", x: 24.8, y: 48.4, text: Gelenkschmiere }
               - { marker: "5", x: 43.7, y: 12.5, text: Gelenkkapsel }
             source: eigene Zeichnung
+            author: Oliver Jägle
             licence: CC-BY-SA-4.0
         pairsFrom: material
         explanation: Der Gelenkkopf steckt in der Gelenkpfanne. Beide sind von Gelenkknorpel überzogen. Dazwischen liegt die Gelenkschmiere, und die Gelenkkapsel hält alles zusammen.

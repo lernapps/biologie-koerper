@@ -65,6 +65,7 @@ blocks:
           - { marker: "6", x: 32.2, y: 76.7, text: Dickdarm }
           - { marker: "7", x: 50.1, y: 95.3, text: Enddarm }
         source: "Digestive system without labels.svg von Mariana Ruiz Villarreal (LadyofHats) und Jmarchn, Wikimedia Commons (File:Digestive_system_without_labels.svg); auf breitere Fläche gesetzt, Zahlen gerundet"
+        author: Mariana Ruiz Villarreal (LadyofHats) und Jmarchn
         licence: gemeinfrei
       - type: table
         caption: Was in jedem Organ geschieht
@@ -144,6 +145,7 @@ blocks:
               - { marker: "5", x: 53.3, y: 77.8, text: Dünndarm }
               - { marker: "6", x: 32.2, y: 76.7, text: Dickdarm }
             source: "Digestive system without labels.svg von Mariana Ruiz Villarreal (LadyofHats) und Jmarchn, Wikimedia Commons (File:Digestive_system_without_labels.svg); auf breitere Fläche gesetzt, Zahlen gerundet"
+            author: Mariana Ruiz Villarreal (LadyofHats) und Jmarchn
             licence: gemeinfrei
         pairsFrom: material
         distractors: [Leber]
