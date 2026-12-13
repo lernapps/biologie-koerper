@@ -278,19 +278,20 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 - [x] (skipped: Repository und Pages bestehen schon (lernapps/biologie-koerper, Vorschau läuft); den Rest machen Mensch und Orchestrator) Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] 3D prüfen: Playwright mit CPU-Drosselung, vier Drehungen je Modell, Screenshots ansehen, jeder Marker an mindestens einer Ansicht am richtigen Teil, Teile ein- und ausblenden; dann Lernenden- und Fachprüfer über die beiden Seiten; Checkpoint Veröffentlichen neu an den Orchestrator mit Pfaden und Größen.
-- [ ] 3D-Modelle gelenke: Schultergelenk (Kugelgelenk) und Ellbogen (Scharniergelenk) als zwei kleine GLB mit Nachweis; labelled-figure mit model auf der Seite bewegung/gelenke.
-- [ ] 3D-Modell skelett: Teile holen, zusammenführen, vereinfachen, als GLB unter 1,5 MB nach src/models/skelett.glb mit Nachweis src/models/skelett.yaml; labelled-figure mit model und node je Marker auf der Seite bewegung/skelett; three@0.187.0 als devDependency.
-- [ ] 3D-Quelle prüfen (BodyParts3D, DBCLS, Z-Anatomy): Lizenz und Download-Seite selbst öffnen, Teile (FMA-Namen) für Skelett, Schultergelenk und Ellbogen auswählen, Nachweis klären.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version
+- [x] 3D prüfen: Playwright mit CPU-Drosselung, vier Drehungen je Modell, Screenshots ansehen, jeder Marker an mindestens einer Ansicht am richtigen Teil, Teile ein- und ausblenden; dann Lernenden- und Fachprüfer über die beiden Seiten; Checkpoint Veröffentlichen neu an den Orchestrator mit Pfaden und Größen.
+- [x] 3D-Modelle gelenke: Schultergelenk (Kugelgelenk) und Ellbogen (Scharniergelenk) als zwei kleine GLB mit Nachweis; labelled-figure mit model auf der Seite bewegung/gelenke.
+- [x] 3D-Modell skelett: Teile holen, zusammenführen, vereinfachen, als GLB unter 1,5 MB nach src/models/skelett.glb mit Nachweis src/models/skelett.yaml; labelled-figure mit model und node je Marker auf der Seite bewegung/skelett; three@0.187.0 als devDependency.
+- [x] 3D-Quelle prüfen (BodyParts3D, DBCLS, Z-Anatomy): Lizenz und Download-Seite selbst öffnen, Teile (FMA-Namen) für Skelett, Schultergelenk und Ellbogen auswählen, Nachweis klären.
+- [x] (skipped: Merge in main, Veröffentlichen und Pages macht der Orchestrator mit dem Menschen (Regeln 6); ich pushe nur work) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: Der Merge und der Deploy-Lauf gehören dem Orchestrator; die Vorschau auf work ist geprüft) Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: Plan auf main und Katalog-PR macht der Orchestrator (Regeln 6)) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -300,6 +301,30 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# Entwurf für entries/biologie-koerper.yaml in lernapps/apps; macht der Orchestrator nach dem Merge.
+# Offen: commit (volle Id des Merge-Commits auf main nach dem Squash), creator.url.
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Mein Körper: Bewegung, Ernährung und Verdauung"
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Wie bewegt sich dein Körper, und was passiert mit dem Essen? Die Klasse 6b hat Sporttag: Du drehst Skelett und
+  Gelenke im 3D-Modell, baust ein Armmodell, weist Nährstoffe nach, verfolgst den Weg eines Bissens und urteilst über
+  einen Pausenkiosk. Mit Übungen und sofortiger Rückmeldung.
+url: https://lernapps.net/biologie-koerper/
+keywords: [Skelett, Gelenke, Muskeln, Nährstoffe, Verdauung, Ernährung, Energie, 3D-Modell]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-koerper
+commit: "<volle Id nach dem Merge>"
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  thirdPartyNote: ""
+  checked: false
+# topics: bei einem Explainer kommen die Seiten aus lernapps-pages.json des Builds (8 Seiten), nicht aus einer Liste.
+# strand: biologie/mensch steht in src/app.yaml und gilt auch im Eintrag.
 ```
 
 ## Retrospective
@@ -308,12 +333,17 @@ Jedes Kapitel bekommt später eine Selbsteinschätzung (Commit-Phase) und am End
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit erreicht. Checkpoints bestanden: Recherche, Plan und Inhaltsmethode, Musterseite, Veröffentlichen (zweimal: erste Fassung, danach neu mit 3D und Struktur und Funktion; Ja zur ersten Version). Merge in main, Deploy und Katalogeintrag stehen aus und liegen beim Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Über 15 Nachrichten über den Orchestrator nach der Bestätigung des Plans, weit über dem Ziel von 3. Themen: Klexikon als Quelle (Nachtrag 2), Freigabe des Körperumrisses, Hinweis auf Wikimedia-Drosselung, vorhandene Bilder vor neuen Zeichnungen (3), Anspruch der Übungen (4), 3D in labelled-figure (5), zwei Korrekturen für 360 px, BodyParts3D und erst mit 3D veröffentlichen (6 und Entscheidung des Menschen), Poster gleich Modell-Ansicht, Struktur und Funktion (7), Antworten zu Textmenge, Abbildung, Rückmeldungen, Zahlenfeld, Armmodell, Ellbogen, Tooling-Update, App bleibt vorerst unverändert, dann Ja zur ersten Version.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Der Name des Urhebers eigener Zeichnungen und Poster (Feld `author`) kommt aus der Lizenzdatei des Repos, nicht aus einer Antwort.
+- Die Adresse der App im Entwurf (`https://lernapps.net/biologie-koerper/`) stammt aus dem Vorschau-Kommentar, nicht aus dem Deploy-Lauf.
+- Die Vorgabe „höchstens 350 Wörter Text je Seite“ (Hinweis `explainer-text-load`) gegen Nachtrag 7 (Bau, Aufgabe und Grund zu jedem Teil): Nachtrag 7 gewählt, Hinweis bleibt, Teile als Listen gegliedert; der Orchestrator hat es bestätigt.
+- Zahlenfelder: Die Plattform behandelt Einheiten bei `number` und `generated` verschieden; im Aufgabentext steht „nur die Zahl“. Nicht gelöst.
+- Das Muskelbild im Körperumriss hat keine Beschriftung und Marker 3 und 5 im Skelett lagen nah beieinander (mit Tooling 0.41 getrennt); die Beschriftung bleibt offen.
+- Echte Schul-Tablets, Touch-Gesten und Screenreader wurden nicht geprüft.
