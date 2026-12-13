@@ -1,0 +1,33 @@
+# Lebensmittel für die Nachweise: was sie enthalten (Stärke, Fett, Traubenzucker). Je Lebensmittel nur, was die
+# Nachweise der Seite zeigen. Quellen der Zusammensetzung: Schweizer Nährwertdatenbank V 7.1 (frei mit Quellenangabe),
+# Klexikon (Ernährung); eigene Auswahl für den Unterricht.
+- id: brot
+  label: Brot
+  staerke: true
+  fett: false
+  zucker: false
+- id: kartoffel
+  label: Kartoffel
+  staerke: true
+  fett: false
+  zucker: false
+- id: butter
+  label: Butter
+  staerke: false
+  fett: true
+  zucker: false
+- id: nuss
+  label: Erdnuss
+  staerke: false
+  fett: true
+  zucker: false
+- id: saft
+  label: Apfelsaft
+  staerke: false
+  fett: false
+  zucker: true
+- id: wasser
+  label: Wasser
+  staerke: false
+  fett: false
+  zucker: false

@@ -1,0 +1,248 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Weg der Nahrung
+description: "Den Weg der Nahrung durch die Verdauungsorgane beschreiben und erklären, was in jedem Organ geschieht."
+competencies: [verdauungsorgane]
+scope: |
+  Die Nahrung geht durch die Verdauungsorgane. Im Mund zerkleinern die Zähne sie, und der Speichel macht sie feucht. Die
+  Speiseröhre drückt den Bissen mit Muskeln in den Magen. Im Magen wird der Bissen mit Magensaft zu einem Brei geknetet.
+  Im Dünndarm wird der Brei in kleinste Bausteine zerlegt, die durch die Darmwand ins Blut gehen. Leber und
+  Bauchspeicheldrüse liefern dem Dünndarm Säfte. Im Dickdarm wird dem Rest Wasser entzogen. Der Rest wird ausgeschieden.
+  Der Dünndarm ist mit 3 bis 5 Metern länger als der Dickdarm mit etwa 1,5 Metern, aber dünner. Der ganze Weg dauert ein
+  bis drei Tage. Nahrung verschwindet nicht im Magen, und die Nährstoffe gehen nicht im Magen, sondern im Dünndarm ins
+  Blut. Das Nährstoff-Teilchen aus Jonas Pausenbrot wird auf dem Weg immer kleiner.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jona hat sein Brot gegessen. Das Nährstoff-Teilchen aus seinem Pausenbrot, das du von der Seite „Nährstoffe“ kennst, macht sich auf den Weg durch seinen Körper. Nach dieser Seite
+          kannst du den Weg der Nahrung durch die **Verdauungsorgane** beschreiben und sagen, was in jedem Organ passiert.
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: "Ein neutraler Körperumriss von vorn. Wenn die Ebene Verdauung eingeschaltet ist, sieht man darin die Verdauungsorgane: Mund, Speiseröhre, Magen, Leber, Dünndarm und Dickdarm."
+          legend: Blick in den Körper
+          layers:
+            - { id: skelett, label: Skelett }
+            - { id: muskeln, label: Muskeln }
+            - { id: verdauung, label: Verdauungsorgane }
+          shown: [verdauung]
+          status: "Du siehst: {layers}."
+          none: nur den Körperumriss
+        nojs: |
+          Ein Körperumriss von vorn. Mit drei Schaltern blendest du das Skelett, die Muskeln und die Verdauungsorgane ein. Die Verdauungsorgane
+          sind Mund, Speiseröhre, Magen, Leber, Dünndarm und Dickdarm im Rumpf.
+      - type: text
+        text: "Die Verdauungsorgane sind schon eingeschaltet. Schalte auch das Skelett an: Wo im Körper liegen sie, und wie lang ist der Weg vom Mund bis ganz unten?"
+  - type: section
+    id: einstieg
+    title: Erst schmecken, dann verfolgen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Kaue ein Stück Brot ein bis zwei Minuten, ohne es zu schlucken. Wie schmeckt es am Anfang, und wie später?
+              Es schmeckt nach einer Weile süßlich. Schon im Mund wird ein Teil der Stärke in Zucker zerlegt. Spucke das Brot danach in ein Taschentuch. Mache den Versuch nicht, wenn du etwas nicht verträgst.
+  - type: section
+    id: erklaerung
+    title: Der Weg durch den Körper
+    blocks:
+      - type: labelled-figure
+        image: images/verdauung-vorne.svg
+        alt: "Die Verdauungsorgane im Körper von vorn. 1 Mund am Kopf, 2 Speiseröhre als langer Schlauch im Hals und in der Brust, 3 Magen im Bauch, im Bild rechts, 4 Leber im Bauch, im Bild links, 5 Dünndarm in Schlingen in der Bauchmitte, 6 Dickdarm als Rahmen um den Dünndarm, 7 Enddarm ganz unten."
+        caption: "Die Verdauungsorgane, von oben nach unten. Die Leber hilft dem Dünndarm, die Nahrung kommt nicht durch sie hindurch."
+        legend: true
+        labels:
+          - { marker: "1", x: 42.8, y: 18.9, text: Mund }
+          - { marker: "2", x: 50.4, y: 40, text: Speiseröhre }
+          - { marker: "3", x: 61.8, y: 57.8, text: Magen }
+          - { marker: "4", x: 37.1, y: 58.3, text: Leber }
+          - { marker: "5", x: 53.3, y: 77.8, text: Dünndarm }
+          - { marker: "6", x: 32.2, y: 76.7, text: Dickdarm }
+          - { marker: "7", x: 50.1, y: 95.3, text: Enddarm }
+        source: "Digestive system without labels.svg von Mariana Ruiz Villarreal (LadyofHats) und Jmarchn, Wikimedia Commons (File:Digestive_system_without_labels.svg); auf breitere Fläche gesetzt, Zahlen gerundet"
+        author: Mariana Ruiz Villarreal (LadyofHats) und Jmarchn
+        licence: gemeinfrei
+      - type: table
+        caption: Was in jedem Organ geschieht
+        header: [Organ, Was geschieht]
+        rowHeaders: true
+        rows:
+          - [
+              Mund,
+              "Die Zähne zerkleinern das Brot. Der Speichel macht es feucht und zerlegt schon etwas Stärke in Zucker.",
+            ]
+          - [Speiseröhre, "Muskeln drücken den Bissen nach unten."]
+          - [Magen, "Der Magensaft ist sauer und tötet viele Keime ab. Der Magen knetet den Bissen zu Brei."]
+          - [Dünndarm, "Der Brei wird in kleinste Bausteine zerlegt. Sie gehen durch die Darmwand ins Blut."]
+          - [
+              Leber,
+              "Sie und die Bauchspeicheldrüse geben Säfte in den Dünndarm, die beim Zerlegen helfen. Die Nahrung geht nicht durch sie hindurch.",
+            ]
+          - [Dickdarm, "Dem Rest wird Wasser entzogen."]
+          - [Enddarm, "Der Rest, auch die Ballaststoffe, wird ausgeschieden."]
+      - type: text
+        text: Das Nährstoff-Teilchen wird auf dem Weg immer kleiner. Erst ist es ein Bissen, dann ein Brei, am Ende sind es kleinste Bausteine.
+      - type: section
+        id: organbau
+        title: "Die Organe: Bau und Aufgabe"
+        blocks:
+          - type: text
+            text: |
+              Jedes Organ hat den Bau, den seine Aufgabe braucht. Zu jedem steht hier: Bau → Aufgabe, weil …
+
+              - **Zähne:** Schneidezähne vorn flach, Eckzähne spitz, Backenzähne breit, außen harter Zahnschmelz → zerkleinern
+                das Essen, weil jede Form zu einer Aufgabe passt: abbeißen, festhalten und reißen, mahlen. Der Schmelz hält das
+                Kauen aus. Auch bei Tieren passt die Zahnform zur Nahrung: Fleischfresser haben große spitze Eckzähne,
+                Grasfresser breite Backenzähne zum Mahlen. Kleine Stücke kann der Körper später leichter zerlegen.
+              - **Speiseröhre:** Schlauch mit Muskeln in der Wand → schiebt den Bissen in den Magen, weil sich die Muskeln
+                wellenartig zusammenziehen. Das klappt auch im Liegen.
+              - **Magen:** dehnbarer Sack mit starker Muskelwand, saurem Magensaft und einer Schleimschicht → nimmt viel Essen
+                auf, knetet es durch, tötet Keime ab und fängt an, Eiweiß zu zerlegen, weil Wand und Saft dafür gebaut sind. Der
+                Schleim schützt die Magenwand selbst vor der Säure.
+              - **Dünndarm:** sehr langer Schlauch, innen gefaltet und mit winzigen Zotten, dünne Wand mit feinen Blutgefäßen
+                darunter → nimmt Bausteine ins Blut auf, weil Länge, Falten und Zotten viel Fläche ergeben. Das ist wie ein
+                Handtuch mit vielen Schlingen: mehr Fläche als ein glattes Tuch. Der Vergleich passt nur zum Teil: Ein Handtuch
+                saugt auf, der Darm nimmt gezielt Bausteine ins Blut auf. Mit „Bausteinen“ sind die winzig kleinen Teile der
+                Nährstoffe gemeint, die der Körper aufnehmen kann.
+              - **Leber und Bauchspeicheldrüse:** liegen neben dem Dünndarm und geben ihm durch kleine Gänge Säfte → helfen beim
+                Zerlegen des Breis, weil die Säfte genau dort wirken, wo der Brei ist. Die Nahrung selbst geht nicht durch sie
+                hindurch.
+              - **Dickdarm:** kürzer, aber dicker als der Dünndarm → entzieht dem Rest das Wasser, weil der Rest dabei fest wird.
+                Der Enddarm sammelt ihn, bis er ausgeschieden wird.
+      - type: definition
+        term: Organ
+        explanation: Ein Organ ist ein Körperteil mit einer festen Aufgabe, zum Beispiel der Magen. Organe, die zusammenarbeiten, bilden ein Organsystem, hier das Verdauungssystem.
+      - type: definition
+        term: Verdauung
+        explanation: Verdauung heißt, dass die Nahrung auf ihrem Weg durch den Körper in kleine Bausteine zerlegt wird, die der Körper aufnehmen kann.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Der Dünndarm ist 3 bis 5 Meter lang, der Dickdarm etwa 1,5 Meter. Der ganze Weg dauert meist ein bis drei Tage.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: organe-benennen
+        text: Ordne jedem Verdauungsorgan im Bild seinen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/verdauung-vorne.svg
+            alt: "Die Verdauungsorgane im Körper von vorn. 1 Mund, 2 Speiseröhre, 3 Magen, 5 Dünndarm, 6 Dickdarm."
+            caption: Die Verdauungsorgane mit fünf nummerierten Teilen. Die Nummern sind dieselben wie oben.
+            legend: false
+            labels:
+              - { marker: "1", x: 42.8, y: 18.9, text: Mund }
+              - { marker: "2", x: 50.4, y: 40, text: Speiseröhre }
+              - { marker: "3", x: 61.8, y: 57.8, text: Magen }
+              - { marker: "5", x: 53.3, y: 77.8, text: Dünndarm }
+              - { marker: "6", x: 32.2, y: 76.7, text: Dickdarm }
+            source: "Digestive system without labels.svg von Mariana Ruiz Villarreal (LadyofHats) und Jmarchn, Wikimedia Commons (File:Digestive_system_without_labels.svg); auf breitere Fläche gesetzt, Zahlen gerundet"
+            author: Mariana Ruiz Villarreal (LadyofHats) und Jmarchn
+            licence: gemeinfrei
+        pairsFrom: material
+        distractors: [Leber]
+        explanation: Die Nahrung geht vom Mund durch die Speiseröhre in den Magen, dann durch den Dünndarm und den Dickdarm. Die Leber gehört zu den Verdauungsorganen, aber die Nahrung geht nicht durch sie hindurch.
+      - type: vue-component
+        id: teilchenreise
+        component: TeilchenReise
+        props:
+          tasks:
+            - text: "Hier zerkleinern die Zähne das Brot."
+              station: mund
+            - text: "Hier wird der Bissen mit Magensaft zu einem Brei geknetet."
+              station: magen
+            - text: "Hier gehen die kleinsten Bausteine durch die Darmwand ins Blut."
+              station: duenndarm
+            - text: "Hier wird dem Rest Wasser entzogen."
+              station: dickdarm
+            - text: "Hier drücken Muskeln den Bissen nach unten."
+              station: speiseroehre
+          stations: { data: organe }
+          messages:
+            tooEarly: "Dort ist das Teilchen noch zu früh. Im {organ} geschieht Folgendes: {here} Es muss noch weiter."
+            tooLate: "Da ist das Teilchen schon zu weit. Im {organ} geschieht Folgendes: {here} Es muss früher stehen bleiben."
+          particle: Nährstoff-Teilchen
+          next: Weiter
+          back: Zurück
+          status: "Das Nährstoff-Teilchen ist jetzt: {organ}"
+          alt: "Der Weg des Nährstoff-Teilchens, von oben nach unten: Pausenbrot, Mund, Speiseröhre, Magen, Dünndarm, Dickdarm. Das Teilchen steht an einem Halt und wird auf dem Weg kleiner."
+        examples:
+          accepted:
+            - answer: { station: mund }
+              seed: 1
+            - answer: { station: magen }
+              seed: 2
+          rejected:
+            - answer: { station: start }
+              seed: 1
+            - answer: { station: dickdarm }
+              seed: 2
+      - type: ordering
+        id: weg-ordnen
+        text: "Bringe die Verdauungsorgane in die Reihenfolge, in der die Nahrung sie erreicht."
+        items:
+          - Mund
+          - Speiseröhre
+          - Magen
+          - Dünndarm
+          - Dickdarm
+        explanation: Der Weg beginnt im Mund, geht durch die Speiseröhre in den Magen, dann durch den langen Dünndarm und zuletzt durch den Dickdarm.
+      - type: single-choice
+        id: katze-kuh
+        text: Eine Katze hat im Mund spitze Zähne zum Festhalten und Reißen. Eine Kuh hat hinten im Mund breite, flache Zähne. Was ist der Grund für den Unterschied?
+        options:
+          - text: Alle Zähne haben die gleiche Form, der Unterschied kommt nur von der Größe des Tiers.
+            correct: false
+            info: Zähne haben verschiedene Formen, auch bei dir. Vorn schneiden sie, hinten mahlen sie.
+          - text: Die Katze reißt Fleisch, die Kuh mahlt Gras. Die Zahnform passt zur Nahrung.
+            correct: true
+            info: Richtig. Die Form eines Zahns passt zu dem, was er tun muss.
+          - text: Die Zähne der Kuh sind kleiner, weil Kühe weniger essen als Katzen.
+            correct: false
+            info: Kühe fressen sehr viel. Die breiten Zähne brauchen sie zum Mahlen von Gras.
+        explanation: Vom Bau des Zahns kannst du auf seine Aufgabe schließen, auch bei Tieren.
+      - type: single-choice
+        id: magen-fall
+        text: Selin sagt, die Nährstoffe aus dem Brot gingen schon im Magen ins Blut. Was stimmt?
+        options:
+          - text: Im Magen verschwindet das Essen, weil der Körper es sofort braucht.
+            correct: false
+            info: Essen verschwindet nicht. Es wird Schritt für Schritt zerlegt und geht erst im Dünndarm ins Blut.
+          - text: Im Magen wird vor allem geknetet und gemischt. Erst im Dünndarm gehen Bausteine ins Blut.
+            correct: true
+            info: Richtig. Der Magen mischt und knetet, und der Magensaft fängt an, Eiweiß zu zerlegen. Die Aufnahme ins Blut passiert erst im Dünndarm.
+          - text: Im Dickdarm gehen die Bausteine ins Blut, der Dünndarm schiebt nur weiter.
+            correct: false
+            info: Im Dickdarm wird dem Rest vor allem Wasser entzogen. Die Bausteine werden schon im Dünndarm aufgenommen.
+        explanation: Der Magen knetet und mischt. Aufgenommen wird erst im Dünndarm, weil dort viel Fläche und eine dünne Wand die Bausteine ins Blut lassen.
+      - type: single-choice
+        id: duenndarm-kurz
+        text: Angenommen, der Dünndarm eines Menschen wäre nur halb so lang. Was wäre die Folge?
+        options:
+          - text: Nichts, der Magen nimmt die restlichen Nährstoffe auf.
+            correct: false
+            info: Der Magen nimmt kaum Nährstoffe auf. Er knetet und mischt den Brei.
+          - text: Das Essen würde schneller verdaut, und es ginge trotzdem alles ins Blut.
+            correct: false
+            info: Schneller heißt nicht besser. Mit weniger Darmwand bleibt weniger Zeit und Platz zum Aufnehmen.
+          - text: Es gingen weniger Bausteine ins Blut, weil die Darmwand kürzer ist.
+            correct: true
+            info: Richtig. Je länger die Darmwand, desto mehr Platz zum Aufnehmen. Darum ist der Dünndarm so lang.
+        explanation: Die lange Darmwand des Dünndarms gibt viel Platz, damit viele Bausteine ins Blut gehen können.
+  - type: section
+    id: rueckblick
+    title: Das kannst du jetzt
+    blocks:
+      - type: text
+        text: |
+          Jonas Brot ist unterwegs: Zerkaut im Mund, durch die Speiseröhre, zu Brei im Magen, zerlegt im Dünndarm und eingedickt
+          im Dickdarm. Du weißt jetzt, was im Essen steckt, wie du es nachweist und wohin es geht. Auf der nächsten Seite
+          fragen wir: Wofür braucht der Körper die Bausteine aus dem Essen?

@@ -1,0 +1,206 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nährstoffe
+description: "Kohlenhydrate, Fette, Eiweiße, Vitamine, Mineralstoffe und Ballaststoffe unterscheiden und ihre Aufgaben im Körper nennen."
+competencies: [naehrstoffe]
+scope: |
+  Im Essen stecken Nährstoffe. Die Hauptnährstoffe sind Kohlenhydrate, Fette und Eiweiße. Kohlenhydrate (zum Beispiel
+  in Brot, Nudeln, Kartoffeln) liefern Energie, Zucker schnell und Stärke länger, Fette (Butter, Öl) speichern viel Energie, Eiweiße (Ei, Milch,
+  Fleisch, Hülsenfrüchte) sind Baustoffe, zum Beispiel für Muskeln. Vitamine und Mineralstoffe liefern keine Energie.
+  Vitamine schützen und regeln, Mineralstoffe sind Baustoffe, zum Beispiel Calcium für Knochen und Zähne.
+  Ballaststoffe sind schwer verdaulich und halten die Verdauung in Gang. Auch Wasser gehört zum Essen und Trinken. Je
+  Gramm liefern Kohlenhydrate und Eiweiße etwa 17 Kilojoule, Fette etwa 37 Kilojoule. Eine typische Fehlvorstellung ist,
+  dass Vitamine Energie liefern. Das Nährstoff-Teilchen, eine kleine Figur aus Jonas Pausenbrot, begleitet die Seiten
+  dieses Kapitels.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: figure
+        image: images/klasse-6b-pausenbrot.svg
+        alt: "Auf dem Schulhof vor einer Bank: Jona im grünen Shirt hält ein Pausenbrot, aus dem ein kleines goldbraunes Teilchen mit Gesicht schaut. Daneben Selin im orangen und Mia im gelben Shirt."
+        caption: Jona hat sein Pausenbrot ausgepackt, auf dem Schulhof. Aus dem Brot schaut das Nährstoff-Teilchen, das uns in diesem Kapitel begleitet.
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Selin schaut auf Jonas Brot: „Was steckt da eigentlich drin?“ Nach dieser Seite kannst du die sechs Gruppen von
+          **Nährstoffen** auseinanderhalten und sagen, was sie im Körper tun.
+  - type: section
+    id: einstieg
+    title: Erst nachschauen, dann sortieren
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Suche eine Verpackung von etwas, das du isst. Auf vielen steht eine Tabelle mit „Kohlenhydrate“, „Fett“ und
+              „Eiweiß“. Welche Zahl ist bei deinem Essen am größten?
+  - type: section
+    id: erklaerung
+    title: Sechs Gruppen von Nährstoffen
+    blocks:
+      - type: text
+        text: |
+          Essen besteht aus **Nährstoffen**. Dein Körper braucht sie zum Wachsen, für **Energie** (die Kraft, mit der du
+          dich bewegst und warm bleibst) und damit alles im Körper funktioniert. Energie misst man in Kilojoule, kurz kJ: Je mehr kJ, desto mehr Energie. Wir unterscheiden sechs Gruppen. Vitamine
+          und Mineralstoffe braucht der Körper nur in kleinen Mengen.
+      - type: table
+        caption: Die Nährstoffe und was sie tun
+        header: [Nährstoff, Aufgabe]
+        rowHeaders: true
+        rows:
+          - ["Kohlenhydrate (Brot, Nudeln)", "liefern Energie"]
+          - ["Fette (Butter, Öl)", "speichern viel Energie"]
+          - ["Eiweiße (Ei, Quark)", "bauen den Körper auf, zum Beispiel Muskeln"]
+          - ["Vitamine (Obst, Gemüse)", "schützen und regeln, keine Energie"]
+          - ["Mineralstoffe (Milch, Käse)", "bauen mit und regeln, zum Beispiel Calcium für Knochen und Zähne"]
+          - ["Ballaststoffe (Vollkornbrot)", "halten die Verdauung in Gang"]
+      - type: text
+        text: |
+          Bei den Kohlenhydraten liefert Zucker schnell Energie. Stärke, die in Brot und Kartoffeln steckt, liefert sie
+          länger.
+      - type: text
+        text: |
+          **Warum der Körper sie braucht.** Jeder Nährstoff hat im Körper einen Platz, an dem er gebraucht wird:
+
+          - **Eiweiße** sind die Bausteine für Muskeln, Haut und Haare. Weil ein Muskel zu einem großen Teil aus Eiweiß
+            besteht, braucht dein Körper Eiweiß zum Wachsen und zum Reparieren.
+          - **Fette** enthalten auf kleinem Platz viel Energie, mehr als doppelt so viel wie die gleiche Menge Kohlenhydrate.
+            Darum legt der Körper Vorrat als Fett an.
+          - **Kohlenhydrate** sind der Treibstoff, den Muskeln und Gehirn schnell nutzen können.
+          - **Calcium**, ein Mineralstoff, macht Knochen und Zähne hart. Darum sind Knochen fest. Das kennst du von der Seite
+            über das Skelett.
+          - **Ballaststoffe** stecken in Pflanzen und sind faserig. Der Körper kann sie kaum verwerten, sie wandern fast
+            unverdaut durch den Darm. Darum füllen sie ihn und halten die Verdauung in Gang.
+      - type: definition
+        term: Kohlenhydrate
+        explanation: Kohlenhydrate sind Nährstoffe, die vor allem Energie liefern. Sie stecken zum Beispiel in Brot, Nudeln, Kartoffeln und Zucker.
+      - type: definition
+        term: Eiweiße
+        explanation: Eiweiße sind Nährstoffe, aus denen der Körper zum Beispiel Muskeln, Haut und Haare aufbaut. Sie stecken in Ei, Milch, Fleisch und Hülsenfrüchten.
+      - type: definition
+        term: Nährstoffe
+        explanation: Nährstoffe sind die Stoffe im Essen, die der Körper für Energie, zum Wachsen und zum Regeln braucht. Die Ballaststoffe zählt man dazu, obwohl der Körper sie kaum verwertet.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Vitamine und Mineralstoffe liefern keine Energie. Energie kommt aus Kohlenhydraten, Fetten und Eiweißen. Auch Wasser gehört zu dem, was du brauchst.
+      - type: table
+        caption: Wie viel Energie ein Gramm liefert
+        header: [Nährstoff, Energie je Gramm]
+        rowHeaders: true
+        rows:
+          - [Kohlenhydrate, "etwa 17 Kilojoule (kJ)"]
+          - [Eiweiße, "etwa 17 Kilojoule (kJ)"]
+          - [Fette, "etwa 37 Kilojoule (kJ)"]
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: aufgaben-zuordnen
+        text: Welcher Nährstoff gehört zu welcher Aufgabe?
+        pairs:
+          - left: liefert Energie, aus Zucker schnell und aus Stärke länger
+            right: Kohlenhydrate
+          - left: speichert viel Energie
+            right: Fette
+          - left: baut zum Beispiel Muskeln auf
+            right: Eiweiße
+          - left: schützt und regelt, ohne Energie zu liefern
+            right: Vitamine
+          - left: macht zum Beispiel Knochen und Zähne fest
+            right: Mineralstoffe
+          - left: hält die Verdauung in Gang
+            right: Ballaststoffe
+        explanation: Kohlenhydrate, Fette und Eiweiße liefern Energie oder Baustoffe. Vitamine und Mineralstoffe braucht der Körper nur in kleinen Mengen, und Ballaststoffe helfen dem Darm.
+      - type: matching
+        id: packungen-deuten
+        text: Selin vergleicht drei Packungen. Welche gehört zu welchem Lebensmittel? Lies die Werte je 100 g.
+        material:
+          - type: table
+            caption: Die Werte der drei Packungen, je 100 g (gerundet, als Beispiel). KH steht für Kohlenhydrate.
+            header: [Nr., Fett, KH, Eiweiß]
+            rowHeaders: true
+            rows:
+              - [A, "1 g", "70 g", "12 g"]
+              - [B, "99 g", "0 g", "0 g"]
+              - [C, "0,2 g", "4 g", "12 g"]
+        pairs:
+          - left: Packung A
+            right: Nudeln
+          - left: Packung B
+            right: Olivenöl
+          - left: Packung C
+            right: Magerquark
+        distractors: [Marmelade]
+        explanation: Nudeln bestehen vor allem aus Kohlenhydraten, Öl fast nur aus Fett, und Magerquark hat kaum Fett, aber viel Eiweiß. Marmelade hätte viele Kohlenhydrate, aber kaum Eiweiß.
+      - type: generated
+        id: fett-kj
+        given:
+          fett: { oneOf: [5, 8, 10, 12] }
+        task:
+          text: "Jonas Pausenbrot hat {{fett}} g Fett. Ein Gramm Fett liefert etwa 37 kJ. Wie viel Energie in kJ liefert das Fett im Brot? Schreibe nur die Zahl, ohne Einheit."
+        answer: { value: "fett * 37", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "fett * 17"
+            message: Du hast mit 17 kJ gerechnet. Das gilt für ein Gramm Kohlenhydrate oder Eiweiß. Fett liefert mehr, nämlich etwa 37 kJ je Gramm.
+          - value: "fett"
+            message: Du hast die Zahl der Gramm nicht mit der Energie je Gramm malgenommen.
+        hint: Rechne die Gramm Fett mal 37 kJ je Gramm.
+        steps:
+          - "$\\text{{{fett}} g} \\cdot 37\\,\\frac{\\text{kJ}}{\\text{g}} = {{answer}}\\text{ kJ}$, also {{answer}} kJ."
+      - type: single-choice
+        id: rucksack-bergtour
+        text: Frau Berg packt für eine Bergwanderung Proviant ein. Der Rucksack soll möglichst leicht sein und doch viel Energie enthalten. Was passt am besten?
+        options:
+          - text: Gurken und Äpfel, weil Gemüse und Obst viele Vitamine haben
+            correct: false
+            info: Vitamine liefern keine Energie. Gurken und Äpfel bestehen auch zum großen Teil aus Wasser und sind schwer im Verhältnis zur Energie.
+          - text: Möglichst viel Wasser, denn Wasser liefert die meiste Energie
+            correct: false
+            info: Wasser liefert keine Energie, auch wenn der Körper es braucht.
+          - text: Nüsse und Käse, weil Fett viel Energie auf kleinem Platz enthält
+            correct: true
+            info: Richtig. Fett liefert je Gramm mehr als doppelt so viel Energie wie Kohlenhydrate oder Eiweiß. So bleibt der Rucksack leicht.
+        explanation: Wer Energie sparsam transportieren will, nimmt Nährstoffe mit viel Energie je Gramm.
+      - type: single-choice
+        id: vitamine-tablette
+        text: Jona nimmt eine Vitamintablette und ist danach trotzdem müde und hungrig. Selin sagt, Vitamine müssten ihm doch Kraft geben. Was stimmt?
+        options:
+          - text: Vitamine sind dasselbe wie Traubenzucker und geben schnell Kraft.
+            correct: false
+            info: Traubenzucker ist ein Kohlenhydrat und liefert Energie. Vitamine sind etwas anderes und liefern keine Energie.
+          - text: Vitamine liefern keine Energie, die kommt aus den Hauptnährstoffen.
+            correct: true
+            info: Richtig. Vitamine schützen und regeln, aber Energie liefern sie nicht. Jona braucht etwas zu essen.
+          - text: Die Tablette war zu klein, mit mehr Vitaminen wäre Jona fit.
+            correct: false
+            info: Mehr Vitamine machen nicht satt und nicht stark. Energie kommt aus den Hauptnährstoffen.
+        explanation: Energie liefern nur Kohlenhydrate, Fette und Eiweiße. Vitamine regeln und schützen im Körper, aber sie enthalten keine Energie, die der Körper nutzen kann.
+      - type: single-choice
+        id: ballaststoffe-urteil
+        text: Selin sagt, Ballaststoffe seien überflüssig, weil der Körper aus ihnen keine Energie gewinnt. Was stimmt?
+        options:
+          - text: Sie sind nur Füllstoffe ohne Wirkung im Darm.
+            correct: false
+            info: Sie wirken im Darm. Vollkornbrot und Haferflocken enthalten viele davon und helfen der Verdauung.
+          - text: Sie sind schädlich und man sollte sie meiden.
+            correct: false
+            info: Ballaststoffe sind nicht schädlich. Sie gehören zu einer ausgewogenen Ernährung.
+          - text: Sie sind wichtig, weil sie die Verdauung in Gang halten.
+            correct: true
+            info: Richtig. Ballaststoffe sind schwer verdaulich und halten den Darm in Schwung, auch ohne Energie zu liefern.
+        explanation: "Dass sie kaum Energie liefern, ändert nichts an ihrer Aufgabe: Sie halten die Verdauung in Gang."
+  - type: section
+    id: ausblick
+    title: Jonas Brot und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          In Jonas Brot stecken vor allem Kohlenhydrate (Stärke), dazu etwas Eiweiß und Ballaststoffe. Aber wie kannst du das
+          beweisen, ohne es zu glauben? Das probieren wir auf der nächsten Seite aus, mit Nachweisen.

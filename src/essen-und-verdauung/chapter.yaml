@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was im Essen steckt und wohin es geht
+summary: |
+  Jona packt sein Pausenbrot aus. Was steckt darin, wie kannst du es nachweisen, und was passiert damit, wenn er es
+  isst? In diesem Kapitel lernst du die Nährstoffe kennen, testest Lebensmittel und begleitest ein kleines
+  Nährstoff-Teilchen auf seinem Weg durch den Körper.
+pages: [naehrstoffe, naehrstoffnachweise, verdauungsorgane]
+selfAssessment:
+  pages:
+    - exercises:
+        - /essen-und-verdauung/naehrstoffe/#aufgaben-zuordnen
+        - /essen-und-verdauung/naehrstoffe/#packungen-deuten
+        - /essen-und-verdauung/naehrstoffe/#fett-kj
+    - exercises:
+        - /essen-und-verdauung/naehrstoffnachweise/#nachweislabor
+        - /essen-und-verdauung/naehrstoffnachweise/#schritte-ordnen
+        - /essen-und-verdauung/naehrstoffnachweise/#ergebnis-deuten
+    - exercises:
+        - /essen-und-verdauung/verdauungsorgane/#organe-benennen
+        - /essen-und-verdauung/verdauungsorgane/#teilchenreise
+        - /essen-und-verdauung/verdauungsorgane/#weg-ordnen
